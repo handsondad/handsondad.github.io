@@ -118,7 +118,7 @@ def build_barrier() -> str:
     els.append(txt(194, 250, "微生物想进来的路", size=10.5, color=MUTED, anchor="middle"))
     els.append(f'<path d="M194,290 L194,400" stroke="{RED}" stroke-width="2" stroke-dasharray="5 5"/>')
     els.append(f'<path d="M194,405 L194,280" stroke="{RED}" stroke-width="2" stroke-dasharray="5 5"/>')
-    els.append(txt(194, 430, "被三层挡住", size=10.5, color=RED, anchor="middle", weight="700"))
+    els.append(txt(194, 422, "被三层挡住", size=10.5, color=RED, anchor="middle", weight="700"))
     els.append(card(396, 74, 340, 430))
     layers = [
         ("① 脱水干燥", "冷熏水分约 40%，温熏 50% 以上", BLUE, BLUE_SOFT),
@@ -132,7 +132,7 @@ def build_barrier() -> str:
         els.append(txt(428, y + 28, name, size=11.5, color=fg, weight="700"))
         els.append(txt(428, y + 56, desc, size=10.5, color=BODY))
     els.append(txt(412, 492, "结论：烟熏制品并非无菌，靠的是多重障碍叠加。", size=10.5, color=MUTED))
-    return figure(590, "烟熏防腐的三层屏障机制图",
+    return figure(526, "烟熏防腐的三层屏障机制图",
         "左侧用同心剖面示意肉制品内部水分营养与微生物进入路径被外层挡住右侧四张卡片依次说明脱水干燥冷熏水分约40温熏50以上蛋白质变性膜由加热与醛酸酚形成树脂膜由甲醛与酚类反应形成以及酚醛酸与盐亚硝酸盐协同抑菌底部强调烟熏制品并非无菌而是多重障碍叠加。",
         els)
 
@@ -152,16 +152,18 @@ def build_temperature() -> str:
         els.append(_line(xx, y0, xx, y0 + 12, stroke=HAIRLINE, sw=1))
         els.append(txt(xx, y0 - 10, f"{v}℃", size=10.5, color=MUTED, anchor="middle"))
     bands = [
-        (0, 30, BLUE, BLUE_SOFT, "冷熏 0–30℃", "1–3 周，缓慢干燥"),
-        (50, 80, ORANGE, ORANGE_SOFT, "热熏 50–80℃", "2–12 小时，熟化上色"),
-        (120, 140, RED, RED_SOFT, "热熏鱼 120–140℃", "2–4 小时，即熏即食"),
+        (0, 30, BLUE, BLUE_SOFT, ["冷熏 0–30℃", "1–3 周，缓慢干燥"]),
+        (50, 80, ORANGE, ORANGE_SOFT, ["热熏 50–80℃", "2–12 小时，熟化上色"]),
+        (120, 140, RED, RED_SOFT, ["热熏鱼", "120–140℃", "2–4 小时", "即熏即食"]),
     ]
-    for lo, hi, fg, bg, label, sub in bands:
+    for lo, hi, fg, bg, lines in bands:
         xx = x0 + lo / 140 * w
         ww = (hi - lo) / 140 * w
         els.append(f'<rect x="{xx}" y="{y0+40}" width="{ww}" height="80" rx="6" fill="{fg}" fill-opacity="0.82"/>')
-        els.append(txt(xx + ww / 2, y0 + 76, label, size=10.5, color="#ffffff", anchor="middle", weight="700"))
-        els.append(txt(xx + ww / 2, y0 + 102, sub, size=10, color="#ffffff", anchor="middle"))
+        baselines = [y0 + 76, y0 + 102] if len(lines) == 2 else [y0 + 58, y0 + 76, y0 + 94, y0 + 112]
+        for j, line in enumerate(lines):
+            els.append(txt(xx + ww / 2, baselines[j], line, size=10.5 if j == 0 else 10,
+                           color="#ffffff", anchor="middle", weight="700" if j == 0 else None))
     els.append(txt(x0 + 16, y0 + 160, "中间 30–50℃ 常称温熏；80℃ 以上可称焙熏。", size=10.5, color=SLATE))
     els.append(txt(x0 + 16, y0 + 192, "冷熏水分降到约 40%，可贮藏 1 个月以上；温熏水分 50% 以上，贮藏性较差。", size=10.5, color=BODY))
     els.append(txt(x0 + 16, y0 + 224, "热熏色泽明显好于冷熏，但肌肉蛋白热变性、脂肪溶解，口感更熟。", size=10.5, color=MUTED))

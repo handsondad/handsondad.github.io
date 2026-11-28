@@ -49,7 +49,9 @@
 <circle cx="156.1" cy="306.3" r="3.5" fill="#1d6fa5" stroke="#ffffff" stroke-width="1"/>
 <circle cx="312.8" cy="306.3" r="3.5" fill="#c25014" stroke="#ffffff" stroke-width="1"/>
 <text x="152.1" y="324.3" font-size="10.5" fill="#1d6fa5" text-anchor="end">冷 7.5 分</text>
-<text x="316.8" y="300.3" font-size="10.5" fill="#c25014" text-anchor="start">热 17.9 分</text>
+<rect x="242.8" y="272.3" width="72" height="22" rx="6" fill="#ffffff" fill-opacity="0.94" stroke="#c25014" stroke-opacity="0.45"/>
+<line x1="312.8" y1="294.3" x2="312.8" y2="300.3" stroke="#c25014" stroke-width="1" stroke-linecap="round"/>
+<text x="278.8" y="287.3" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">热 17.9 分</text>
 <text x="40" y="366" font-size="10.5" fill="#475569" text-anchor="start">同一条曲线 → 热水永远落在冷水后面</text>
 <text x="40" y="388" font-size="10.5" fill="#64748b" text-anchor="start">这不是热力学第一定律被推翻，而是提示缺少机制。</text>
 <rect x="388" y="66" width="352" height="420" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>

@@ -53,8 +53,10 @@
 <text x="358.6" y="172" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">热熏 50–80℃</text>
 <text x="358.6" y="198" font-size="10.5" fill="#ffffff" text-anchor="middle">2–12 小时，熟化上色</text>
 <rect x="594.2857142857142" y="136" width="85.71428571428571" height="80" rx="6" fill="#b42318" fill-opacity="0.82"/>
-<text x="637.1" y="172" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">热熏鱼 120–140℃</text>
-<text x="637.1" y="198" font-size="10.5" fill="#ffffff" text-anchor="middle">2–4 小时，即熏即食</text>
+<text x="637.1" y="154" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">热熏鱼</text>
+<text x="637.1" y="172" font-size="10.5" fill="#ffffff" text-anchor="middle">120–140℃</text>
+<text x="637.1" y="190" font-size="10.5" fill="#ffffff" text-anchor="middle">2–4 小时</text>
+<text x="637.1" y="208" font-size="10.5" fill="#ffffff" text-anchor="middle">即熏即食</text>
 <text x="96" y="256" font-size="10.5" fill="#475569" text-anchor="start">中间 30–50℃ 常称温熏；80℃ 以上可称焙熏。</text>
 <text x="96" y="288" font-size="10.5" fill="#1e293b" text-anchor="start">冷熏水分降到约 40%，可贮藏 1 个月以上；温熏水分 50% 以上，贮藏性较差。</text>
 <text x="96" y="320" font-size="10.5" fill="#64748b" text-anchor="start">热熏色泽明显好于冷熏，但肌肉蛋白热变性、脂肪溶解，口感更熟。</text>

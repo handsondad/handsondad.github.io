@@ -105,7 +105,7 @@ def build_encoding() -> str:
         if i < 3:
             els.append(f'<path d="M566,{y+62} L566,{y+74}" fill="none" stroke="{SLATE}" stroke-width="1.5"/>')
     els.append(pill(412, 442, "点相当于 175 线网点 5% 大小", fg=SLATE, bg=SLATE_SOFT, w=220, h=24, size=10.5))
-    return figure(590, "OID四向偏移编码把方向变成比特的图",
+    return figure(510, "OID四向偏移编码把方向变成比特的图",
         "左卡片画虚拟网格上四个墨点分别向上右下左偏移并标注对应00 01 10 11四种取值说明网格不印刷只供算法对齐右卡片用链条展示一个点2比特八个点16比特共65536种组合码块约1.3毫米见方并标注点仅相当于175线网点5%大小。",
         els)
 

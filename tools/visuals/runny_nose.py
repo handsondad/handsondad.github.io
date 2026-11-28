@@ -98,8 +98,9 @@ def build_mucus() -> str:
         els.append(f'<rect x="412" y="{y}" width="308" height="74" rx="8" fill="{bg}" stroke="{fg}"/>')
         els.append(txt(428, y + 27, name, size=11.5, color=fg, weight="700"))
         els.append(txt(428, y + 54, desc, size=10.5, color=BODY))
-    els.append(txt(412, 480, "所以“咽下去的鼻涕”本身并不可怕：健康黏液进入胃里会被胃酸处理。", size=10.5, color=MUTED))
-    return figure(590, "鼻腔黏液毯与纤毛清扫的生理功能图",
+    els.append(txt(412, 466, "所以“咽下去的鼻涕”本身并不可怕：", size=10.5, color=MUTED))
+    els.append(txt(412, 488, "健康黏液进入胃里会被胃酸处理。", size=10.5, color=MUTED))
+    return figure(510, "鼻腔黏液毯与纤毛清扫的生理功能图",
         "左卡片示意鼻腔黏液毯捕获灰尘花粉病毒纤毛将其推向咽喉并被吞咽标注每天约1升相当于2瓶500毫升矿泉水移动约5毫米每分钟更新20到30分钟右卡片列出加温加湿过滤捕获免疫防护自我清扫四项功能并说明健康黏液进入胃里会被胃酸处理。",
         els)
 

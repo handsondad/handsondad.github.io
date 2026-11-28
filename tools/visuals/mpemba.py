@@ -127,7 +127,11 @@ def build_paradox() -> str:
     els.append(_dot(xc, yc, fill=BLUE))
     els.append(_dot(xh, yh, fill=ORANGE))
     els.append(txt(xc - 4, yc + 18, f"冷 {t_cold:.1f} 分", size=10.5, color=BLUE, anchor="end"))
-    els.append(txt(xh + 4, yh - 6, f"热 {t_hot:.1f} 分", size=10.5, color=ORANGE))
+    bx = xh - 70
+    by = yh - 34
+    els.append(f'<rect x="{bx:.1f}" y="{by:.1f}" width="72" height="22" rx="6" fill="#ffffff" fill-opacity="0.94" stroke="{ORANGE}" stroke-opacity="0.45"/>')
+    els.append(_line(xh, by + 22, xh, yh - 6, stroke=ORANGE, sw=1))
+    els.append(txt(bx + 36, by + 15, f"热 {t_hot:.1f} 分", size=10.5, color=ORANGE, anchor="middle", weight="700"))
     els.append(txt(40, 366, "同一条曲线 → 热水永远落在冷水后面", size=10.5, color=SLATE))
     els.append(txt(40, 388, "这不是热力学第一定律被推翻，而是提示缺少机制。", size=10.5, color=MUTED))
 

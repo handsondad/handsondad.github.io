@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="526" viewBox="0 0 760 526" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">烟熏防腐的三层屏障机制图</title>
 <desc id="desc">左侧用同心剖面示意肉制品内部水分营养与微生物进入路径被外层挡住右侧四张卡片依次说明脱水干燥冷熏水分约40温熏50以上蛋白质变性膜由加热与醛酸酚形成树脂膜由甲醛与酚类反应形成以及酚醛酸与盐亚硝酸盐协同抑菌底部强调烟熏制品并非无菌而是多重障碍叠加。</desc>
 <defs>
@@ -30,7 +30,7 @@
     stroke-linejoin: round;
   }
 </style>
-<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="0.5" y="0.5" width="759" height="525" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
 <text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">烟熏为什么能防腐：干燥、变性膜、树脂膜，三道门一起关</text>
 <text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">脱水最重要；表层蛋白质变性与甲醛-酚树脂再补两道物理化学屏障。</text>
 <rect x="24" y="74" width="340" height="430" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
@@ -42,7 +42,7 @@
 <text x="194" y="250" font-size="10.5" fill="#64748b" text-anchor="middle">微生物想进来的路</text>
 <path d="M194,290 L194,400" stroke="#b42318" stroke-width="2" stroke-dasharray="5 5"/>
 <path d="M194,405 L194,280" stroke="#b42318" stroke-width="2" stroke-dasharray="5 5"/>
-<text x="194" y="430" font-size="10.5" fill="#b42318" text-anchor="middle" font-weight="700">被三层挡住</text>
+<text x="194" y="422" font-size="10.5" fill="#b42318" text-anchor="middle" font-weight="700">被三层挡住</text>
 <rect x="396" y="74" width="340" height="430" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="412" y="100" width="308" height="82" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
 <text x="428" y="128" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">① 脱水干燥</text>
