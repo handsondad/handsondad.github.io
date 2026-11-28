@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">点读笔品牌封闭生态的三层绑定与贝灵开放式形态图</title>
+<desc id="desc">三张卡片说明码值规划点读包与固件解码规则三层绑定导致跨品牌不能通用底部以贝灵B60 64G套装B20P开放式WiFi 32G支持分级读物以及录音贴自制内容为例说明开放式点读笔仍依赖OID码到音频ID的映射并提醒选购先看点读包来源。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">为什么 A 品牌的笔点不了 B 品牌的书</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">不是技术做不到，是码值、点读包、固件三样被故意咬合在一起。</text>
+<rect x="24" y="74" width="224" height="250" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="88" width="196" height="34" rx="7" fill="#eaf4fb"/>
+<text x="136" y="111" font-size="11" fill="#1d6fa5" text-anchor="middle" font-weight="700">① 码值规划</text>
+<text x="44" y="154" font-size="10.5" fill="#1e293b" text-anchor="start">铺码软件按码值把点阵</text>
+<text x="44" y="200" font-size="10.5" fill="#1e293b" text-anchor="start">铺满整页，任意小块唯一</text>
+<text x="44" y="246" font-size="10.5" fill="#1e293b" text-anchor="start">不同厂家分配不同号段</text>
+<rect x="268" y="74" width="224" height="250" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="282" y="88" width="196" height="34" rx="7" fill="#f3e8ff"/>
+<text x="380" y="111" font-size="11" fill="#6d28d9" text-anchor="middle" font-weight="700">② 点读包</text>
+<text x="288" y="154" font-size="10.5" fill="#1e293b" text-anchor="start">把书对应音频打包成文件</text>
+<text x="288" y="200" font-size="10.5" fill="#1e293b" text-anchor="start">按页码/段落/句子编号索引</text>
+<text x="288" y="246" font-size="10.5" fill="#1e293b" text-anchor="start">编码解码后据此找录音</text>
+<rect x="512" y="74" width="224" height="250" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="526" y="88" width="196" height="34" rx="7" fill="#e7f6ee"/>
+<text x="624" y="111" font-size="11" fill="#18794e" text-anchor="middle" font-weight="700">③ 固件解码规则</text>
+<text x="532" y="154" font-size="10.5" fill="#1e293b" text-anchor="start">解码算法与加密约定</text>
+<text x="532" y="200" font-size="10.5" fill="#1e293b" text-anchor="start">写在笔的固件里</text>
+<text x="532" y="246" font-size="10.5" fill="#1e293b" text-anchor="start">三者对不上就无声或乱读</text>
+<rect x="24" y="344" width="712" height="222" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="370" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">以贝灵为例：一台“开放式”点读笔的实际形态</text>
+<rect x="40" y="390" width="214" height="76" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="147" y="419" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">B60</text>
+<text x="147" y="446" font-size="10.5" fill="#1e293b" text-anchor="middle">64G 存储，套装附多册绘本</text>
+<rect x="270" y="390" width="214" height="76" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="377" y="419" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">B20P</text>
+<text x="377" y="446" font-size="10.5" fill="#1e293b" text-anchor="middle">开放式 WiFi，32G，支持分级读物</text>
+<rect x="500" y="390" width="214" height="76" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="607" y="419" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">录音贴</text>
+<text x="607" y="446" font-size="10.5" fill="#1e293b" text-anchor="middle">把自建码贴到普通物品上，点读自制内容</text>
+<text x="40" y="494" font-size="10.5" fill="#1e293b" text-anchor="start">“开放式”通常指可自行下载点读包或配录音贴扩展，底层仍依赖同一套 OID 码—音频 ID 映射。</text>
+<text x="40" y="522" font-size="10.5" fill="#64748b" text-anchor="start">选购时先看码值/点读包来源，再看容量：内存大不等于内容多。</text>
+</svg>

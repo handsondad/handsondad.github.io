@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">点读笔从照光到发声的五步硬件链路图</title>
+<desc id="desc">五张卡片依次为红外LED照亮书页CMOS以176乘176像素拍照16位DSP解码校验MCU把码值映射为音频ID并查Flash或SD卡最后DAC加功放经喇叭播放底部三层映射物理位置到数字码值再到音频文件并说明点读笔不识字只认码值以及专利笔头与PCBA参数。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">一支笔里发生了什么：200 毫秒内的五步接力</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">红外 LED 照亮 → CMOS 拍照 → DSP 解码 → MCU 查音频 → DAC 放大出声。</text>
+<rect x="24" y="74" width="128" height="230" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="34" y="88" width="108" height="32" rx="7" fill="#eaf4fb"/>
+<text x="88" y="110" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">① IR LED</text>
+<text x="88" y="154" font-size="10.5" fill="#1e293b" text-anchor="middle">850nm 红外</text>
+<text x="88" y="194" font-size="10.5" fill="#1e293b" text-anchor="middle">照向书页码点</text>
+<line x1="152.0" y1="190.0" x2="194.0" y2="190.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="170" y="74" width="128" height="230" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="180" y="88" width="108" height="32" rx="7" fill="#f3e8ff"/>
+<text x="234" y="110" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="700">② CMOS</text>
+<text x="234" y="154" font-size="10.5" fill="#1e293b" text-anchor="middle">176×176 像素</text>
+<text x="234" y="194" font-size="10.5" fill="#1e293b" text-anchor="middle">7.25μm 像素点</text>
+<line x1="298.0" y1="190.0" x2="340.0" y2="190.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="316" y="74" width="128" height="230" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="326" y="88" width="108" height="32" rx="7" fill="#fef1e8"/>
+<text x="380" y="110" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">③ DSP</text>
+<text x="380" y="154" font-size="10.5" fill="#1e293b" text-anchor="middle">16 位图像解码</text>
+<text x="380" y="194" font-size="10.5" fill="#1e293b" text-anchor="middle">二值化 + 校验</text>
+<line x1="444.0" y1="190.0" x2="486.0" y2="190.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="462" y="74" width="128" height="230" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="472" y="88" width="108" height="32" rx="7" fill="#e7f6ee"/>
+<text x="526" y="110" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">④ MCU</text>
+<text x="526" y="154" font-size="10.5" fill="#1e293b" text-anchor="middle">码值 → 音频 ID</text>
+<text x="526" y="194" font-size="10.5" fill="#1e293b" text-anchor="middle">查 Flash/SD 卡</text>
+<line x1="590.0" y1="190.0" x2="632.0" y2="190.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="608" y="74" width="128" height="230" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="618" y="88" width="108" height="32" rx="7" fill="#fee9e7"/>
+<text x="672" y="110" font-size="10.5" fill="#b42318" text-anchor="middle" font-weight="700">⑤ 喇叭</text>
+<text x="672" y="154" font-size="10.5" fill="#1e293b" text-anchor="middle">DAC + 功放</text>
+<text x="672" y="194" font-size="10.5" fill="#1e293b" text-anchor="middle">播放对应声音</text>
+<rect x="24" y="324" width="712" height="242" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="350" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">三层映射，才是“点哪读哪”的真相</text>
+<rect x="40" y="372" width="212" height="76" rx="8" fill="#f1f5f9" stroke="#1d6fa5"/>
+<text x="146" y="401" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">物理位置</text>
+<text x="146" y="428" font-size="10.5" fill="#1e293b" text-anchor="middle">纸面某一小块的点阵</text>
+<line x1="252.0" y1="410.0" x2="268.0" y2="410.0" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="268" y="372" width="212" height="76" rx="8" fill="#f1f5f9" stroke="#6d28d9"/>
+<text x="374" y="401" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">数字码值</text>
+<text x="374" y="428" font-size="10.5" fill="#1e293b" text-anchor="middle">16 bit / 65,536 组</text>
+<line x1="480.0" y1="410.0" x2="496.0" y2="410.0" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="496" y="372" width="212" height="76" rx="8" fill="#f1f5f9" stroke="#18794e"/>
+<text x="602" y="401" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">音频文件</text>
+<text x="602" y="428" font-size="10.5" fill="#1e293b" text-anchor="middle">点读包里的录音编号</text>
+<text x="40" y="478" font-size="10.5" fill="#1e293b" text-anchor="start">所以点读笔并不“识字”——它只认码值，再按表放音；OCR 扫读笔是另一类技术。</text>
+<text x="40" y="506" font-size="10.5" fill="#64748b" text-anchor="start">专利笔头采用 176×176 像素矩阵（有效 170×168）、8-bit ADC、12MHz 像素时钟，支持全局/滚动快门。</text>
+<text x="40" y="534" font-size="10.5" fill="#64748b" text-anchor="start">组创方案的 PCBA 则集成主控 MCU、Nandflash、TF 卡、Sonix 三代笔头与 USB 2.0。</text>
+</svg>

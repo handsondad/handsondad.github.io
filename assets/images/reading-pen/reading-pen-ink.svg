@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">CMY油墨与碳黑底码在可见光和红外光下的对比图</title>
+<desc id="desc">左卡片示意人眼可见光下看到青黄品红彩图碳黑点稀疏视觉干扰约1.5右卡片示意点读笔红外光下彩图透明只剩高反差黑白点阵底部说明CMY不含碳红外透明碳黑强吸红外以及配套书把K黑版留空铺底码普通书无此层所以读不出。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">为什么肉眼看不见：同一页纸，可见光与红外光下是两幅画</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">彩图用不含碳的 CMY 油墨，底码用含碳黑墨；碳吸红外，CMY 在红外下近乎透明。</text>
+<rect x="24" y="74" width="340" height="372" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="100" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">人眼（可见光）</text>
+<rect x="40" y="116" width="308" height="210" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<circle cx="94" cy="178" r="26" fill="#1d6fa5" fill-opacity="0.5"/>
+<text x="94" y="230" font-size="10.5" fill="#64748b" text-anchor="middle">青</text>
+<circle cx="178" cy="178" r="26" fill="#b7791f" fill-opacity="0.5"/>
+<text x="178" y="230" font-size="10.5" fill="#64748b" text-anchor="middle">黄</text>
+<circle cx="262" cy="178" r="26" fill="#18794e" fill-opacity="0.5"/>
+<text x="262" y="230" font-size="10.5" fill="#64748b" text-anchor="middle">品红</text>
+<text x="194" y="276" font-size="11" fill="#1e293b" text-anchor="middle">鲜艳的彩色图画</text>
+<text x="194" y="302" font-size="10.5" fill="#64748b" text-anchor="middle">碳黑点稀疏叠加，视觉干扰约 1.5%</text>
+<rect x="396" y="74" width="340" height="372" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="412" y="100" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">点读笔（红外光）</text>
+<rect x="412" y="116" width="308" height="210" rx="10" fill="#f1f5f9" stroke="#e2e8f0"/>
+<circle cx="440" cy="139" r="4" fill="#111827"/>
+<circle cx="470" cy="139" r="4" fill="#111827"/>
+<circle cx="500" cy="139" r="4" fill="#111827"/>
+<circle cx="530" cy="139" r="4" fill="#111827"/>
+<circle cx="560" cy="139" r="4" fill="#111827"/>
+<circle cx="590" cy="139" r="4" fill="#111827"/>
+<circle cx="620" cy="139" r="4" fill="#111827"/>
+<circle cx="650" cy="139" r="4" fill="#111827"/>
+<circle cx="680" cy="139" r="4" fill="#111827"/>
+<circle cx="433" cy="174" r="4" fill="#111827"/>
+<circle cx="463" cy="174" r="4" fill="#111827"/>
+<circle cx="493" cy="174" r="4" fill="#111827"/>
+<circle cx="523" cy="174" r="4" fill="#111827"/>
+<circle cx="553" cy="174" r="4" fill="#111827"/>
+<circle cx="583" cy="174" r="4" fill="#111827"/>
+<circle cx="613" cy="174" r="4" fill="#111827"/>
+<circle cx="643" cy="174" r="4" fill="#111827"/>
+<circle cx="673" cy="174" r="4" fill="#111827"/>
+<circle cx="447" cy="202" r="4" fill="#111827"/>
+<circle cx="477" cy="202" r="4" fill="#111827"/>
+<circle cx="507" cy="202" r="4" fill="#111827"/>
+<circle cx="537" cy="202" r="4" fill="#111827"/>
+<circle cx="567" cy="202" r="4" fill="#111827"/>
+<circle cx="597" cy="202" r="4" fill="#111827"/>
+<circle cx="627" cy="202" r="4" fill="#111827"/>
+<circle cx="657" cy="202" r="4" fill="#111827"/>
+<circle cx="687" cy="202" r="4" fill="#111827"/>
+<circle cx="440" cy="237" r="4" fill="#111827"/>
+<circle cx="470" cy="237" r="4" fill="#111827"/>
+<circle cx="500" cy="237" r="4" fill="#111827"/>
+<circle cx="530" cy="237" r="4" fill="#111827"/>
+<circle cx="560" cy="237" r="4" fill="#111827"/>
+<circle cx="590" cy="237" r="4" fill="#111827"/>
+<circle cx="620" cy="237" r="4" fill="#111827"/>
+<circle cx="650" cy="237" r="4" fill="#111827"/>
+<circle cx="680" cy="237" r="4" fill="#111827"/>
+<circle cx="440" cy="251" r="4" fill="#111827"/>
+<circle cx="470" cy="251" r="4" fill="#111827"/>
+<circle cx="500" cy="251" r="4" fill="#111827"/>
+<circle cx="530" cy="251" r="4" fill="#111827"/>
+<circle cx="560" cy="251" r="4" fill="#111827"/>
+<circle cx="590" cy="251" r="4" fill="#111827"/>
+<circle cx="620" cy="251" r="4" fill="#111827"/>
+<circle cx="650" cy="251" r="4" fill="#111827"/>
+<circle cx="680" cy="251" r="4" fill="#111827"/>
+<circle cx="433" cy="286" r="4" fill="#111827"/>
+<circle cx="463" cy="286" r="4" fill="#111827"/>
+<circle cx="493" cy="286" r="4" fill="#111827"/>
+<circle cx="523" cy="286" r="4" fill="#111827"/>
+<circle cx="553" cy="286" r="4" fill="#111827"/>
+<circle cx="583" cy="286" r="4" fill="#111827"/>
+<circle cx="613" cy="286" r="4" fill="#111827"/>
+<circle cx="643" cy="286" r="4" fill="#111827"/>
+<circle cx="673" cy="286" r="4" fill="#111827"/>
+<text x="566" y="302" font-size="10.5" fill="#64748b" text-anchor="middle">只剩高反差的黑白点阵</text>
+<rect x="24" y="466" width="712" height="100" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="492" font-size="11" fill="#1e293b" text-anchor="start">关键点：CMY 不含碳，在红外波段近乎透明；碳黑点强烈吸收红外。</text>
+<text x="40" y="520" font-size="10.5" fill="#475569" text-anchor="start">所以彩图“消失”、暗码“浮现”——印刷与识读互不干扰，这是隐形码能藏在图画下的光学基础。</text>
+<text x="40" y="548" font-size="10.5" fill="#64748b" text-anchor="start">配套书通常把 K 黑版留空，专用于铺 OID 底码；普通书没有这层底码，点读笔自然读不出来。</text>
+</svg>

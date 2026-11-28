@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">OID四向偏移编码把方向变成比特的图</title>
+<desc id="desc">左卡片画虚拟网格上四个墨点分别向上右下左偏移并标注对应00 01 10 11四种取值说明网格不印刷只供算法对齐右卡片用链条展示一个点2比特八个点16比特共65536种组合码块约1.3毫米见方并标注点仅相当于175线网点5%大小。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">点读笔读的不是字，是“点往哪边偏了一点”</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">OID 码铺在看不见的虚拟网格上；每个墨点向上/下/左/右微偏，携带 2 bit。</text>
+<rect x="24" y="74" width="340" height="414" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="100" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">虚拟网格：点的偏移方向 = 2 bit</text>
+<line x1="60.0" y1="150.0" x2="252.0" y2="150.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="60.0" y1="150.0" x2="60.0" y2="342.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="60.0" y1="198.0" x2="252.0" y2="198.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="108.0" y1="150.0" x2="108.0" y2="342.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="60.0" y1="246.0" x2="252.0" y2="246.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="156.0" y1="150.0" x2="156.0" y2="342.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="60.0" y1="294.0" x2="252.0" y2="294.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="204.0" y1="150.0" x2="204.0" y2="342.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="60.0" y1="342.0" x2="252.0" y2="342.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="252.0" y1="150.0" x2="252.0" y2="342.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="108.0" cy="189.0" r="5" fill="#1d6fa5" stroke="#ffffff" stroke-width="1"/>
+<text x="108" y="177" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">上</text>
+<circle cx="213.0" cy="198.0" r="5" fill="#18794e" stroke="#ffffff" stroke-width="1"/>
+<text x="213" y="186" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">右</text>
+<circle cx="108.0" cy="303.0" r="5" fill="#c25014" stroke="#ffffff" stroke-width="1"/>
+<text x="108" y="291" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">下</text>
+<circle cx="195.0" cy="294.0" r="5" fill="#6d28d9" stroke="#ffffff" stroke-width="1"/>
+<text x="195" y="282" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="700">左</text>
+<text x="40" y="384" font-size="10.5" fill="#1e293b" text-anchor="start">四个方向 = 四种取值（00 / 01 / 10 / 11）</text>
+<text x="40" y="412" font-size="10.5" fill="#64748b" text-anchor="start">网格本身不印，只供解码算法对齐</text>
+<text x="40" y="450" font-size="10.5" fill="#64748b" text-anchor="start">示意：方向—比特映射按资料所示；不同方案约定可有差异</text>
+<rect x="396" y="74" width="340" height="414" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="412" y="100" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">从点到码值</text>
+<rect x="412" y="128" width="308" height="62" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="428" y="153" font-size="10.5" fill="#1e293b" text-anchor="start">1 个偏移点</text>
+<text x="428" y="177" font-size="12" fill="#1d6fa5" text-anchor="start" font-weight="700">2 bit</text>
+<path d="M566,190 L566,202" fill="none" stroke="#475569" stroke-width="1.5"/>
+<rect x="412" y="204" width="308" height="62" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="428" y="229" font-size="10.5" fill="#1e293b" text-anchor="start">8 个点组成一个码块</text>
+<text x="428" y="253" font-size="12" fill="#18794e" text-anchor="start" font-weight="700">16 bit</text>
+<path d="M566,266 L566,278" fill="none" stroke="#475569" stroke-width="1.5"/>
+<rect x="412" y="280" width="308" height="62" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="428" y="305" font-size="10.5" fill="#1e293b" text-anchor="start">16 bit 可表示</text>
+<text x="428" y="329" font-size="12" fill="#c25014" text-anchor="start" font-weight="700">2¹⁶ = 65,536 种</text>
+<path d="M566,342 L566,354" fill="none" stroke="#475569" stroke-width="1.5"/>
+<rect x="412" y="356" width="308" height="62" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="428" y="381" font-size="10.5" fill="#1e293b" text-anchor="start">一个码块约</text>
+<text x="428" y="405" font-size="12" fill="#6d28d9" text-anchor="start" font-weight="700">1.3 × 1.3 mm</text>
+<rect x="412.0" y="442.0" width="220" height="24" rx="12.0" fill="#f1f5f9" stroke="#475569" stroke-width="1" stroke-opacity="0.35"/>
+<text x="522.0" y="458.3" font-size="10.5" fill="#475569" text-anchor="middle" font-weight="600">点相当于 175 线网点 5% 大小</text>
+</svg>
