@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">蓝色素与黄色素叠加形成腊八蒜翠绿的图</title>
+<desc id="desc">左卡片介绍先生成且不稳定的蓝色素由含硫前体与氨基酸生成并贡献590纳米一侧吸收右卡片介绍丙酮酸与吡咯类前体二聚形成的三种黄色素Y1分子式C16H16N2O4 Y2 C22H28N2O4 Y3 C24H32N2O4吸收400到434纳米两股箭头汇入中间的蓝加黄等于翠绿底部给出白瓣到蓝绿到翠绿约15天到黄绿约40天偏黄的时间线。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">翠绿是两笔颜色：蓝色素尚未退场，黄色素已经登场</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">先生成的蓝色素不稳定，会继续转化；黄色素由丙酮酸与吡咯类前体二聚而成。</text>
+<rect x="24" y="74" width="340" height="250" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="100" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">① 蓝色素（蒜蓝素）</text>
+<rect x="40" y="116" width="308" height="86" rx="8" fill="#1d6fa5"/>
+<text x="194" y="168" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">先出现 · 不稳定</text>
+<text x="40" y="228" font-size="10.5" fill="#1e293b" text-anchor="start">含硫前体 + 氨基酸 → 吡咯类色素前体</text>
+<text x="40" y="256" font-size="10.5" fill="#64748b" text-anchor="start">存放中蓝色素比例逐渐下降</text>
+<text x="40" y="288" font-size="10.5" fill="#64748b" text-anchor="start">≈ 590 nm 一侧的吸收贡献</text>
+<rect x="396" y="74" width="340" height="250" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="412" y="100" font-size="11.5" fill="#b7791f" text-anchor="start" font-weight="700">② 黄色素（Y1/Y2/Y3）</text>
+<rect x="412" y="116" width="308" height="86" rx="8" fill="#b7791f"/>
+<text x="566" y="168" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">后出现 · 更稳定</text>
+<text x="412" y="228" font-size="10.5" fill="#1e293b" text-anchor="start">丙酮酸 + 2-(1H-吡咯基)羧酸 → 二聚</text>
+<text x="412" y="256" font-size="10.5" fill="#1e293b" text-anchor="start">Y1 C₁₆H₁₆N₂O₄  Y2 C₂₂H₂₈N₂O₄</text>
+<text x="412" y="288" font-size="10.5" fill="#64748b" text-anchor="start">Y3 C₂₄H₃₂N₂O₄ · 吸收 400–434 nm</text>
+<path d="M194,324 L366,364" fill="none" stroke="#1d6fa5" stroke-width="2.2"/>
+<path d="M566,324 L394,364" fill="none" stroke="#b7791f" stroke-width="2.2"/>
+<rect x="270" y="360" width="220" height="76" rx="10" fill="#18794e"/>
+<text x="380" y="394" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">蓝 + 黄 = 翠绿</text>
+<text x="380" y="420" font-size="10.5" fill="#ffffff" text-anchor="middle">蓝黄并存，才是腊八蒜的绿</text>
+<rect x="24" y="456" width="712" height="110" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="482" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">颜色时间线</text>
+<text x="40" y="510" font-size="10.5" fill="#1e293b" text-anchor="start">白瓣 → 蓝绿 → 翠绿（约 15 天较充分） → 黄绿 → 偏黄（约 40 天）</text>
+<text x="40" y="538" font-size="10.5" fill="#64748b" text-anchor="start">温度越高、放得越久，蓝色素退得越快；若有异味或质地明显改变，那是变质，不是正常变色。</text>
+</svg>

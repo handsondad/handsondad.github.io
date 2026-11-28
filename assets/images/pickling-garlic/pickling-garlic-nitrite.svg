@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">腌菜亚硝酸盐先升后降的亚硝峰曲线图</title>
+<desc id="desc">曲线图展示腌菜亚硝酸盐浓度随天数先升后降第1到2天较低第3到8天猛涨第5到7天峰值可超过100毫克每千克约为国标20毫克每千克的5倍第10到20天乳酸菌产酸后逐步分解20天后降至限量以内底部给出四段读法并说明洗澡泡菜靠的是前两天空档。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">腌菜安全的关键曲线：亚硝酸盐先升后降，别踩在峰上</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">杂菌先把硝酸盐还原成亚硝酸盐；乳酸菌产酸掌权后，再把亚硝酸盐分解掉。</text>
+<rect x="70" y="96" width="620" height="280" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+<path d="M70.0,357.3 L114.3,343.3 L158.6,271.0 L202.9,166.0 L225.0,131.0 L269.3,189.3 L335.7,271.0 L424.3,317.7 L512.9,341.0 L601.4,350.3 L690.0,355.0" fill="none" stroke="#b42318" stroke-width="2.6" stroke-linejoin="round"/>
+<line x1="70.0" y1="329.3" x2="690.0" y2="329.3" stroke="#18794e" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="686" y="322.3" font-size="10.5" fill="#18794e" text-anchor="end">国标 20 mg/kg</text>
+<line x1="70.0" y1="376.0" x2="70.0" y2="382.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="70.0" y="396" font-size="10.5" fill="#64748b" text-anchor="middle">第0天</text>
+<line x1="225.0" y1="376.0" x2="225.0" y2="382.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="225.0" y="396" font-size="10.5" fill="#64748b" text-anchor="middle">第7天</text>
+<line x1="380.0" y1="376.0" x2="380.0" y2="382.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="380.0" y="396" font-size="10.5" fill="#64748b" text-anchor="middle">第14天</text>
+<line x1="535.0" y1="376.0" x2="535.0" y2="382.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="535.0" y="396" font-size="10.5" fill="#64748b" text-anchor="middle">第21天</text>
+<line x1="690.0" y1="376.0" x2="690.0" y2="382.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="690.0" y="396" font-size="10.5" fill="#64748b" text-anchor="middle">第28天</text>
+<circle cx="225.0" cy="131.0" r="4.5" fill="#b42318" stroke="#ffffff" stroke-width="1"/>
+<text x="233.0" y="125.0" font-size="10.5" fill="#b42318" text-anchor="start" font-weight="700">峰值可超 100 mg/kg</text>
+<text x="60" y="84" font-size="10.5" fill="#64748b" text-anchor="start">亚硝酸盐 mg/kg（示意）</text>
+<rect x="24" y="408" width="712" height="158" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="434" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">四段读法</text>
+<text x="40" y="460" font-size="10.5" fill="#1e293b" text-anchor="start">第 1–2 天：含量低，“洗澡泡菜”泡一晚就捞，靠的是这个空档。</text>
+<text x="40" y="486" font-size="10.5" fill="#b42318" text-anchor="start">第 3–8 天：杂菌活跃，亚硝酸盐猛涨，第 5–7 天常到峰顶——别动筷子。</text>
+<text x="40" y="512" font-size="10.5" fill="#1e293b" text-anchor="start">第 10–20 天：乳酸菌成为优势菌，pH 下降，亚硝酸盐被逐步分解。</text>
+<text x="40" y="538" font-size="10.5" fill="#64748b" text-anchor="start">20 天后：普遍降到国标限量以内。峰值约为限量的 5 倍，吃对时间比“完全不吃”更现实。</text>
+</svg>

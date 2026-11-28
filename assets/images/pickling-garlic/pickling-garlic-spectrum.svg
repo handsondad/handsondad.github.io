@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="628" viewBox="0 0 760 628" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">六类腌制食品变色机制对照图谱</title>
+<desc id="desc">六张卡片对照不同腌制变色机制腊八蒜变绿来自含硫前体与氨基酸形成蓝黄混合色素洋葱变粉来自同一PeCSO前体遇槲皮素腌黄瓜和橄榄因酸使叶绿素脱镁变为黄褐皮蛋因强碱水解蛋白美拉德反应和硫化氢与铁锌生成硫化物蛋黄墨绿松花为氢氧化镁晶体酸菜泡菜靠乳酸发酵并经历亚硝峰火腿培根因亚硝酸盐产生一氧化氮结合肌红蛋白形成加热后仍稳定的粉红。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="627" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">一张腌制变色图谱：同样是“腌”，走的是完全不同的化学路</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">蒜走含硫×氨基酸，皮蛋走碱×硫×金属，腌菜走叶绿素脱镁，腌肉走亚硝基肌红蛋白。</text>
+<rect x="24" y="74" width="336" height="182" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="88" width="308" height="32" rx="7" fill="#eaf4fb"/>
+<text x="52" y="110" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">腊八蒜 · 变绿</text>
+<text x="52" y="150" font-size="10.5" fill="#1e293b" text-anchor="start">含硫前体 + 氨基酸</text>
+<text x="52" y="184" font-size="10.5" fill="#1e293b" text-anchor="start">蓝 + 黄 = 绿</text>
+<text x="52" y="218" font-size="10.5" fill="#1e293b" text-anchor="start">低温与醋共同触发</text>
+<rect x="372" y="74" width="336" height="182" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="386" y="88" width="308" height="32" rx="7" fill="#f3e8ff"/>
+<text x="400" y="110" font-size="11.5" fill="#6d28d9" text-anchor="start" font-weight="700">洋葱 · 变粉</text>
+<text x="400" y="150" font-size="10.5" fill="#1e293b" text-anchor="start">同一个 PeCSO 前体</text>
+<text x="400" y="184" font-size="10.5" fill="#1e293b" text-anchor="start">这次遇的是槲皮素</text>
+<text x="400" y="218" font-size="10.5" fill="#1e293b" text-anchor="start">红粉色素而非绿</text>
+<rect x="24" y="278" width="336" height="182" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="292" width="308" height="32" rx="7" fill="#fdf3dc"/>
+<text x="52" y="314" font-size="11.5" fill="#b7791f" text-anchor="start" font-weight="700">腌黄瓜 / 橄榄 · 褪绿变黄褐</text>
+<text x="52" y="354" font-size="10.5" fill="#1e293b" text-anchor="start">酸把叶绿素中的 Mg²⁺</text>
+<text x="52" y="388" font-size="10.5" fill="#1e293b" text-anchor="start">换成 H⁺ 成脱镁叶绿素</text>
+<text x="52" y="422" font-size="10.5" fill="#1e293b" text-anchor="start">pH 5.1 时几乎全失绿</text>
+<rect x="372" y="278" width="336" height="182" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="386" y="292" width="308" height="32" rx="7" fill="#f1f5f9"/>
+<text x="400" y="314" font-size="11.5" fill="#475569" text-anchor="start" font-weight="700">皮蛋 · 茶褐蛋黄墨绿</text>
+<text x="400" y="354" font-size="10.5" fill="#1e293b" text-anchor="start">强碱水解蛋白 + 美拉德</text>
+<text x="400" y="388" font-size="10.5" fill="#1e293b" text-anchor="start">H₂S 与铁锌生成硫化物</text>
+<text x="400" y="422" font-size="10.5" fill="#1e293b" text-anchor="start">松花是氢氧化镁晶体</text>
+<rect x="24" y="482" width="336" height="182" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="496" width="308" height="32" rx="7" fill="#e7f6ee"/>
+<text x="52" y="518" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">酸菜 / 泡菜 · 乳酸发酵</text>
+<text x="52" y="558" font-size="10.5" fill="#1e293b" text-anchor="start">乳酸菌产酸抑制杂菌</text>
+<text x="52" y="592" font-size="10.5" fill="#1e293b" text-anchor="start">亚硝峰先升后降</text>
+<text x="52" y="626" font-size="10.5" fill="#1e293b" text-anchor="start">20 天后更稳妥</text>
+<rect x="372" y="482" width="336" height="182" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="386" y="496" width="308" height="32" rx="7" fill="#fee9e7"/>
+<text x="400" y="518" font-size="11.5" fill="#b42318" text-anchor="start" font-weight="700">火腿 / 培根 · 持久粉红</text>
+<text x="400" y="558" font-size="10.5" fill="#1e293b" text-anchor="start">亚硝酸盐 → NO</text>
+<text x="400" y="592" font-size="10.5" fill="#1e293b" text-anchor="start">NO 结合肌红蛋白</text>
+<text x="400" y="626" font-size="10.5" fill="#1e293b" text-anchor="start">加热后仍保持粉红</text>
+</svg>

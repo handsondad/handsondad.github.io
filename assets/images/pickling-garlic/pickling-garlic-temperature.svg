@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">低温贮藏提升蒜绿变前体1-PeCSO的柱状图</title>
+<desc id="desc">柱状图展示2023年Food Chemistry论文中大蒜在4摄氏度8摄氏度16摄氏度24摄氏度30摄氏度贮藏25天后1-PeCSO含量分别为753.60 921.85 756.75 394.35和290.70 mAU低温三组均值约811高于高温两组均值约343约2.4倍其中8摄氏度最高说明并非越冷越好底部说明低温通过谷胱甘肽与NADPH代谢供能以及转录组发现的基因上调。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">低温到底做了什么：五个温度下的色素前体账</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">2023 年《Food Chemistry》把蒜在 4/8/16/24/30℃ 存 25 天，测关键前体 1-PeCSO。</text>
+<rect x="80" y="96" width="600" height="300" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+<line x1="80.0" y1="396.0" x2="680.0" y2="396.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="70" y="400.0" font-size="10.5" fill="#64748b" text-anchor="end">0</text>
+<line x1="80.0" y1="321.0" x2="680.0" y2="321.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="70" y="325.0" font-size="10.5" fill="#64748b" text-anchor="end">250</text>
+<line x1="80.0" y1="246.0" x2="680.0" y2="246.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="70" y="250.0" font-size="10.5" fill="#64748b" text-anchor="end">500</text>
+<line x1="80.0" y1="171.0" x2="680.0" y2="171.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="70" y="175.0" font-size="10.5" fill="#64748b" text-anchor="end">750</text>
+<line x1="80.0" y1="96.0" x2="680.0" y2="96.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="70" y="100.0" font-size="10.5" fill="#64748b" text-anchor="end">1000</text>
+<text x="40" y="84" font-size="10.5" fill="#64748b" text-anchor="start">1-PeCSO (mAU)</text>
+<rect x="113.0" y="169.92" width="58" height="226.08" rx="5" fill="#1d6fa5" fill-opacity="0.85"/>
+<text x="142" y="161.9" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">754</text>
+<text x="142" y="416" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="700">4℃</text>
+<rect x="229.0" y="119.445" width="58" height="276.555" rx="5" fill="#1d6fa5" fill-opacity="0.85"/>
+<text x="258" y="111.4" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">922</text>
+<text x="258" y="416" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="700">8℃</text>
+<rect x="345.0" y="168.975" width="58" height="227.025" rx="5" fill="#1d6fa5" fill-opacity="0.85"/>
+<text x="374" y="161.0" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">757</text>
+<text x="374" y="416" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="700">16℃</text>
+<rect x="461.0" y="277.695" width="58" height="118.305" rx="5" fill="#b7791f" fill-opacity="0.85"/>
+<text x="490" y="269.7" font-size="10.5" fill="#b7791f" text-anchor="middle" font-weight="700">394</text>
+<text x="490" y="416" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="700">24℃</text>
+<rect x="577.0" y="308.78999999999996" width="58" height="87.21000000000001" rx="5" fill="#b7791f" fill-opacity="0.85"/>
+<text x="606" y="300.8" font-size="10.5" fill="#b7791f" text-anchor="middle" font-weight="700">291</text>
+<text x="606" y="416" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="700">30℃</text>
+<rect x="430.0" y="70.0" width="130" height="22" rx="11.0" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1" stroke-opacity="0.35"/>
+<text x="495.0" y="85.0" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="600">低温组 4/8/16℃</text>
+<rect x="570.0" y="70.0" width="126" height="22" rx="11.0" fill="#fdf3dc" stroke="#b7791f" stroke-width="1" stroke-opacity="0.35"/>
+<text x="633.0" y="85.0" font-size="10.5" fill="#b7791f" text-anchor="middle" font-weight="600">常温组 24/30℃</text>
+<rect x="24" y="418" width="712" height="148" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="444" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">读图要点</text>
+<text x="40" y="470" font-size="10.5" fill="#1e293b" text-anchor="start">低温三组前体都在 750–922 mAU，高温两组只有 291–394 mAU；组均约 811 对 343，差 2.4 倍。</text>
+<text x="40" y="496" font-size="10.5" fill="#1e293b" text-anchor="start">8℃ 反而最高：并非越冷越好，低温通过谷胱甘肽与 NADPH 代谢给前体合成供能。</text>
+<text x="40" y="522" font-size="10.5" fill="#1e293b" text-anchor="start">转录组研究另发现：4℃ 存 0/10/15/40 天，绿变逐渐加深，7 个蒜氨酸酶基因与 5 个 GGT 基因上调。</text>
+<text x="40" y="548" font-size="10.5" fill="#64748b" text-anchor="start">所以腊八前后腌制不是玄学：那段时间的温度刚好把前体储备推到高位。</text>
+</svg>
