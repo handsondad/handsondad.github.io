@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">中国与世界腌制技术发展历史时间轴图</title>
+<desc id="desc">时间轴从7000年前仰韶文化蔬菜培育与盐渍雏形到商周诗经菹与旨蓄御冬再到秦汉腌菜酱菜分化和马王堆泡菜坛北魏齐民要术系统记载唐代酉阳杂俎释义最后到明清工艺完善并对比罗马帝国时期西方腌制咸菜强调腌制是无冰箱时代的保鲜智慧。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">腌制是一部保鲜史：从“菹”到泡菜坛，再到罗马的咸菜</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">没有冰箱的年代，盐、糖、酸和厌氧环境就是古人的时间机器。</text>
+<line x1="60.0" y1="300.0" x2="700.0" y2="300.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="92.0" cy="300.0" r="5" fill="#1d6fa5" stroke="#ffffff" stroke-width="1"/>
+<line x1="92.0" y1="300.0" x2="92.0" y2="266.0" stroke="#1d6fa5" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="34" y="118" width="118" height="146" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="92" y="144" font-size="11" fill="#1d6fa5" text-anchor="middle" font-weight="700">7000 年前</text>
+<text x="92" y="176" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">仰韶文化</text>
+<text x="92" y="202" font-size="10.5" fill="#1e293b" text-anchor="middle">先民培育蔬菜；盐渍</text>
+<text x="92" y="219" font-size="10.5" fill="#1e293b" text-anchor="middle">是泡菜雏形</text>
+<circle cx="222.0" cy="300.0" r="5" fill="#6d28d9" stroke="#ffffff" stroke-width="1"/>
+<line x1="222.0" y1="300.0" x2="222.0" y2="334.0" stroke="#6d28d9" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="164" y="340" width="118" height="146" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="222" y="366" font-size="11" fill="#6d28d9" text-anchor="middle" font-weight="700">商周</text>
+<text x="222" y="398" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">《诗经》“菹”</text>
+<text x="222" y="424" font-size="10.5" fill="#1e293b" text-anchor="middle">“旨蓄御冬”，腌菜</text>
+<text x="222" y="441" font-size="10.5" fill="#1e293b" text-anchor="middle">越冬；约 3000</text>
+<text x="222" y="458" font-size="10.5" fill="#1e293b" text-anchor="middle"> 年</text>
+<circle cx="352.0" cy="300.0" r="5" fill="#18794e" stroke="#ffffff" stroke-width="1"/>
+<line x1="352.0" y1="300.0" x2="352.0" y2="266.0" stroke="#18794e" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="294" y="118" width="118" height="146" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="352" y="144" font-size="11" fill="#18794e" text-anchor="middle" font-weight="700">秦汉</text>
+<text x="352" y="176" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">酱渍分化</text>
+<text x="352" y="202" font-size="10.5" fill="#1e293b" text-anchor="middle">“腌菜”与“酱菜”</text>
+<text x="352" y="219" font-size="10.5" fill="#1e293b" text-anchor="middle">分开；马王堆出土泡</text>
+<text x="352" y="236" font-size="10.5" fill="#1e293b" text-anchor="middle">菜坛</text>
+<circle cx="482.0" cy="300.0" r="5" fill="#b7791f" stroke="#ffffff" stroke-width="1"/>
+<line x1="482.0" y1="300.0" x2="482.0" y2="334.0" stroke="#b7791f" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="424" y="340" width="118" height="146" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="482" y="366" font-size="11" fill="#b7791f" text-anchor="middle" font-weight="700">北魏—唐</text>
+<text x="482" y="398" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">《齐民要术》</text>
+<text x="482" y="424" font-size="10.5" fill="#1e293b" text-anchor="middle">系统记载瓜菹法、咸</text>
+<text x="482" y="441" font-size="10.5" fill="#1e293b" text-anchor="middle">菹法；《酉阳杂俎》</text>
+<text x="482" y="458" font-size="10.5" fill="#1e293b" text-anchor="middle">释“菹”</text>
+<circle cx="612.0" cy="300.0" r="5" fill="#b42318" stroke="#ffffff" stroke-width="1"/>
+<line x1="612.0" y1="300.0" x2="612.0" y2="266.0" stroke="#b42318" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="554" y="118" width="118" height="146" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="612" y="144" font-size="11" fill="#b42318" text-anchor="middle" font-weight="700">明清</text>
+<text x="612" y="176" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">工艺完善</text>
+<text x="612" y="202" font-size="10.5" fill="#1e293b" text-anchor="middle">品种大增；罗马帝国</text>
+<text x="612" y="219" font-size="10.5" fill="#1e293b" text-anchor="middle">时西方也有腌制咸菜</text>
+<rect x="24" y="514" width="712" height="60" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="550" font-size="10.5" fill="#475569" text-anchor="start">古人在没有冰箱的时代，用盐和时间把丰收留到冬天；今天的腌菜，是那份智慧的余味。</text>
+</svg>

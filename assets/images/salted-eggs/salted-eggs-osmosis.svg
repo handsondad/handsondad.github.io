@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">腌渍保藏的渗透压与发酵原理图</title>
+<desc id="desc">左卡片示意高盐高糖使食材细胞水分外渗细胞收缩微生物被抑制右卡片示意乳酸菌利用糖生成乳酸使pH下降压制杂菌并形成酸味香气鲜味底部四张卡片区分腌制加食盐酸渍发酵产酸糖渍加食糖蜜饯糖渍后再干燥并指出共同点是降低水分活度。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">“腌”为什么能保存食物：把水抢走，让微生物没水可用</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">盐或糖提高外界渗透压、降低水分活度；有益菌发酵产酸，再补一道保险。</text>
+<rect x="24" y="74" width="340" height="250" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="100" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">高渗环境：水从细胞里出来</text>
+<rect x="48" y="122" width="292" height="120" rx="10" fill="#eaf4fb" stroke="#1d6fa5"/>
+<rect x="72" y="142" width="100" height="80" rx="8" fill="#ffffff" stroke="#1d6fa5"/>
+<text x="122" y="186" font-size="11" fill="#1d6fa5" text-anchor="middle">食材细胞</text>
+<text x="268" y="174" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">高盐 / 高糖</text>
+<text x="268" y="198" font-size="10.5" fill="#64748b" text-anchor="middle">外界溶液</text>
+<path d="M178,166 L238,166" stroke="#1d6fa5" stroke-width="2"/>
+<path d="M232,161 L240,166 L232,171" fill="none" stroke="#1d6fa5" stroke-width="2"/>
+<text x="40" y="266" font-size="10.5" fill="#1e293b" text-anchor="start">细胞失水收缩，微生物也被抑制</text>
+<text x="40" y="294" font-size="10.5" fill="#64748b" text-anchor="start">这是腌、糖渍、蜜饯共同的底层逻辑</text>
+<rect x="396" y="74" width="340" height="250" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="412" y="100" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">发酵产酸：选定自己人</text>
+<rect x="412" y="122" width="308" height="120" rx="10" fill="#e7f6ee" stroke="#18794e"/>
+<text x="566" y="156" font-size="11" fill="#18794e" text-anchor="middle" font-weight="700">乳酸菌利用糖 → 乳酸</text>
+<text x="566" y="186" font-size="10.5" fill="#1e293b" text-anchor="middle">pH 下降，杂菌被压制</text>
+<text x="566" y="214" font-size="10.5" fill="#1e293b" text-anchor="middle">顺带形成酸味、香气与鲜味</text>
+<text x="412" y="266" font-size="10.5" fill="#1e293b" text-anchor="start">盐度、温度、pH 决定谁占主导</text>
+<text x="412" y="294" font-size="10.5" fill="#64748b" text-anchor="start">蛋白质分解出氨基酸，贡献鲜与香</text>
+<rect x="24" y="344" width="712" height="222" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="370" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">四种“腌”的分工</text>
+<rect x="40" y="388" width="162" height="146" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="121" y="418" font-size="12" fill="#1d6fa5" text-anchor="middle" font-weight="700">腌制</text>
+<text x="121" y="452" font-size="10.5" fill="#1e293b" text-anchor="middle">加食盐</text>
+<text x="121" y="486" font-size="10.5" fill="#64748b" text-anchor="middle">腌菜、腌肉、咸蛋</text>
+<text x="121" y="518" font-size="10.5" fill="#1d6fa5" text-anchor="middle">降低水分活度</text>
+<rect x="214" y="388" width="162" height="146" rx="8" fill="#e7f6ee" stroke="#18794e"/>
+<text x="295" y="418" font-size="12" fill="#18794e" text-anchor="middle" font-weight="700">酸渍</text>
+<text x="295" y="452" font-size="10.5" fill="#1e293b" text-anchor="middle">发酵产酸</text>
+<text x="295" y="486" font-size="10.5" fill="#64748b" text-anchor="middle">酸渍菜、泡菜</text>
+<text x="295" y="518" font-size="10.5" fill="#18794e" text-anchor="middle">降低水分活度</text>
+<rect x="388" y="388" width="162" height="146" rx="8" fill="#fdf3dc" stroke="#b7791f"/>
+<text x="469" y="418" font-size="12" fill="#b7791f" text-anchor="middle" font-weight="700">糖渍</text>
+<text x="469" y="452" font-size="10.5" fill="#1e293b" text-anchor="middle">加食糖</text>
+<text x="469" y="486" font-size="10.5" fill="#64748b" text-anchor="middle">糖渍果蔬</text>
+<text x="469" y="518" font-size="10.5" fill="#b7791f" text-anchor="middle">降低水分活度</text>
+<rect x="562" y="388" width="162" height="146" rx="8" fill="#f3e8ff" stroke="#6d28d9"/>
+<text x="643" y="418" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="700">蜜饯</text>
+<text x="643" y="452" font-size="10.5" fill="#1e293b" text-anchor="middle">糖渍后再干燥</text>
+<text x="643" y="486" font-size="10.5" fill="#64748b" text-anchor="middle">蜜饯水果</text>
+<text x="643" y="518" font-size="10.5" fill="#6d28d9" text-anchor="middle">降低水分活度</text>
+</svg>
