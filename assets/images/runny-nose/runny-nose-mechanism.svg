@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">流鼻涕的四条机制通路图</title>
+<desc id="desc">四张卡片分别展示感染性炎症病毒细菌刺激血管扩张腺体分泌过敏反应中IgE肥大细胞组胺白三烯释放大量清水样涕神经反射中冷空气气味辛辣食物经副交感或血管运动性引发水样涕清除受阻中纤毛受损鼻窦引流不畅导致鼻后滴流底部指出共同结果是分泌超过清除能力并解释性状差异来自混入成分不同。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">鼻涕突然变多，身体里有四条不同的“开关”</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">感染的炎症、过敏的免疫反应、神经反射、以及黏液清除受阻，机制完全不同。</text>
+<rect x="24" y="74" width="352" height="196" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="40" y="90" width="320" height="34" rx="7" fill="#eaf4fb"/>
+<text x="200" y="113" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">① 感染性炎症</text>
+<text x="50" y="156" font-size="10.5" fill="#1e293b" text-anchor="start">病毒/细菌刺激鼻黏膜</text>
+<text x="50" y="192" font-size="10.5" fill="#1e293b" text-anchor="start">血管扩张、通透性增加</text>
+<text x="50" y="228" font-size="10.5" fill="#1e293b" text-anchor="start">腺体分泌增多以排出病原体</text>
+<rect x="388" y="74" width="352" height="196" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="404" y="90" width="320" height="34" rx="7" fill="#f3e8ff"/>
+<text x="564" y="113" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">② 过敏性反应</text>
+<text x="414" y="156" font-size="10.5" fill="#1e293b" text-anchor="start">过敏原 + IgE → 肥大细胞</text>
+<text x="414" y="192" font-size="10.5" fill="#1e293b" text-anchor="start">组胺、白三烯释放</text>
+<text x="414" y="228" font-size="10.5" fill="#1e293b" text-anchor="start">大量清水样涕 + 鼻痒喷嚏</text>
+<rect x="24" y="288" width="352" height="196" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="40" y="304" width="320" height="34" rx="7" fill="#fef1e8"/>
+<text x="200" y="327" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">③ 神经反射</text>
+<text x="50" y="370" font-size="10.5" fill="#1e293b" text-anchor="start">冷空气、气味、辛辣食物</text>
+<text x="50" y="406" font-size="10.5" fill="#1e293b" text-anchor="start">副交感兴奋 / 血管运动性</text>
+<text x="50" y="442" font-size="10.5" fill="#1e293b" text-anchor="start">无明显过敏原，也可水样涕</text>
+<rect x="388" y="288" width="352" height="196" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="404" y="304" width="320" height="34" rx="7" fill="#e7f6ee"/>
+<text x="564" y="327" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">④ 清除受阻</text>
+<text x="414" y="370" font-size="10.5" fill="#1e293b" text-anchor="start">纤毛功能受损、鼻窦引流不畅</text>
+<text x="414" y="406" font-size="10.5" fill="#1e293b" text-anchor="start">黏液滞留、倒流</text>
+<text x="414" y="442" font-size="10.5" fill="#1e293b" text-anchor="start">鼻后滴流 → 咽痛或咳嗽</text>
+<rect x="24" y="500" width="716" height="66" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="526" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">共同结果：分泌量超过清除能力 → 鼻涕从鼻孔流出，或倒流到咽喉。</text>
+<text x="40" y="552" font-size="10.5" fill="#475569" text-anchor="start">性状不同，是因为混进的成分不同：浆液为主则清稀，黏液蛋白与炎症细胞多则黏稠或脓性。</text>
+</svg>

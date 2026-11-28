@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">鼻腔黏液毯与纤毛清扫的生理功能图</title>
+<desc id="desc">左卡片示意鼻腔黏液毯捕获灰尘花粉病毒纤毛将其推向咽喉并被吞咽标注每天约1升相当于2瓶500毫升矿泉水移动约5毫米每分钟更新20到30分钟右卡片列出加温加湿过滤捕获免疫防护自我清扫四项功能并说明健康黏液进入胃里会被胃酸处理。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">先别嫌弃鼻涕：鼻腔每天造约 1 升黏液，是呼吸道第一道防线</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">杯状细胞和腺体持续分泌，纤毛把黏液毯扫向咽喉——你只是平时感觉不到。</text>
+<rect x="24" y="74" width="340" height="420" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="100" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">黏液毯是怎么工作的</text>
+<rect x="40" y="118" width="308" height="150" rx="10" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="194" y="146" font-size="10.5" fill="#1d6fa5" text-anchor="middle">吸入空气（灰尘 / 花粉 / 病毒）</text>
+<line x1="60.0" y1="200.0" x2="328.0" y2="200.0" stroke="#475569" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 3"/>
+<text x="194" y="186" font-size="10.5" fill="#475569" text-anchor="middle">纤毛</text>
+<text x="194" y="230" font-size="10.5" fill="#1e293b" text-anchor="middle">黏液毯捕获颗粒，黏住异物</text>
+<path d="M194,268 L194,300" fill="none" stroke="#1d6fa5" stroke-width="2"/>
+<path d="M189,294 L194,302 L199,294" fill="none" stroke="#1d6fa5" stroke-width="2"/>
+<text x="40" y="306" font-size="10.5" fill="#1e293b" text-anchor="start">纤毛摆动，把黏液推向咽喉 → 被吞咽</text>
+<text x="40" y="340" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">每天约 1 升（≈2 瓶 500 ml 矿泉水）</text>
+<text x="40" y="370" font-size="10.5" fill="#1e293b" text-anchor="start">黏液毯移动约 5 mm/分钟</text>
+<text x="40" y="398" font-size="10.5" fill="#64748b" text-anchor="start">整体更新约 20–30 分钟，慢到察觉不到</text>
+<text x="40" y="442" font-size="10.5" fill="#64748b" text-anchor="start">图：黏液毯与纤毛清扫示意，非真实比例</text>
+<rect x="396" y="74" width="340" height="420" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="412" y="100" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">黏液到底在忙什么</text>
+<rect x="412" y="122" width="308" height="74" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="428" y="149" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">加温加湿</text>
+<text x="428" y="176" font-size="10.5" fill="#1e293b" text-anchor="start">冷空气经过鼻腔，被调到接近体温与高湿</text>
+<rect x="412" y="208" width="308" height="74" rx="8" fill="#e7f6ee" stroke="#18794e"/>
+<text x="428" y="235" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">过滤捕获</text>
+<text x="428" y="262" font-size="10.5" fill="#1e293b" text-anchor="start">黏住灰尘、花粉、细菌与病毒颗粒</text>
+<rect x="412" y="294" width="308" height="74" rx="8" fill="#f3e8ff" stroke="#6d28d9"/>
+<text x="428" y="321" font-size="11.5" fill="#6d28d9" text-anchor="start" font-weight="700">免疫防护</text>
+<text x="428" y="348" font-size="10.5" fill="#1e293b" text-anchor="start">含抗体、酶等成分，抑制微生物</text>
+<rect x="412" y="380" width="308" height="74" rx="8" fill="#fef1e8" stroke="#c25014"/>
+<text x="428" y="407" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">自我清扫</text>
+<text x="428" y="434" font-size="10.5" fill="#1e293b" text-anchor="start">纤毛把黏液送往咽喉，大部分被吞下</text>
+<text x="412" y="480" font-size="10.5" fill="#64748b" text-anchor="start">所以“咽下去的鼻涕”本身并不可怕：健康黏液进入胃里会被胃酸处理。</text>
+</svg>

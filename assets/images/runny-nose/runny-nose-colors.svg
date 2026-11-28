@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">鼻涕性状与可能原因对照图</title>
+<desc id="desc">四行卡片对照清水样可能感冒早期过敏性鼻炎血管运动性或脑脊液鼻漏白色黏稠可能慢性鼻炎鼻后滴流干燥黄绿脓性可能感染后期但也可能只是炎症细胞变色带血丝可能干燥挖鼻炎症反复单侧需就医底部指出两个误区黄绿不等于细菌感染清水涕也不等于只是过敏。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">鼻涕的颜色能说明什么：线索，但不是诊断书</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">清、白、黄绿、带血丝——不同性状指向不同可能，不能单凭颜色下结论。</text>
+<rect x="24" y="80" width="712" height="86" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="94" width="150" height="58" rx="8" fill="#1d6fa5"/>
+<text x="113" y="129" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700">清水样</text>
+<text x="204" y="129" font-size="10.5" fill="#1e293b" text-anchor="start">感冒早期、过敏性鼻炎、血管运动性、脑脊液鼻漏</text>
+<rect x="24" y="180" width="712" height="86" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="194" width="150" height="58" rx="8" fill="#475569"/>
+<text x="113" y="229" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700">白色黏稠</text>
+<text x="204" y="229" font-size="10.5" fill="#1e293b" text-anchor="start">慢性鼻炎、鼻后滴流、空气干燥</text>
+<rect x="24" y="280" width="712" height="86" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="294" width="150" height="58" rx="8" fill="#b7791f"/>
+<text x="113" y="329" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700">黄 / 绿脓性</text>
+<text x="204" y="329" font-size="10.5" fill="#1e293b" text-anchor="start">感染后期可能；也可能是炎症细胞本身变色，不等于必须用抗生素</text>
+<rect x="24" y="380" width="712" height="86" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="394" width="150" height="58" rx="8" fill="#b42318"/>
+<text x="113" y="429" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700">带血丝</text>
+<text x="204" y="429" font-size="10.5" fill="#1e293b" text-anchor="start">干燥、挖鼻、炎症；反复单侧带血需就医检查</text>
+<rect x="24" y="488" width="712" height="78" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="514" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">两个常见误区</text>
+<text x="40" y="542" font-size="10.5" fill="#1e293b" text-anchor="start">黄绿色不等于“细菌感染”：病毒感染后期炎症细胞也会让鼻涕变色，是否用抗生素由医生判断。</text>
+<text x="40" y="566" font-size="10.5" fill="#b42318" text-anchor="start">清水涕不等于“只是过敏”：单侧、体位相关、药物无效的清亮液体要警惕脑脊液鼻漏。</text>
+</svg>

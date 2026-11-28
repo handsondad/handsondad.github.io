@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">流鼻涕就医危险信号与常见误区清单图</title>
+<desc id="desc">六张卡片列出危险信号头部外伤后流液单侧清亮液体低头弯腰加重发热剧烈头痛脖子僵硬症状超3周面部肿胀疼痛视力模糊分泌物有臭味带血单侧底部三个坑是减充血剂不超7天避免药物性鼻炎黄绿色不等于细菌感染怀疑脑脊液鼻漏别用力擤鼻尽快就诊。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">什么时候该去医院：把危险信号记成一张清单</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">多数流鼻涕会自己好；但下面这些情况不是“再等等”的理由。</text>
+<rect x="24" y="74" width="352" height="106" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="88" width="18" height="18" rx="5" fill="#b42318"/>
+<text x="47" y="102" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">!</text>
+<text x="68" y="103" font-size="11" fill="#b42318" text-anchor="start" font-weight="700">头部外伤后出现鼻流液</text>
+<text x="68" y="136" font-size="10.5" fill="#1e293b" text-anchor="start">警惕脑脊液鼻漏</text>
+<rect x="388" y="74" width="352" height="106" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="402" y="88" width="18" height="18" rx="5" fill="#b42318"/>
+<text x="411" y="102" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">!</text>
+<text x="432" y="103" font-size="11" fill="#b42318" text-anchor="start" font-weight="700">单侧清亮液体、低头弯腰加重</text>
+<text x="432" y="136" font-size="10.5" fill="#1e293b" text-anchor="start">药物无效、纸巾干后无硬痂</text>
+<rect x="24" y="196" width="352" height="106" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="210" width="18" height="18" rx="5" fill="#b42318"/>
+<text x="47" y="224" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">!</text>
+<text x="68" y="225" font-size="11" fill="#b42318" text-anchor="start" font-weight="700">发热 + 剧烈头痛 + 脖子僵硬</text>
+<text x="68" y="258" font-size="10.5" fill="#1e293b" text-anchor="start">可能颅内感染，属急症</text>
+<rect x="388" y="196" width="352" height="106" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="402" y="210" width="18" height="18" rx="5" fill="#c25014"/>
+<text x="411" y="224" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">!</text>
+<text x="432" y="225" font-size="11" fill="#c25014" text-anchor="start" font-weight="700">症状持续超过 3 周</text>
+<text x="432" y="258" font-size="10.5" fill="#1e293b" text-anchor="start">需排查慢性鼻病等</text>
+<rect x="24" y="318" width="352" height="106" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="332" width="18" height="18" rx="5" fill="#c25014"/>
+<text x="47" y="346" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">!</text>
+<text x="68" y="347" font-size="11" fill="#c25014" text-anchor="start" font-weight="700">面部肿胀/疼痛、视力模糊</text>
+<text x="68" y="380" font-size="10.5" fill="#1e293b" text-anchor="start">提示鼻窦炎等</text>
+<rect x="388" y="318" width="352" height="106" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="402" y="332" width="18" height="18" rx="5" fill="#c25014"/>
+<text x="411" y="346" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">!</text>
+<text x="432" y="347" font-size="11" fill="#c25014" text-anchor="start" font-weight="700">分泌物有臭味、带血、单侧</text>
+<text x="432" y="380" font-size="10.5" fill="#1e293b" text-anchor="start">需医生评估</text>
+<rect x="24" y="446" width="712" height="120" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="472" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">三个别踩的坑</text>
+<text x="40" y="498" font-size="10.5" fill="#1e293b" text-anchor="start">① 鼻用减充血剂（羟甲唑啉等）连续使用别超 7 天，否则可反跳成药物性鼻炎。</text>
+<text x="40" y="524" font-size="10.5" fill="#1e293b" text-anchor="start">② 黄绿色鼻涕不等于细菌感染，不要自行吃抗生素。</text>
+<text x="40" y="550" font-size="10.5" fill="#b42318" text-anchor="start">③ 怀疑脑脊液鼻漏时，别用力擤鼻或反复低头测试，尽快到耳鼻喉科/神经外科就诊。</text>
+</svg>
