@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">烟熏技术从旧石器到工业液熏的发展时间轴图</title>
+<desc id="desc">时间轴从旧石器时代火堆边发现烟熏肉更耐放走到商周汉代诗经燔之炙之与半坡遗址熏烤痕迹北魏齐民要术记载多种炙法明代宋氏养生部熏鸡熏牛肉到清代熏法独立成技欧洲9世纪波兰熏肠17世纪法国熏室1939年托里窑装置底部说明20世纪液熏电熏兴起使风味更稳并降低焦油与多环芳烃。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">一部烟熏史：从火堆边的偶然，到液熏时代的精确控制</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">熏先是为了不坏，后来才为了好吃；中国与欧洲各自把烟写进了食谱。</text>
+<line x1="60.0" y1="300.0" x2="700.0" y2="300.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="92.0" cy="300.0" r="5" fill="#1d6fa5" stroke="#ffffff" stroke-width="1"/>
+<line x1="92.0" y1="300.0" x2="92.0" y2="266.0" stroke="#1d6fa5" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="34" y="118" width="118" height="146" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="92" y="144" font-size="11" fill="#1d6fa5" text-anchor="middle" font-weight="700">旧石器</text>
+<text x="92" y="176" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">火堆边的发现</text>
+<text x="92" y="202" font-size="10.5" fill="#1e293b" text-anchor="middle">挂肉晾干，烟里肉更</text>
+<text x="92" y="219" font-size="10.5" fill="#1e293b" text-anchor="middle">耐放</text>
+<circle cx="222.0" cy="300.0" r="5" fill="#6d28d9" stroke="#ffffff" stroke-width="1"/>
+<line x1="222.0" y1="300.0" x2="222.0" y2="334.0" stroke="#6d28d9" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="164" y="340" width="118" height="146" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="222" y="366" font-size="11" fill="#6d28d9" text-anchor="middle" font-weight="700">商周—汉</text>
+<text x="222" y="398" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">燔炙与熏炙</text>
+<text x="222" y="424" font-size="10.5" fill="#1e293b" text-anchor="middle">《诗经》“燔之炙之</text>
+<text x="222" y="441" font-size="10.5" fill="#1e293b" text-anchor="middle">”；半坡有熏烤痕迹</text>
+<circle cx="352.0" cy="300.0" r="5" fill="#18794e" stroke="#ffffff" stroke-width="1"/>
+<line x1="352.0" y1="300.0" x2="352.0" y2="266.0" stroke="#18794e" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="294" y="118" width="118" height="146" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="352" y="144" font-size="11" fill="#18794e" text-anchor="middle" font-weight="700">北魏</text>
+<text x="352" y="176" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">《齐民要术》</text>
+<text x="352" y="202" font-size="10.5" fill="#1e293b" text-anchor="middle">记多种炙法，炮燔炙</text>
+<text x="352" y="219" font-size="10.5" fill="#1e293b" text-anchor="middle">含熏</text>
+<circle cx="482.0" cy="300.0" r="5" fill="#b7791f" stroke="#ffffff" stroke-width="1"/>
+<line x1="482.0" y1="300.0" x2="482.0" y2="334.0" stroke="#b7791f" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="424" y="340" width="118" height="146" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="482" y="366" font-size="11" fill="#b7791f" text-anchor="middle" font-weight="700">明—清</text>
+<text x="482" y="398" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">熏鸡熏牛肉</text>
+<text x="482" y="424" font-size="10.5" fill="#1e293b" text-anchor="middle">《宋氏养生部》；清</text>
+<text x="482" y="441" font-size="10.5" fill="#1e293b" text-anchor="middle">代熏法成独立技法</text>
+<circle cx="612.0" cy="300.0" r="5" fill="#b42318" stroke="#ffffff" stroke-width="1"/>
+<line x1="612.0" y1="300.0" x2="612.0" y2="266.0" stroke="#b42318" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="554" y="118" width="118" height="146" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="612" y="144" font-size="11" fill="#b42318" text-anchor="middle" font-weight="700">9世纪—1939</text>
+<text x="612" y="176" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">欧洲到工业</text>
+<text x="612" y="202" font-size="10.5" fill="#1e293b" text-anchor="middle">波兰熏肠、法国熏室</text>
+<text x="612" y="219" font-size="10.5" fill="#1e293b" text-anchor="middle">、托里窑装置</text>
+<rect x="24" y="514" width="712" height="60" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="550" font-size="10.5" fill="#475569" text-anchor="start">20 世纪液熏、电熏兴起：把烟“提纯”后使用，风味更稳，也可以把焦油与 PAH 留在烟之外。</text>
+</svg>

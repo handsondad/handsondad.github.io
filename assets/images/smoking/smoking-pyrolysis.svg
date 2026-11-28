@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">木材三种成分分段热解产生烟熏化学物质图</title>
+<desc id="desc">三张卡片展示木材三种成分按温度热解半纤维素200到260度产生酚类和有机酸其中愈创木酚赋予烟熏香纤维素260到310度产生有机酸和醇类降低pH木质素310到500度产生羰基化合物参与美拉德发色底部说明酚类抑菌抗氧化酸类降低pH羰基发色以及酚数定义。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">烟不是“味道”，是木材热分解后的化学包裹</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">纤维素、半纤维素、木质素按不同温度区间裂解，给出酸、醇、酚与羰基化合物。</text>
+<rect x="24" y="74" width="712" height="40" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="380" y="100" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="700">木材三成分约 2 : 1 : 1（纤维素 : 半纤维素 : 木质素）</text>
+<rect x="24" y="130" width="224" height="260" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="144" width="196" height="34" rx="7" fill="#eaf4fb"/>
+<text x="136" y="167" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">① 半纤维素 200–260℃</text>
+<text x="46" y="210" font-size="10.5" fill="#1e293b" text-anchor="start">酚类、有机酸类</text>
+<text x="46" y="258" font-size="10.5" fill="#1e293b" text-anchor="start">愈创木酚等赋予烟熏香</text>
+<text x="46" y="306" font-size="10.5" fill="#1e293b" text-anchor="start">酚类抑菌又抗氧化</text>
+<line x1="248.0" y1="260.0" x2="292.0" y2="260.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="268" y="130" width="224" height="260" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="282" y="144" width="196" height="34" rx="7" fill="#fdf3dc"/>
+<text x="380" y="167" font-size="10.5" fill="#b7791f" text-anchor="middle" font-weight="700">② 纤维素 260–310℃</text>
+<text x="290" y="210" font-size="10.5" fill="#1e293b" text-anchor="start">有机酸、醇类</text>
+<text x="290" y="258" font-size="10.5" fill="#1e293b" text-anchor="start">蚁酸醋酸降低表面 pH</text>
+<text x="290" y="306" font-size="10.5" fill="#1e293b" text-anchor="start">增强食盐抑菌效果</text>
+<line x1="492.0" y1="260.0" x2="536.0" y2="260.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="512" y="130" width="224" height="260" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="526" y="144" width="196" height="34" rx="7" fill="#f3e8ff"/>
+<text x="624" y="167" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="700">③ 木质素 310–500℃</text>
+<text x="534" y="210" font-size="10.5" fill="#1e293b" text-anchor="start">羰基类化合物</text>
+<text x="534" y="258" font-size="10.5" fill="#1e293b" text-anchor="start">醛酮参与美拉德发色</text>
+<text x="534" y="306" font-size="10.5" fill="#1e293b" text-anchor="start">与氨基反应出棕褐色</text>
+<rect x="24" y="410" width="712" height="156" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="436" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">酚、醛、酸各司其职</text>
+<text x="40" y="462" font-size="10.5" fill="#1e293b" text-anchor="start">酚类：芳香气味主力，损伤菌体细胞膜、促进蛋白凝固，还能防油脂氧化哈败。</text>
+<text x="40" y="488" font-size="10.5" fill="#1e293b" text-anchor="start">酸类：降低制品表面 pH，与食盐、亚硝酸盐配合，让抑菌效果更稳。</text>
+<text x="40" y="514" font-size="10.5" fill="#1e293b" text-anchor="start">羰基（醛酮）：与蛋白质、氨基酸发生美拉德反应，形成棕褐色和熟香。</text>
+<text x="40" y="540" font-size="10.5" fill="#64748b" text-anchor="start">烟熏程度常用“酚数”衡量：100 g 制品中酚的质量，单位 mg。</text>
+</svg>

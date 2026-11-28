@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">烟熏多环芳烃生成温度与降险措施图</title>
+<desc id="desc">温度轴以200摄氏度为分界左侧冷温熏区间PAH生成少右侧200度以上热解与热合成使多环芳烃明显增加下方左卡片解释PAH来自脂肪滴落热源木材不完全燃烧与焦油附着并给出家用烟熏猪肉BaP约13微克每千克PAH4约67右卡片给出控温拉开距离液熏过滤三个降险旋钮以及欧盟一般限量BaP2和PAH4 12传统烟熏肉5与30微克每千克。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">烟熏的安全账：好味道与坏分子只隔着一层控制</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">酚类护风味，高温不完全燃烧给出 PAHs；温度、距离、时间是三个旋钮。</text>
+<rect x="80" y="96" width="600" height="250" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="80.0" y="96" width="240.0" height="250" fill="#e7f6ee"/>
+<text x="200.0" y="166" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">200℃ 以下</text>
+<text x="200.0" y="196" font-size="10.5" fill="#1e293b" text-anchor="middle">冷/温熏主区间，PAH 生成少</text>
+<rect x="320.0" y="96" width="360.0" height="250" fill="#fee9e7"/>
+<text x="500.0" y="166" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">200℃ 以上</text>
+<text x="500.0" y="196" font-size="10.5" fill="#1e293b" text-anchor="middle">热解+热合成，PAHs 明显增加</text>
+<line x1="80.0" y1="346.0" x2="80.0" y2="352.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="80.0" y="366" font-size="10.5" fill="#64748b" text-anchor="middle">0℃</text>
+<line x1="200.0" y1="346.0" x2="200.0" y2="352.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="200.0" y="366" font-size="10.5" fill="#64748b" text-anchor="middle">100℃</text>
+<line x1="320.0" y1="346.0" x2="320.0" y2="352.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="320.0" y="366" font-size="10.5" fill="#64748b" text-anchor="middle">200℃</text>
+<line x1="440.0" y1="346.0" x2="440.0" y2="352.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="440.0" y="366" font-size="10.5" fill="#64748b" text-anchor="middle">300℃</text>
+<line x1="560.0" y1="346.0" x2="560.0" y2="352.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="560.0" y="366" font-size="10.5" fill="#64748b" text-anchor="middle">400℃</text>
+<line x1="680.0" y1="346.0" x2="680.0" y2="352.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="680.0" y="366" font-size="10.5" fill="#64748b" text-anchor="middle">500℃</text>
+<text x="40" y="84" font-size="10.5" fill="#64748b" text-anchor="start">发烟/接触温度</text>
+<rect x="24" y="386" width="344" height="190" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="412" font-size="11.5" fill="#b42318" text-anchor="start" font-weight="700">PAH 从哪来</text>
+<text x="40" y="442" font-size="10.5" fill="#1e293b" text-anchor="start">200℃ 以上有机物热解成自由基碎片；</text>
+<text x="40" y="468" font-size="10.5" fill="#1e293b" text-anchor="start">碎片重组环化成多环芳烃；</text>
+<text x="40" y="494" font-size="10.5" fill="#1e293b" text-anchor="start">脂肪滴到热源、木材不完全燃烧，</text>
+<text x="40" y="520" font-size="10.5" fill="#1e293b" text-anchor="start">焦油附着在制品表面。</text>
+<text x="40" y="548" font-size="10.5" fill="#64748b" text-anchor="start">家用烟熏猪肉样本 BaP≈13、PAH4≈67 μg/kg。</text>
+<rect x="396" y="386" width="340" height="190" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="412" y="412" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">三个降险旋钮</text>
+<text x="412" y="442" font-size="10.5" fill="#1e293b" text-anchor="start">① 控温：避免明火与过高发烟温度</text>
+<text x="412" y="468" font-size="10.5" fill="#1e293b" text-anchor="start">② 拉开距离：减少脂肪滴落接触热源</text>
+<text x="412" y="494" font-size="10.5" fill="#1e293b" text-anchor="start">③ 液熏/过滤：把焦油与颗粒先移除</text>
+<text x="412" y="524" font-size="10.5" fill="#1e293b" text-anchor="start">欧盟一般限量 BaP 2、PAH4 12 μg/kg；</text>
+<text x="412" y="550" font-size="10.5" fill="#64748b" text-anchor="start">传统烟熏肉为 5 / 30 μg/kg。</text>
+</svg>

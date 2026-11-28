@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">烟熏防腐的三层屏障机制图</title>
+<desc id="desc">左侧用同心剖面示意肉制品内部水分营养与微生物进入路径被外层挡住右侧四张卡片依次说明脱水干燥冷熏水分约40温熏50以上蛋白质变性膜由加热与醛酸酚形成树脂膜由甲醛与酚类反应形成以及酚醛酸与盐亚硝酸盐协同抑菌底部强调烟熏制品并非无菌而是多重障碍叠加。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">烟熏为什么能防腐：干燥、变性膜、树脂膜，三道门一起关</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">脱水最重要；表层蛋白质变性与甲醛-酚树脂再补两道物理化学屏障。</text>
+<rect x="24" y="74" width="340" height="430" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="100" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">一张肉制品的横截面</text>
+<rect x="60" y="130" width="268" height="330" rx="14" fill="#fdf3dc" stroke="#b7791f" stroke-width="1.5"/>
+<rect x="76" y="146" width="236" height="298" rx="10" fill="#fee9e7" stroke="#b42318"/>
+<rect x="92" y="162" width="204" height="266" rx="8" fill="#ffffff" stroke="#475569"/>
+<text x="194" y="188" font-size="10.5" fill="#475569" text-anchor="middle">内部：水分与营养</text>
+<text x="194" y="250" font-size="10.5" fill="#64748b" text-anchor="middle">微生物想进来的路</text>
+<path d="M194,290 L194,400" stroke="#b42318" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M194,405 L194,280" stroke="#b42318" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="194" y="430" font-size="10.5" fill="#b42318" text-anchor="middle" font-weight="700">被三层挡住</text>
+<rect x="396" y="74" width="340" height="430" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="412" y="100" width="308" height="82" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="428" y="128" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">① 脱水干燥</text>
+<text x="428" y="156" font-size="10.5" fill="#1e293b" text-anchor="start">冷熏水分约 40%，温熏 50% 以上</text>
+<rect x="412" y="196" width="308" height="82" rx="8" fill="#fef1e8" stroke="#c25014"/>
+<text x="428" y="224" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">② 蛋白质变性膜</text>
+<text x="428" y="252" font-size="10.5" fill="#1e293b" text-anchor="start">加热与醛酸酚让表层蛋白变性</text>
+<rect x="412" y="292" width="308" height="82" rx="8" fill="#f3e8ff" stroke="#6d28d9"/>
+<text x="428" y="320" font-size="11.5" fill="#6d28d9" text-anchor="start" font-weight="700">③ 树脂膜</text>
+<text x="428" y="348" font-size="10.5" fill="#1e293b" text-anchor="start">甲醛与酚类反应形成外层膜</text>
+<rect x="412" y="388" width="308" height="82" rx="8" fill="#e7f6ee" stroke="#18794e"/>
+<text x="428" y="416" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">附加：烟菌协同</text>
+<text x="428" y="444" font-size="10.5" fill="#1e293b" text-anchor="start">酚醛酸抑菌；盐与亚硝酸盐配合</text>
+<text x="412" y="492" font-size="10.5" fill="#64748b" text-anchor="start">结论：烟熏制品并非无菌，靠的是多重障碍叠加。</text>
+</svg>
