@@ -88,30 +88,30 @@
 <rect x="76.4" y="150.4" width="198.8" height="198.8" fill="none" stroke="#18794e" stroke-width="1.2" stroke-dasharray="3.5 2.5" opacity="0.85"/>
 <rect x="90.6" y="164.6" width="170.4" height="170.4" fill="none" stroke="#1d6fa5" stroke-width="1.2" stroke-dasharray="4 2.5" opacity="0.85"/>
 <circle cx="175.8" cy="249.8" r="5.2" fill="none" stroke="#9f1239" stroke-width="1.6"/>
-<text x="175.8" y="241.8" font-size="9.2" fill="#9f1239" text-anchor="middle" font-weight="700" class="halo">天元(10,10)</text>
+<text x="175.8" y="241.8" font-size="10.5" fill="#9f1239" text-anchor="middle" font-weight="700" class="halo">天元(10,10)</text>
 <circle cx="90.6" cy="164.6" r="4.8" fill="none" stroke="#1d6fa5" stroke-width="1.5"/>
-<text x="97.6" y="176.6" font-size="9.0" fill="#1d6fa5" text-anchor="start" font-weight="700" class="halo">星位(4,4)</text>
+<text x="97.6" y="176.6" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700" class="halo">星位(4,4)</text>
 <circle cx="76.4" cy="150.4" r="4.2" fill="#18794e" opacity="0.9"/>
-<text x="72.4" y="143.4" font-size="8.8" fill="#18794e" text-anchor="start" font-weight="700" class="halo">三三(3,3)</text>
-<text x="48.0" y="107" font-size="8.6" fill="#64748b" text-anchor="middle" class="mono">1</text>
-<text x="32" y="125.0" font-size="8.6" fill="#64748b" text-anchor="end" class="mono">1</text>
-<text x="90.6" y="107" font-size="8.6" fill="#64748b" text-anchor="middle" class="mono">4</text>
-<text x="32" y="167.6" font-size="8.6" fill="#64748b" text-anchor="end" class="mono">4</text>
-<text x="175.8" y="107" font-size="8.6" fill="#64748b" text-anchor="middle" class="mono">10</text>
-<text x="32" y="252.8" font-size="8.6" fill="#64748b" text-anchor="end" class="mono">10</text>
-<text x="261.0" y="107" font-size="8.6" fill="#64748b" text-anchor="middle" class="mono">16</text>
-<text x="32" y="338.0" font-size="8.6" fill="#64748b" text-anchor="end" class="mono">16</text>
-<text x="303.6" y="107" font-size="8.6" fill="#64748b" text-anchor="middle" class="mono">19</text>
-<text x="32" y="380.6" font-size="8.6" fill="#64748b" text-anchor="end" class="mono">19</text>
-<text x="32" y="412" font-size="9.4" fill="#18794e" text-anchor="start" font-weight="700">• 绿虚线 = 三线“实地线”（贴地捞空，守角最稳）</text>
-<text x="32" y="430" font-size="9.4" fill="#1d6fa5" text-anchor="start" font-weight="700">• 蓝虚线 = 四线“外势线”（面向中腹辐射全局影响力）</text>
-<text x="32" y="447" font-size="9.2" fill="#64748b" text-anchor="start">• 九星对称排布：四角星 + 四边星 + 正中“天元”</text>
+<text x="72.4" y="143.4" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700" class="halo">三三(3,3)</text>
+<text x="48.0" y="107" font-size="10.5" fill="#64748b" text-anchor="middle" class="mono">1</text>
+<text x="32" y="125.0" font-size="10.5" fill="#64748b" text-anchor="end" class="mono">1</text>
+<text x="90.6" y="107" font-size="10.5" fill="#64748b" text-anchor="middle" class="mono">4</text>
+<text x="32" y="167.6" font-size="10.5" fill="#64748b" text-anchor="end" class="mono">4</text>
+<text x="175.8" y="107" font-size="10.5" fill="#64748b" text-anchor="middle" class="mono">10</text>
+<text x="32" y="252.8" font-size="10.5" fill="#64748b" text-anchor="end" class="mono">10</text>
+<text x="261.0" y="107" font-size="10.5" fill="#64748b" text-anchor="middle" class="mono">16</text>
+<text x="32" y="338.0" font-size="10.5" fill="#64748b" text-anchor="end" class="mono">16</text>
+<text x="303.6" y="107" font-size="10.5" fill="#64748b" text-anchor="middle" class="mono">19</text>
+<text x="32" y="380.6" font-size="10.5" fill="#64748b" text-anchor="end" class="mono">19</text>
+<text x="32" y="412" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">• 绿虚线 = 三线“实地线”（贴地捞空，守角最稳）</text>
+<text x="32" y="430" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">• 蓝虚线 = 四线“外势线”（面向中腹辐射全局影响力）</text>
+<text x="32" y="447" font-size="10.5" fill="#64748b" text-anchor="start">• 九星对称排布：四角星 + 四边星 + 正中“天元”</text>
 <rect x="374" y="74" width="370" height="384" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <circle cx="390" cy="92" r="10.5" fill="#fef1e8" stroke="#c25014" stroke-width="1.2"/>
 <text x="390" y="96" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">2</text>
 <text x="406" y="96" font-size="11.4" fill="13.5" text-anchor="start" font-weight="700">几何铁律：围同样 9 目空，各处要花几颗子？</text>
 <rect x="390" y="112" width="106" height="214" rx="7" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
-<text x="443" y="130" font-size="9.6" fill="#18794e" text-anchor="middle" font-weight="700">① 金角：仅需 6 颗子</text>
+<text x="443" y="130" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">① 金角：仅需 6 颗子</text>
 <rect x="399.5" y="141.0" width="87.2" height="87.2" rx="6" fill="#f5dfa8" stroke="#85581f" stroke-width="1.4"/>
 <line x1="406.5" y1="148.0" x2="406.5" y2="221.2" stroke="#5c3d14" stroke-width="1.25"/>
 <line x1="406.5" y1="148.0" x2="479.7" y2="148.0" stroke="#5c3d14" stroke-width="1.25"/>
@@ -142,13 +142,13 @@
 <g><circle cx="443.1" cy="148.0" r="4.9" fill="#18181b" stroke="#09090b" stroke-width="1.0"/><circle cx="441.7" cy="146.6" r="1.1" fill="#52525b" opacity="0.65"/></g>
 <g><circle cx="443.1" cy="160.2" r="4.9" fill="#18181b" stroke="#09090b" stroke-width="1.0"/><circle cx="441.7" cy="158.8" r="1.1" fill="#52525b" opacity="0.65"/></g>
 <g><circle cx="443.1" cy="172.4" r="4.9" fill="#18181b" stroke="#09090b" stroke-width="1.0"/><circle cx="441.7" cy="171.0" r="1.1" fill="#52525b" opacity="0.65"/></g>
-<text x="443" y="248" font-size="8.9" fill="#0f172a" text-anchor="middle">借 2 条天然盘边</text>
+<text x="443" y="248" font-size="10.5" fill="#0f172a" text-anchor="middle">借 2 条天然盘边</text>
 <rect x="399.0" y="258.0" width="88" height="22" rx="11.0" fill="#ffffff" stroke="#18794e" stroke-width="1" stroke-opacity="0.35"/>
-<text x="443.0" y="273.0" font-size="8.8" fill="#18794e" text-anchor="middle" font-weight="600">效率 1.50 目/子</text>
-<text x="443" y="297" font-size="9.0" fill="#0f172a" text-anchor="middle" font-weight="700">围 9 空耗 6 子</text>
-<text x="443" y="314" font-size="8.8" fill="#64748b" text-anchor="middle" class="mono">成本比 = 1.0×</text>
+<text x="443.0" y="273.0" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="600">效率 1.50 目/子</text>
+<text x="443" y="297" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">围 9 空耗 6 子</text>
+<text x="443" y="314" font-size="10.5" fill="#64748b" text-anchor="middle" class="mono">成本比 = 1.0×</text>
 <rect x="508" y="112" width="106" height="214" rx="7" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
-<text x="561" y="130" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">② 银边：需要 9 颗子</text>
+<text x="561" y="130" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">② 银边：需要 9 颗子</text>
 <rect x="517.5" y="141.0" width="87.2" height="87.2" rx="6" fill="#f5dfa8" stroke="#85581f" stroke-width="1.4"/>
 <line x1="524.5" y1="148.0" x2="524.5" y2="221.2" stroke="#5c3d14" stroke-width="1.25"/>
 <line x1="524.5" y1="148.0" x2="597.7" y2="148.0" stroke="#5c3d14" stroke-width="1.25"/>
@@ -182,13 +182,13 @@
 <g><circle cx="585.5" cy="148.0" r="4.9" fill="#18181b" stroke="#09090b" stroke-width="1.0"/><circle cx="584.1" cy="146.6" r="1.1" fill="#52525b" opacity="0.65"/></g>
 <g><circle cx="585.5" cy="160.2" r="4.9" fill="#18181b" stroke="#09090b" stroke-width="1.0"/><circle cx="584.1" cy="158.8" r="1.1" fill="#52525b" opacity="0.65"/></g>
 <g><circle cx="585.5" cy="172.4" r="4.9" fill="#18181b" stroke="#09090b" stroke-width="1.0"/><circle cx="584.1" cy="171.0" r="1.1" fill="#52525b" opacity="0.65"/></g>
-<text x="561" y="248" font-size="8.9" fill="#0f172a" text-anchor="middle">借 1 条天然盘边</text>
+<text x="561" y="248" font-size="10.5" fill="#0f172a" text-anchor="middle">借 1 条天然盘边</text>
 <rect x="517.0" y="258.0" width="88" height="22" rx="11.0" fill="#ffffff" stroke="#1d6fa5" stroke-width="1" stroke-opacity="0.35"/>
-<text x="561.0" y="273.0" font-size="8.8" fill="#1d6fa5" text-anchor="middle" font-weight="600">效率 1.00 目/子</text>
-<text x="561" y="297" font-size="9.0" fill="#0f172a" text-anchor="middle" font-weight="700">围 9 空耗 9 子</text>
-<text x="561" y="314" font-size="8.8" fill="#64748b" text-anchor="middle" class="mono">成本比 = 1.5×</text>
+<text x="561.0" y="273.0" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="600">效率 1.00 目/子</text>
+<text x="561" y="297" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">围 9 空耗 9 子</text>
+<text x="561" y="314" font-size="10.5" fill="#64748b" text-anchor="middle" class="mono">成本比 = 1.5×</text>
 <rect x="626" y="112" width="106" height="214" rx="7" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
-<text x="679" y="130" font-size="9.6" fill="#c25014" text-anchor="middle" font-weight="700">③ 草肚皮：要 12 颗子</text>
+<text x="679" y="130" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">③ 草肚皮：要 12 颗子</text>
 <rect x="635.5" y="141.0" width="87.2" height="87.2" rx="6" fill="#f5dfa8" stroke="#85581f" stroke-width="1.4"/>
 <line x1="642.5" y1="148.0" x2="642.5" y2="221.2" stroke="#5c3d14" stroke-width="1.25"/>
 <line x1="642.5" y1="148.0" x2="715.7" y2="148.0" stroke="#5c3d14" stroke-width="1.25"/>
@@ -225,15 +225,15 @@
 <g><circle cx="703.5" cy="172.4" r="4.9" fill="#18181b" stroke="#09090b" stroke-width="1.0"/><circle cx="702.1" cy="171.0" r="1.1" fill="#52525b" opacity="0.65"/></g>
 <g><circle cx="703.5" cy="184.6" r="4.9" fill="#18181b" stroke="#09090b" stroke-width="1.0"/><circle cx="702.1" cy="183.2" r="1.1" fill="#52525b" opacity="0.65"/></g>
 <g><circle cx="703.5" cy="196.8" r="4.9" fill="#18181b" stroke="#09090b" stroke-width="1.0"/><circle cx="702.1" cy="195.4" r="1.1" fill="#52525b" opacity="0.65"/></g>
-<text x="679" y="248" font-size="8.9" fill="#0f172a" text-anchor="middle">四面漏风无边可借</text>
+<text x="679" y="248" font-size="10.5" fill="#0f172a" text-anchor="middle">四面漏风无边可借</text>
 <rect x="635.0" y="258.0" width="88" height="22" rx="11.0" fill="#ffffff" stroke="#c25014" stroke-width="1" stroke-opacity="0.35"/>
-<text x="679.0" y="273.0" font-size="8.8" fill="#c25014" text-anchor="middle" font-weight="600">效率 0.75 目/子</text>
-<text x="679" y="297" font-size="9.0" fill="#0f172a" text-anchor="middle" font-weight="700">围 9 空耗 12 子</text>
-<text x="679" y="314" font-size="8.8" fill="#64748b" text-anchor="middle" class="mono">成本比 = 2.0×</text>
+<text x="679.0" y="273.0" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="600">效率 0.75 目/子</text>
+<text x="679" y="297" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">围 9 空耗 12 子</text>
+<text x="679" y="314" font-size="10.5" fill="#64748b" text-anchor="middle" class="mono">成本比 = 2.0×</text>
 <rect x="390" y="338" width="338" height="108" rx="7" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
-<text x="400" y="358" font-size="9.8" fill="#0f172a" text-anchor="start" font-weight="700">为什么开局总是“先占角 → 再挂守边 → 最后进中腹”？</text>
-<text x="400" y="377" font-size="8.9" fill="#1e293b" text-anchor="start">1. 周长定律：角借两道墙、边借一道墙，中腹围空贵一倍；</text>
-<text x="400" y="395" font-size="8.9" fill="#1e293b" text-anchor="start">2. 做活难度：角部五六子即可做两眼，中腹四面易遭搜根；</text>
-<text x="400" y="413" font-size="8.9" fill="#1e293b" text-anchor="start">3. 组合宇宙：361 点共 3^361 ≈ 1.74×10^172 种涂色，扣去</text>
-<text x="400" y="431" font-size="8.9" fill="#1d6fa5" text-anchor="start" font-weight="700">   无气死形仍有 2.08×10^170 种合法局面（Tromp, 2016）！</text>
+<text x="400" y="358" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">为什么开局总是“先占角 → 再挂守边 → 最后进中腹”？</text>
+<text x="400" y="377" font-size="10.5" fill="#1e293b" text-anchor="start">1. 周长定律：角借两道墙、边借一道墙，中腹围空贵一倍；</text>
+<text x="400" y="395" font-size="10.5" fill="#1e293b" text-anchor="start">2. 做活难度：角部五六子即可做两眼，中腹四面易遭搜根；</text>
+<text x="400" y="413" font-size="10.5" fill="#1e293b" text-anchor="start">3. 组合宇宙：361 点共 3^361 ≈ 1.74×10^172 种涂色，扣去</text>
+<text x="400" y="431" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">   无气死形仍有 2.08×10^170 种合法局面（Tromp, 2016）！</text>
 </svg>

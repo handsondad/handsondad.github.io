@@ -47,14 +47,14 @@
 <text x="108" y="259" font-size="10.8" fill="#1e293b" text-anchor="middle">无穷多个相等正数相加：</text>
 <text x="108" y="281" font-size="11.5" fill="#b91c1c" text-anchor="middle" font-weight="700" class="mono">ε + ε + ε + … = ∞</text>
 <text x="108" y="304" font-size="10.8" fill="#b91c1c" text-anchor="middle" font-weight="600">结论：木棍变成无穷长！</text>
-<text x="108" y="321" font-size="10.3" fill="#64748b" text-anchor="middle">（且 ε&gt;0 意味着还能再切）</text>
+<text x="108" y="321" font-size="10.5" fill="#64748b" text-anchor="middle">（且 ε&gt;0 意味着还能再切）</text>
 <rect x="204" y="198" width="148" height="132" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
 <text x="278" y="219" font-size="11.2" fill="#1d6fa5" text-anchor="middle" font-weight="700">分支 B：终极几何点 ε = 0</text>
 <text x="278" y="241" font-size="10.8" fill="#1e293b" text-anchor="middle">加一个 0 不会变大，</text>
 <text x="278" y="259" font-size="10.8" fill="#1e293b" text-anchor="middle">无数个 0 加起来呢？</text>
 <text x="278" y="281" font-size="11.5" fill="#b91c1c" text-anchor="middle" font-weight="700" class="mono">0 + 0 + 0 + … = 0 ?</text>
 <text x="278" y="304" font-size="10.8" fill="#b91c1c" text-anchor="middle" font-weight="600">结论：木棍缩成长度 0！</text>
-<text x="278" y="321" font-size="10.3" fill="#64748b" text-anchor="middle">（整个物质世界沦为幻觉）</text>
+<text x="278" y="321" font-size="10.5" fill="#64748b" text-anchor="middle">（整个物质世界沦为幻觉）</text>
 <rect x="34" y="346" width="318" height="108" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="1" stroke-dasharray="4 3"/>
 <text x="46" y="368" font-size="11.4" fill="#b91c1c" text-anchor="start" font-weight="700">为什么柯西级数救不了分支 B？</text>
 <text x="46" y="389" font-size="10.9" fill="#1e293b" text-anchor="start">• 在柯西无穷级数里，0 + 0 + 0 + … 确实严格等于 0！</text>

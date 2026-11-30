@@ -71,7 +71,7 @@
 <rect x="32.0" y="78.0" width="696" height="24" rx="12.0" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1" stroke-opacity="0.35"/>
 <text x="380.0" y="94.3" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="600">A · 核糖体三工位接力（真核 40S+60S=80S；细菌 30S+50S=70S，沉降系数按流体阻力不按简单加法）</text>
 <rect x="156" y="114" width="412" height="152" rx="26" fill="#eff6ff" stroke="#1d6fa5" stroke-width="1.8"/>
-<text x="172" y="136" font-size="12.0" fill="#1d6fa5" text-anchor="start" font-weight="700">大亚基 (60S / 50S)</text>
+<text x="172" y="136" font-size="12" fill="#1d6fa5" text-anchor="start" font-weight="700">大亚基 (60S / 50S)</text>
 <text x="552" y="136" font-size="11.5" fill="#dc2626" text-anchor="end" font-weight="700">肽酰转移酶中心 (rRNA!)</text>
 <path d="M 356.0,166.0 L 356.0,134.0 L 338.0,114.0 L 308.0,108.0 L 274.0,114.0" fill="none" stroke="#18794e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" class="pep-chain-anim"/>
 <circle cx="274" cy="114" r="6.2" fill="#e7f6ee" stroke="#18794e" stroke-width="1.6"/>
@@ -103,7 +103,7 @@
 <path d="M 398,194 Q 423,174 446,194" fill="none" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-orange)" class="weld-arc-anim"/>
 <rect x="156" y="270" width="412" height="44" rx="14" fill="#e7f6ee" stroke="#18794e" stroke-width="1.5"/>
 <text x="170" y="297" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">小亚基读带：</text>
-<text x="254" y="297" font-size="12.0" fill="#0f172a" text-anchor="start" font-weight="700" class="mono">5&#x27;… GCU | AUG | GCU | UAC | UAA …3&#x27;</text>
+<text x="254" y="297" font-size="12" fill="#0f172a" text-anchor="start" font-weight="700" class="mono">5&#x27;… GCU | AUG | GCU | UAC | UAA …3&#x27;</text>
 <text x="380" y="331" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600">每焊完 1 个肽键，核糖体耗 GTP 向 3&#x27; 端横移 3 个碱基；遇终止密码子由释放因子加水剪断放行！</text>
 <rect x="580" y="114" width="148" height="200" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
 <text x="592" y="136" font-size="11.8" fill="#0f172a" text-anchor="start" font-weight="700">四步循环口诀：</text>

@@ -47,7 +47,7 @@
 <circle cx="232.4" cy="162.7" r="3.3" fill="#c25014"/>
 <text x="262.0" y="230.0" font-size="10.6" fill="#c25014" text-anchor="start" font-weight="600" class="halo">6.8 km/s 绕半圈落地</text>
 <circle cx="186.0" cy="194.0" r="61.6" fill="none" stroke="#1d6fa5" stroke-width="2.2"/>
-<text x="110.0" y="136.0" font-size="11.0" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="halo">v₁ ≈ 7.91 km/s</text>
+<text x="110.0" y="136.0" font-size="11" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="halo">v₁ ≈ 7.91 km/s</text>
 <text x="110.0" y="151.0" font-size="10.6" fill="#1d6fa5" text-anchor="middle" class="halo">贴地闭合圆轨</text>
 <ellipse cx="186.0" cy="210.4" rx="76.2" ry="78.0" fill="none" stroke="#18794e" stroke-width="1.9" stroke-dasharray="6 3"/>
 <text x="186.0" y="304.3" font-size="10.8" fill="#18794e" text-anchor="middle" font-weight="600" class="halo">8.8 km/s → 椭圆轨道（远地点在下方）</text>
@@ -64,12 +64,12 @@
 <circle cx="452.0" cy="138.0" r="4" fill="#1d6fa5"/>
 <circle cx="586.1" cy="185.2" r="4" fill="#18794e"/>
 <text x="538" y="127" font-size="11.2" fill="#0f172a" text-anchor="middle" font-weight="600" class="halo">若无引力：1 秒平飞 7.91 km</text>
-<text x="630" y="165" font-size="11.0" fill="#c25014" text-anchor="start" font-weight="700" class="halo">引力拉拽下落</text>
-<text x="630" y="181" font-size="11.0" fill="#c25014" text-anchor="start" font-weight="700" class="halo">½gt² ≈ 4.90 m</text>
+<text x="630" y="165" font-size="11" fill="#c25014" text-anchor="start" font-weight="700" class="halo">引力拉拽下落</text>
+<text x="630" y="181" font-size="11" fill="#c25014" text-anchor="start" font-weight="700" class="halo">½gt² ≈ 4.90 m</text>
 <text x="462" y="206" font-size="10.8" fill="#475569" text-anchor="start" class="halo">地球半径 R_E</text>
 <text x="596" y="228" font-size="10.6" fill="#1d6fa5" text-anchor="middle" font-weight="600" class="halo">地表同步弯落 Δh ≈ v₁²/(2R_E) = 4.90 m</text>
 <rect x="404" y="254" width="320" height="56" rx="7" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
 <text x="564" y="274" font-size="11.3" fill="#0f172a" text-anchor="middle" font-weight="600">勾股展开：(R_E + Δh)² = R_E² + (v₁t)²</text>
-<text x="564" y="295" font-size="11.0" fill="#18794e" text-anchor="middle" font-weight="700">⇒ Δh ≈ v₁²t²/(2R_E) = ½gt² ⇒ v₁ = √(gR_E) ≈ 7.91 km/s</text>
+<text x="564" y="295" font-size="11" fill="#18794e" text-anchor="middle" font-weight="700">⇒ Δh ≈ v₁²t²/(2R_E) = ½gt² ⇒ v₁ = √(gR_E) ≈ 7.91 km/s</text>
 <text x="404" y="344" font-size="10.5" fill="#64748b" text-anchor="start">注：为看清 4.90 m 落差，右图竖直弯曲比例已放大示意。</text>
 </svg>

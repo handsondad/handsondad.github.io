@@ -68,9 +68,9 @@
 <circle cx="587.3" cy="154.0" r="4" fill="#18794e"/>
 <text x="587.3" y="146.0" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700" class="halo">200 Hz 低音（一路跑到蜗顶！）</text>
 <text x="92.0" y="310" font-size="10.8" fill="#0f172a" text-anchor="start" font-weight="700">← 蜗底入口（卵圆窗）</text>
-<text x="92.0" y="326" font-size="10.2" fill="#1d6fa5" text-anchor="start" font-weight="700">极窄 (~0.1mm) · 刚度高 100 倍 → 20 kHz</text>
+<text x="92.0" y="326" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">极窄 (~0.1mm) · 刚度高 100 倍 → 20 kHz</text>
 <text x="696.0" y="310" font-size="10.8" fill="#0f172a" text-anchor="end" font-weight="700">蜗顶尽头（蜗孔）→</text>
-<text x="696.0" y="326" font-size="10.2" fill="#18794e" text-anchor="end" font-weight="700">变宽 (~0.5mm) · 柔软松弛 → 20 Hz</text>
+<text x="696.0" y="326" font-size="10.5" fill="#18794e" text-anchor="end" font-weight="700">变宽 (~0.5mm) · 柔软松弛 → 20 Hz</text>
 <rect x="20" y="354" width="360" height="162" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="34.0" y="364.0" width="274" height="22" rx="11.0" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1" stroke-opacity="0.35"/>
 <text x="171.0" y="379.0" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="600">为什么跟竖琴琴弦刚好“反着长”？</text>

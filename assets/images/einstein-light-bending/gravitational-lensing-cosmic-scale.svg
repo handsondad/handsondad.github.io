@@ -89,13 +89,13 @@
 <text x="442" y="97" font-size="12.4" fill="#0f172a" text-anchor="start" font-weight="700">天体测量微透镜：给孤立死亡恒星“单颗称重”</text>
 <text x="422" y="117" font-size="10.6" fill="#64748b" text-anchor="start">相隔百年的跨时空对话：哈勃望远镜圆了爱因斯坦不敢想的梦</text>
 <rect x="418" y="134" width="304" height="74" rx="8" fill="#fef1e8" stroke="#fdba74" stroke-width="1"/>
-<text x="570" y="156" font-size="11.0" fill="#c25014" text-anchor="middle" font-weight="700">1936 年爱因斯坦在《Science》撰文感叹：</text>
+<text x="570" y="156" font-size="11" fill="#c25014" text-anchor="middle" font-weight="700">1936 年爱因斯坦在《Science》撰文感叹：</text>
 <text x="570" y="177" font-size="10.6" fill="#0f172a" text-anchor="middle">单颗恒星引力透镜角太小，“我们毫无希望直接观测到”</text>
 <text x="570" y="196" font-size="10.5" fill="#64748b" text-anchor="middle">（当年地面望远镜根本分不开几毫角秒的星点偏移）</text>
 <line x1="570" y1="214" x2="570" y2="242" stroke="#18794e" stroke-width="2.4" marker-end="url(#arr-g)"/>
 <text x="644" y="232" font-size="10.6" fill="#18794e" text-anchor="middle" font-weight="700">百年太空光学突破</text>
 <rect x="418" y="248" width="304" height="148" rx="8" fill="#e7f6ee" stroke="#86efac"/>
-<text x="570" y="270" font-size="11.0" fill="#18794e" text-anchor="middle" font-weight="700">2017 &amp; 2023 哈勃望远镜（Gaia 提前预报交会）：</text>
+<text x="570" y="270" font-size="11" fill="#18794e" text-anchor="middle" font-weight="700">2017 &amp; 2023 哈勃望远镜（Gaia 提前预报交会）：</text>
 <line x1="444" y1="326" x2="696" y2="308" stroke="#475569" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arr-s)"/>
 <circle cx="534" cy="319" r="9" fill="#ffffff" stroke="#1d6fa5" stroke-width="2.5"/>
 <text x="502" y="344" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">前景白矮星</text>

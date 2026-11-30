@@ -81,19 +81,19 @@
 <text x="44" y="358" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">地缸 28 天发酵品温曲线（°C）：前缓 → 中挺 → 后缓落</text>
 <line x1="64.0" y1="438.0" x2="330.0" y2="438.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
 <line x1="64.0" y1="438.0" x2="64.0" y2="376.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
-<text x="58" y="436" font-size="10" fill="#64748b" text-anchor="end">18°</text>
-<text x="58" y="382" font-size="10" fill="#64748b" text-anchor="end">32°</text>
+<text x="58" y="436" font-size="10.5" fill="#64748b" text-anchor="end">18°</text>
+<text x="58" y="382" font-size="10.5" fill="#64748b" text-anchor="end">32°</text>
 <polyline points="64.0,433.9 111.5,402.9 178.0,384.3 235.0,390.5 330.0,419.4" fill="none" stroke="#18794e" stroke-width="2.6"/>
 <circle cx="64.0" cy="433.9" r="3.6" fill="#18794e"/>
-<text x="64.0" y="454" font-size="10" fill="#64748b" text-anchor="middle">0天</text>
+<text x="64.0" y="454" font-size="10.5" fill="#64748b" text-anchor="middle">0天</text>
 <circle cx="111.5" cy="402.9" r="3.6" fill="#18794e"/>
-<text x="111.5" y="454" font-size="10" fill="#64748b" text-anchor="middle">5天</text>
+<text x="111.5" y="454" font-size="10.5" fill="#64748b" text-anchor="middle">5天</text>
 <circle cx="178.0" cy="384.3" r="3.6" fill="#18794e"/>
-<text x="178.0" y="454" font-size="10" fill="#64748b" text-anchor="middle">12天</text>
+<text x="178.0" y="454" font-size="10.5" fill="#64748b" text-anchor="middle">12天</text>
 <circle cx="235.0" cy="390.5" r="3.6" fill="#18794e"/>
-<text x="235.0" y="454" font-size="10" fill="#64748b" text-anchor="middle">18天</text>
+<text x="235.0" y="454" font-size="10.5" fill="#64748b" text-anchor="middle">18天</text>
 <circle cx="330.0" cy="419.4" r="3.6" fill="#18794e"/>
-<text x="330.0" y="454" font-size="10" fill="#64748b" text-anchor="middle">28天</text>
+<text x="330.0" y="454" font-size="10.5" fill="#64748b" text-anchor="middle">28天</text>
 <text x="82.0" y="425.9" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">前缓</text>
 <text x="178.0" y="376.3" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">中挺顶温 31°C</text>
 <text x="306.0" y="409.4" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">后缓落产酯</text>

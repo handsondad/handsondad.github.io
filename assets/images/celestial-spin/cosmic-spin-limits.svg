@@ -47,27 +47,27 @@
 <rect x="28" y="118" width="48" height="44" rx="7" fill="#f1f5f9" stroke="#475569" stroke-width="1.2"/>
 <text x="40" y="136" font-size="11.3" fill="#475569" text-anchor="start" font-weight="700" class="halo">金星赤道</text>
 <text x="720" y="136" font-size="11.3" fill="#0f172a" text-anchor="end" font-weight="700" class="halo">1.81 m/s（6.5 km/h）</text>
-<text x="40" y="154" font-size="10.3" fill="#1e293b" text-anchor="start" class="halo">比普通人慢跑还慢！在金星赤道迎着西边散步就能让日落永远停在半空</text>
+<text x="40" y="154" font-size="10.5" fill="#1e293b" text-anchor="start" class="halo">比普通人慢跑还慢！在金星赤道迎着西边散步就能让日落永远停在半空</text>
 <rect x="28" y="172" width="704" height="44" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
 <rect x="28" y="172" width="174" height="44" rx="7" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
 <text x="40" y="190" font-size="11.3" fill="#1d6fa5" text-anchor="start" font-weight="700" class="halo">地球赤道</text>
 <text x="720" y="190" font-size="11.3" fill="#0f172a" text-anchor="end" font-weight="700" class="halo">465.1 m/s（1,674 km/h）</text>
-<text x="40" y="208" font-size="10.3" fill="#1e293b" text-anchor="start" class="halo">超音速 1.36 倍（文昌发射火箭白捡这笔顺风速度；若缩至 84.5 分钟/圈地球将解体!）</text>
+<text x="40" y="208" font-size="10.5" fill="#1e293b" text-anchor="start" class="halo">超音速 1.36 倍（文昌发射火箭白捡这笔顺风速度；若缩至 84.5 分钟/圈地球将解体!）</text>
 <rect x="28" y="226" width="704" height="44" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
 <rect x="28" y="226" width="306" height="44" rx="7" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2"/>
 <text x="40" y="244" font-size="11.3" fill="#0f766e" text-anchor="start" font-weight="700" class="halo">木星赤道</text>
 <text x="720" y="244" font-size="11.3" fill="#0f172a" text-anchor="end" font-weight="700" class="halo">12.57 km/s（4.53 万 km/h）</text>
-<text x="40" y="262" font-size="10.3" fill="#1e293b" text-anchor="start" class="halo">太阳系行星自转冠军（9小时56分转完 45 万公里腰围，比地球第一宇宙速度还快）</text>
+<text x="40" y="262" font-size="10.5" fill="#1e293b" text-anchor="start" class="halo">太阳系行星自转冠军（9小时56分转完 45 万公里腰围，比地球第一宇宙速度还快）</text>
 <rect x="28" y="280" width="704" height="44" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
 <rect x="28" y="280" width="458" height="44" rx="7" fill="#fef1e8" stroke="#c25014" stroke-width="1.2"/>
 <text x="40" y="298" font-size="11.3" fill="#c25014" text-anchor="start" font-weight="700" class="halo">大质量狂转星 VFTS 102</text>
 <text x="720" y="298" font-size="11.3" fill="#0f172a" text-anchor="end" font-weight="700" class="halo">≈ 500–600 km/s</text>
-<text x="40" y="316" font-size="10.3" fill="#1e293b" text-anchor="start" class="halo">大麦哲伦云恒星测速纪录保持者，已被离心力甩成扁橄榄球，赤道物质正往外甩盘</text>
+<text x="40" y="316" font-size="10.5" fill="#1e293b" text-anchor="start" class="halo">大麦哲伦云恒星测速纪录保持者，已被离心力甩成扁橄榄球，赤道物质正往外甩盘</text>
 <rect x="28" y="334" width="704" height="44" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
 <rect x="28" y="334" width="644" height="44" rx="7" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.2"/>
 <text x="40" y="352" font-size="11.3" fill="#6d28d9" text-anchor="start" font-weight="700" class="halo">脉冲星 PSR J1748-2446ad</text>
 <text x="720" y="352" font-size="11.3" fill="#0f172a" text-anchor="end" font-weight="700" class="halo">≈ 72,000 km/s（0.24 c!）</text>
-<text x="40" y="370" font-size="10.3" fill="#1e293b" text-anchor="start" class="halo">直径不足 32 km 的中子星每秒狂转 716 圈（快过料理机刀片），赤道逼近四分之一光速！</text>
+<text x="40" y="370" font-size="10.5" fill="#1e293b" text-anchor="start" class="halo">直径不足 32 km 的中子星每秒狂转 716 圈（快过料理机刀片），赤道逼近四分之一光速！</text>
 <rect x="28" y="394" width="704" height="58" rx="8" fill="#fef2f2" stroke="#fca5a5"/>
 <text x="40" y="415" font-size="10.8" fill="#b91c1c" text-anchor="start" font-weight="700">为什么中子星每秒转 716 圈都不散架？因为它的密度超原子核（每立方厘米上亿吨），表面引力是地球的千亿倍！</text>
 <text x="40" y="436" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600">而若再坍缩成“克尔旋转黑洞（Kerr Black Hole）”，连实体表面都消失了——高速自转甚至会把周围的时空本身一起拽着旋转（参考系拖拽）！</text>

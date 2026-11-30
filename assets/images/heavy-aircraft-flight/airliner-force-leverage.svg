@@ -55,7 +55,7 @@
 <text x="48" y="255" font-size="11" fill="#0f172a" text-anchor="start" font-weight="600">• 发动机往后推气 → 向前推力 T = D ≈ 0.31 MN</text>
 <text x="48" y="274" font-size="11" fill="#1d6fa5" text-anchor="start" font-weight="700">• 机翼把迎面风往下导 → 向上升力 L = W = 5.64 MN</text>
 <text x="48" y="294" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">• 1 份水平推力撬起 18 份竖直重量（省力斜坡效应）</text>
-<text x="48" y="311" font-size="10" fill="#64748b" text-anchor="start">  注意：省力不省功，升力垂直于航迹不做功！</text>
+<text x="48" y="311" font-size="10.5" fill="#64748b" text-anchor="start">  注意：省力不省功，升力垂直于航迹不做功！</text>
 <rect x="384" y="64" width="356" height="270" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="398.0" y="76.0" width="224" height="22" rx="11.0" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1" stroke-opacity="0.35"/>
 <text x="510.0" y="91.0" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="600">动量账：每秒把 350 吨空气往下拨</text>
@@ -64,7 +64,7 @@
 <path d="M 404 186 C 480 186, 548 188, 610 204 Q 655 214 702 222" fill="none" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arr-teal)"/>
 <text x="406" y="136" font-size="10.5" fill="#0f766e" text-anchor="start" font-weight="600">迎面相对气流 v ≈ 250 m/s</text>
 <text x="646" y="228" font-size="10.5" fill="#0f766e" text-anchor="middle" font-weight="700">下洗偏转气流</text>
-<text x="646" y="242" font-size="10" fill="#0f766e" text-anchor="middle" font-weight="600">Δv_y ≈ 16.1 m/s ↓</text>
+<text x="646" y="242" font-size="10.5" fill="#0f766e" text-anchor="middle" font-weight="600">Δv_y ≈ 16.1 m/s ↓</text>
 <path d="M 500 174 C 520 156, 566 160, 608 182 C 572 183, 526 181, 500 174 Z" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="2.2"/>
 <rect x="530" y="186" width="28" height="10" rx="4" fill="#fef1e8" stroke="#c25014" stroke-width="1.4"/>
 <line x1="546" y1="166" x2="546" y2="108" stroke="#1d6fa5" stroke-width="2.6" marker-end="url(#arr-blue)"/>

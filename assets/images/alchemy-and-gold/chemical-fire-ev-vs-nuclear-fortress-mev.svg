@@ -42,20 +42,20 @@
 <circle cx="198" cy="212" r="4.5" fill="#1d6fa5"/>
 <circle cx="82" cy="212" r="4.5" fill="#1d6fa5"/>
 <circle cx="126" cy="212" r="11" fill="#dc2626" stroke="#fff" stroke-width="1.5"/>
-<text x="126" y="216" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700">79+</text>
-<text x="126" y="304" font-size="10.2" fill="#64748b" text-anchor="middle">原子直径 ~10⁻¹⁰ m（核仅占万分之一！）</text>
+<text x="126" y="216" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">79+</text>
+<text x="126" y="304" font-size="10.5" fill="#64748b" text-anchor="middle">原子直径 ~10⁻¹⁰ m（核仅占万分之一！）</text>
 <rect x="212" y="126" width="136" height="82" rx="6" fill="#ffffff" stroke="#c25014" stroke-width="1.2"/>
 <text x="280" y="146" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">炭火/强酸（外层电子）</text>
-<text x="280" y="166" font-size="10.2" fill="#1e293b" text-anchor="middle">1300 K 热能 ≈ 0.11 eV</text>
-<text x="280" y="184" font-size="10.2" fill="#1e293b" text-anchor="middle">化学键拆装 ≈ 1~5 eV</text>
-<text x="280" y="200" font-size="10.0" fill="#dc2626" text-anchor="middle" font-weight="700">质子数 82(铅) 纹丝不动</text>
+<text x="280" y="166" font-size="10.5" fill="#1e293b" text-anchor="middle">1300 K 热能 ≈ 0.11 eV</text>
+<text x="280" y="184" font-size="10.5" fill="#1e293b" text-anchor="middle">化学键拆装 ≈ 1~5 eV</text>
+<text x="280" y="200" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">质子数 82(铅) 纹丝不动</text>
 <rect x="212" y="220" width="136" height="90" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.3"/>
 <text x="280" y="240" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">核嬗变（拔掉质子）</text>
-<text x="280" y="260" font-size="10.0" fill="#0f172a" text-anchor="middle" font-weight="700">强核力锁死 ≈ 8,000,000 eV</text>
-<text x="280" y="280" font-size="10.0" fill="#dc2626" text-anchor="middle" font-weight="700">（即 ~8 MeV，高百万倍！）</text>
-<text x="280" y="298" font-size="10.2" fill="#b45309" text-anchor="middle" font-weight="700">铅(82p) - 3p → 金(79p)</text>
+<text x="280" y="260" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">强核力锁死 ≈ 8,000,000 eV</text>
+<text x="280" y="280" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">（即 ~8 MeV，高百万倍！）</text>
+<text x="280" y="298" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="700">铅(82p) - 3p → 金(79p)</text>
 <rect x="34" y="348" width="324" height="132" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1.1"/>
-<text x="46" y="370" font-size="11.0" fill="#c25014" text-anchor="start" font-weight="700">为什么铅和汞看着像“半熟的金子”，却死活炼不过去？</text>
+<text x="46" y="370" font-size="11" fill="#c25014" text-anchor="start" font-weight="700">为什么铅和汞看着像“半熟的金子”，却死活炼不过去？</text>
 <text x="46" y="392" font-size="10.8" fill="#1e293b" text-anchor="start">• 铅密度 11.3、汞 13.5、金 19.3 g/cm³，在周期表紧挨着坐：</text>
 <text x="46" y="414" font-size="10.8" fill="#0f172a" text-anchor="start" font-weight="700">  79号金(Au) — 80号汞(Hg) — 81号铊(Tl) — 82号铅(Pb)；</text>
 <text x="46" y="436" font-size="10.8" fill="#1e293b" text-anchor="start">• 但鼓风炉火与王水只够给原子“换外套”（拆装外层电子），</text>
@@ -66,27 +66,27 @@
 <rect x="402" y="112" width="324" height="224" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0"/>
 <text x="564" y="134" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="700">5d → 6s 电子跃迁能隙对比（Pyykkö 相对论量子化学）</text>
 <rect x="418" y="148" width="134" height="172" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.1"/>
-<text x="485" y="168" font-size="10.2" fill="#475569" text-anchor="middle" font-weight="700">白银 Ag (47p) / 无相对论金</text>
+<text x="485" y="168" font-size="10.5" fill="#475569" text-anchor="middle" font-weight="700">白银 Ag (47p) / 无相对论金</text>
 <line x1="440.0" y1="192.0" x2="530.0" y2="192.0" stroke="#1d6fa5" stroke-width="2.4"/>
-<text x="485" y="185" font-size="9.8" fill="#1d6fa5" text-anchor="middle">6s 轨道（未明显收缩）</text>
+<text x="485" y="185" font-size="10.5" fill="#1d6fa5" text-anchor="middle">6s 轨道（未明显收缩）</text>
 <line x1="440.0" y1="274.0" x2="530.0" y2="274.0" stroke="#475569" stroke-width="2.8"/>
-<text x="485" y="290" font-size="9.8" fill="#475569" text-anchor="middle">5d 满壳层</text>
+<text x="485" y="290" font-size="10.5" fill="#475569" text-anchor="middle">5d 满壳层</text>
 <line x1="485.0" y1="270.0" x2="485.0" y2="204.5" stroke="#6d28d9" stroke-width="1.8"/>
 <polygon points="485.0,198.0 489.2,206.0 480.8,206.0" fill="#6d28d9"/>
 <text x="485" y="238" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="700" class="halo">ΔE ≈ 3.7 eV</text>
-<text x="485" y="310" font-size="10.0" fill="#1e293b" text-anchor="middle" font-weight="700">只吸紫外线 → 反射银白光</text>
+<text x="485" y="310" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="700">只吸紫外线 → 反射银白光</text>
 <rect x="574" y="148" width="138" height="172" rx="6" fill="#fefce8" stroke="#b45309" stroke-width="1.3"/>
-<text x="643" y="168" font-size="10.2" fill="#b45309" text-anchor="middle" font-weight="700">真实黄金 Au (79p 相对论)</text>
+<text x="643" y="168" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="700">真实黄金 Au (79p 相对论)</text>
 <line x1="596.0" y1="214.0" x2="690.0" y2="214.0" stroke="#dc2626" stroke-width="2.4"/>
-<text x="643" y="206" font-size="9.8" fill="#dc2626" text-anchor="middle" font-weight="700">6s 猛缩 14%（能量下沉）</text>
+<text x="643" y="206" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">6s 猛缩 14%（能量下沉）</text>
 <line x1="596.0" y1="262.0" x2="690.0" y2="262.0" stroke="#b45309" stroke-width="2.8"/>
-<text x="643" y="280" font-size="9.8" fill="#b45309" text-anchor="middle" font-weight="700">5d 受屏蔽外扩上抬</text>
+<text x="643" y="280" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="700">5d 受屏蔽外扩上抬</text>
 <line x1="643.0" y1="258.0" x2="643.0" y2="226.5" stroke="#1d6fa5" stroke-width="1.8"/>
 <polygon points="643.0,220.0 647.2,228.0 638.8,228.0" fill="#1d6fa5"/>
 <text x="643" y="244" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="halo">ΔE ≈ 2.4 eV</text>
-<text x="643" y="310" font-size="10.0" fill="#b45309" text-anchor="middle" font-weight="700">吃掉蓝紫光 → 闪耀金黄光！</text>
+<text x="643" y="310" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="700">吃掉蓝紫光 → 闪耀金黄光！</text>
 <rect x="402" y="348" width="324" height="132" rx="8" fill="#fef9c3" stroke="#b45309" stroke-width="1.1"/>
-<text x="414" y="370" font-size="11.0" fill="#b45309" text-anchor="start" font-weight="700">79 颗质子拽出 58% 光速：一箭双雕造就黄金传奇</text>
+<text x="414" y="370" font-size="11" fill="#b45309" text-anchor="start" font-weight="700">79 颗质子拽出 58% 光速：一箭双雕造就黄金传奇</text>
 <text x="414" y="392" font-size="10.8" fill="#1e293b" text-anchor="start">① 绝美金黄色：内层 1s 电子飙到 0.58c，相对论增重 22%，</text>
 <text x="414" y="414" font-size="10.8" fill="#1e293b" text-anchor="start">  连带 6s 轨道收缩 14%，能隙缩至 2.4 eV（吞掉蓝紫光）！</text>
 <text x="414" y="436" font-size="10.8" fill="#1e293b" text-anchor="start">② 千年不腐惰性：收缩的 6s¹ 孤电子被原子核死死抱在怀里，</text>

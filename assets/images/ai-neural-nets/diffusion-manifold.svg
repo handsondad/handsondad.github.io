@@ -34,7 +34,7 @@
 <text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">图像与视频生成（扩散模型 &amp; Sora）：把散开的墨水“倒放”回真实流形的金矿脉</text>
 <text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">训练时往清晰图里一步步滴入高斯噪声；生成时靠“评分函数指南针”把随机雪花一步步拉回真实图像流形。</text>
 <rect x="20" y="62" width="344" height="274" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
-<text x="36" y="84" font-size="12.0" fill="#0f172a" text-anchor="start" font-weight="600">① 物理直觉：墨水散开容易，学会“时光倒流”就能画图</text>
+<text x="36" y="84" font-size="12" fill="#0f172a" text-anchor="start" font-weight="600">① 物理直觉：墨水散开容易，学会“时光倒流”就能画图</text>
 <rect x="44" y="114" width="13" height="13" fill="#f8fcff"/>
 <rect x="58" y="114" width="13" height="13" fill="#354351"/>
 <rect x="72" y="114" width="13" height="13" fill="#354351"/>
@@ -128,7 +128,7 @@
 <text x="46" y="288" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="600">• 强项：长镜头运镜、遮挡后再出现仍前后一致</text>
 <text x="46" y="306" font-size="10.5" fill="#c25014" text-anchor="start">• 短板：未内置物理定律，碎玻璃吹蜡烛易穿帮</text>
 <rect x="378" y="62" width="362" height="274" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
-<text x="394" y="84" font-size="12.0" fill="#0f172a" text-anchor="start" font-weight="600">② 流形假设：在雪花荒漠里顺着“评分指南针”找金矿脉</text>
+<text x="394" y="84" font-size="12" fill="#0f172a" text-anchor="start" font-weight="600">② 流形假设：在雪花荒漠里顺着“评分指南针”找金矿脉</text>
 <rect x="394" y="98" width="330" height="184" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
 <text x="406" y="116" font-size="10.5" fill="#64748b" text-anchor="start">高维像素全空间（99.999% 都是无意义电视雪花）</text>
 <polyline points="419.0,215.7 424.6,218.7 430.2,221.5 435.8,224.0 441.4,226.1 447.0,227.9 452.6,229.4 458.2,230.5 463.8,231.2 469.4,231.5 475.0,231.4 480.6,230.9 486.2,230.1 491.8,228.8 497.4,227.2 503.0,225.3 508.6,223.0 514.2,220.3 519.8,217.5 525.4,214.3 531.0,210.9 536.6,207.4 542.2,203.7 547.8,199.9 553.4,195.9 559.0,192.0 564.6,188.1 570.2,184.1 575.8,180.3 581.4,176.6 587.0,173.1 592.6,169.7 598.2,166.5 603.8,163.7 609.4,161.0 615.0,158.7 620.6,156.8 626.2,155.2 631.8,153.9 637.4,153.1 643.0,152.6 648.6,152.5 654.2,152.8 659.8,153.5 665.4,154.6 671.0,156.1 676.6,157.9 682.2,160.0 687.8,162.5 693.4,165.3 699.0,168.3" fill="none" stroke="#e7f6ee" stroke-width="14" stroke-linecap="round"/>

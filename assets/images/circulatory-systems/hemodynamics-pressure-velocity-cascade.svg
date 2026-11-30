@@ -68,11 +68,11 @@
 <rect x="24" y="268" width="712" height="184" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <text x="36" y="288" font-size="12" fill="#0f172a" text-anchor="start" font-weight="700">② 流速 v (cm/s，蓝实线) vs 总横截面积 A (cm² 对数尺，绿虚线)</text>
 <line x1="74" y1="297.1" x2="718" y2="297.1" stroke="#cbd5e1" stroke-dasharray="3 3"/>
-<text x="68" y="301.1" font-size="10" fill="#1e3a8a" text-anchor="end">35 cm/s</text>
+<text x="68" y="301.1" font-size="10.5" fill="#1e3a8a" text-anchor="end">35 cm/s</text>
 <line x1="74" y1="370.7" x2="718" y2="370.7" stroke="#cbd5e1" stroke-dasharray="3 3"/>
-<text x="68" y="374.7" font-size="10" fill="#1e3a8a" text-anchor="end">15 cm/s</text>
+<text x="68" y="374.7" font-size="10.5" fill="#1e3a8a" text-anchor="end">15 cm/s</text>
 <line x1="74" y1="426.0" x2="718" y2="426.0" stroke="#e2e8f0"/>
-<text x="68" y="430.0" font-size="10" fill="#1e3a8a" text-anchor="end">0</text>
+<text x="68" y="430.0" font-size="10.5" fill="#1e3a8a" text-anchor="end">0</text>
 <polyline points="98.0,402.6 192.0,375.4 296.0,345.2 412.0,292.0 522.0,313.2 614.0,352.0 698.0,377.2" fill="none" stroke="#18794e" stroke-width="2.6" stroke-dasharray="6 4"/>
 <polyline points="98.0,297.1 192.0,359.7 296.0,413.1 412.0,425.8 522.0,424.5 614.0,409.4 698.0,374.4" fill="none" stroke="#1d4ed8" stroke-width="2.8"/>
 <circle cx="98" cy="297.1" r="3.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>
@@ -102,5 +102,5 @@
 <text x="614" y="444" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="600">静脉</text>
 <text x="698" y="444" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="600">腔静脉</text>
 <rect x="24" y="460" width="712" height="42" rx="10" fill="#f0fdfa" stroke="#5eead4" stroke-width="1"/>
-<text x="380" y="486" font-size="11.0" fill="#0f766e" text-anchor="middle" font-weight="600">百年教材勘误（Poole 等 2021）：70 kg 成人毛细血管总长实为 9,000–19,000 km；“10 万公里”系 1922 年按 50 kg 纯肌肉外推误传</text>
+<text x="380" y="486" font-size="11" fill="#0f766e" text-anchor="middle" font-weight="600">百年教材勘误（Poole 等 2021）：70 kg 成人毛细血管总长实为 9,000–19,000 km；“10 万公里”系 1922 年按 50 kg 纯肌肉外推误传</text>
 </svg>

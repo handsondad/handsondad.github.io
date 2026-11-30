@@ -87,7 +87,7 @@
 <circle cx="246.8" cy="373.1" r="4.5" fill="#18794e" stroke="#ffffff" stroke-width="1.4"/>
 <circle cx="303.0" cy="384.5" r="4.5" fill="#18794e" stroke="#ffffff" stroke-width="1.4"/>
 <circle cx="317.8" cy="388.8" r="4.5" fill="#18794e" stroke="#ffffff" stroke-width="1.4"/>
-<text x="170.8" y="261.5" font-size="11.0" fill="#c25014" text-anchor="start" font-weight="700" class="halo">广义相对论 1.75″/r</text>
+<text x="170.8" y="261.5" font-size="11" fill="#c25014" text-anchor="start" font-weight="700" class="halo">广义相对论 1.75″/r</text>
 <text x="203.6" y="416.0" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="700" class="halo">牛顿/1911 半值 0.875″/r</text>
 <circle cx="46" cy="512" r="4.5" fill="#18794e"/>
 <text x="58" y="516" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">绿点：索布拉尔 4 英寸镜实测 7 颗恒星（外推日缘 1.98″）</text>
@@ -124,7 +124,7 @@
 <line x1="642.6" y1="399" x2="642.6" y2="409" stroke="#c25014" stroke-width="2"/>
 <circle cx="595.0" cy="404" r="5" fill="#c25014" stroke="#ffffff" stroke-width="1.4"/>
 <rect x="416" y="430" width="308" height="92" rx="8" fill="#e7f6ee" stroke="#86efac" stroke-width="1"/>
-<text x="570" y="452" font-size="11.0" fill="#18794e" text-anchor="middle" font-weight="700">真相核查（Kennefick 档案考证）：</text>
+<text x="570" y="452" font-size="11" fill="#18794e" text-anchor="middle" font-weight="700">真相核查（Kennefick 档案考证）：</text>
 <text x="570" y="472" font-size="10.5" fill="#0f172a" text-anchor="middle">索布拉尔数据由皇家天文学家戴森团队独立处理；</text>
 <text x="570" y="491" font-size="10.5" fill="#0f172a" text-anchor="middle">13 英寸镜因烈日晒弯定天镜失焦，次日即记录在案；</text>
 <text x="570" y="510" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">1979 年自动测片仪重测两套原片双双支持广义相对论！</text>

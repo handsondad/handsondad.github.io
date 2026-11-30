@@ -40,54 +40,54 @@
 <text x="444" y="85" font-size="10.6" fill="#d8b4fe" text-anchor="start" font-weight="700">约翰 / 神父之子</text>
 <text x="596" y="85" font-size="10.6" fill="#86efac" text-anchor="start" font-weight="700">外貌 / 排行高频姓</text>
 <rect x="20" y="104" width="720" height="36" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
-<text x="28" y="126" font-size="10.2" fill="#0f172a" text-anchor="start" font-weight="700">英语（英伦）</text>
-<text x="148" y="126" font-size="10.1" fill="#1d6fa5" text-anchor="start" font-weight="700">Smith</text>
-<text x="296" y="126" font-size="10.0" fill="#1e293b" text-anchor="start">Miller</text>
-<text x="444" y="126" font-size="9.9" fill="#6d28d9" text-anchor="start" font-weight="600">Johnson · Jones · Evans</text>
-<text x="596" y="126" font-size="9.8" fill="#1e293b" text-anchor="start">Brown · Reid(红) · Little</text>
+<text x="28" y="126" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">英语（英伦）</text>
+<text x="148" y="126" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">Smith</text>
+<text x="296" y="126" font-size="10.5" fill="#1e293b" text-anchor="start">Miller</text>
+<text x="444" y="126" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="600">Johnson · Jones · Evans</text>
+<text x="596" y="126" font-size="10.5" fill="#1e293b" text-anchor="start">Brown · Reid(红) · Little</text>
 <rect x="20" y="144" width="720" height="36" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.8"/>
-<text x="28" y="166" font-size="10.2" fill="#0f172a" text-anchor="start" font-weight="700">德语（德奥瑞）</text>
-<text x="148" y="166" font-size="10.1" fill="#1d6fa5" text-anchor="start" font-weight="700">Schmidt · Schmitt</text>
-<text x="296" y="166" font-size="10.0" fill="#1e293b" text-anchor="start" font-weight="600">Müller（全德第1姓）</text>
-<text x="444" y="166" font-size="9.9" fill="#6d28d9" text-anchor="start" font-weight="600">Jansen · Hans</text>
-<text x="596" y="166" font-size="9.8" fill="#1e293b" text-anchor="start">Klein(小) · Groß · Roth</text>
+<text x="28" y="166" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">德语（德奥瑞）</text>
+<text x="148" y="166" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">Schmidt · Schmitt</text>
+<text x="296" y="166" font-size="10.5" fill="#1e293b" text-anchor="start" font-weight="600">Müller（全德第1姓）</text>
+<text x="444" y="166" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="600">Jansen · Hans</text>
+<text x="596" y="166" font-size="10.5" fill="#1e293b" text-anchor="start">Klein(小) · Groß · Roth</text>
 <rect x="20" y="184" width="720" height="36" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
-<text x="28" y="206" font-size="10.2" fill="#0f172a" text-anchor="start" font-weight="700">法语（法/比瓦）</text>
-<text x="148" y="206" font-size="10.1" fill="#1d6fa5" text-anchor="start" font-weight="700">Lefèvre · Faure</text>
-<text x="296" y="206" font-size="10.0" fill="#1e293b" text-anchor="start">Meunier · Moulin</text>
-<text x="444" y="206" font-size="9.9" fill="#6d28d9" text-anchor="start" font-weight="600">Jean · Petitjean</text>
-<text x="596" y="206" font-size="9.8" fill="#1e293b" text-anchor="start">Petit(小) · Legrand · Roux</text>
+<text x="28" y="206" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">法语（法/比瓦）</text>
+<text x="148" y="206" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">Lefèvre · Faure</text>
+<text x="296" y="206" font-size="10.5" fill="#1e293b" text-anchor="start">Meunier · Moulin</text>
+<text x="444" y="206" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="600">Jean · Petitjean</text>
+<text x="596" y="206" font-size="10.5" fill="#1e293b" text-anchor="start">Petit(小) · Legrand · Roux</text>
 <rect x="20" y="224" width="720" height="36" rx="6" fill="#fef1e8" stroke="#c25014" stroke-width="1.1"/>
-<text x="28" y="246" font-size="10.2" fill="#0f172a" text-anchor="start" font-weight="700">意大利语</text>
-<text x="148" y="246" font-size="10.1" fill="#c25014" text-anchor="start" font-weight="700">Ferrari（ferrum 铁！）</text>
-<text x="296" y="246" font-size="10.0" fill="#1e293b" text-anchor="start">Molinari</text>
-<text x="444" y="246" font-size="9.9" fill="#6d28d9" text-anchor="start" font-weight="600">Di Giovanni · Gianni</text>
-<text x="596" y="246" font-size="9.8" fill="#18794e" text-anchor="start" font-weight="700">Rossi（红发，全意第1姓）</text>
+<text x="28" y="246" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">意大利语</text>
+<text x="148" y="246" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">Ferrari（ferrum 铁！）</text>
+<text x="296" y="246" font-size="10.5" fill="#1e293b" text-anchor="start">Molinari</text>
+<text x="444" y="246" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="600">Di Giovanni · Gianni</text>
+<text x="596" y="246" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">Rossi（红发，全意第1姓）</text>
 <rect x="20" y="264" width="720" height="36" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
-<text x="28" y="286" font-size="10.2" fill="#0f172a" text-anchor="start" font-weight="700">西班牙语</text>
-<text x="148" y="286" font-size="10.1" fill="#1d6fa5" text-anchor="start" font-weight="700">Herrera · Herrero</text>
-<text x="296" y="286" font-size="10.0" fill="#1e293b" text-anchor="start">Molina · Molinero</text>
-<text x="444" y="286" font-size="9.9" fill="#6d28d9" text-anchor="start" font-weight="600">Ibáñez · Juanes</text>
-<text x="596" y="286" font-size="9.8" fill="#1e293b" text-anchor="start">Delgado(瘦) · Rubio(金)</text>
+<text x="28" y="286" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">西班牙语</text>
+<text x="148" y="286" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">Herrera · Herrero</text>
+<text x="296" y="286" font-size="10.5" fill="#1e293b" text-anchor="start">Molina · Molinero</text>
+<text x="444" y="286" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="600">Ibáñez · Juanes</text>
+<text x="596" y="286" font-size="10.5" fill="#1e293b" text-anchor="start">Delgado(瘦) · Rubio(金)</text>
 <rect x="20" y="304" width="720" height="36" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.8"/>
-<text x="28" y="326" font-size="10.2" fill="#0f172a" text-anchor="start" font-weight="700">波兰 / 捷克</text>
-<text x="148" y="326" font-size="10.1" fill="#1d6fa5" text-anchor="start" font-weight="700">Kowalski · Kovář</text>
-<text x="296" y="326" font-size="10.0" fill="#1e293b" text-anchor="start">Młynarski · Mlynář</text>
-<text x="444" y="326" font-size="9.9" fill="#6d28d9" text-anchor="start" font-weight="600">Janowski · Janák</text>
-<text x="596" y="326" font-size="9.8" fill="#1e293b" text-anchor="start">Nowak(新户) · Černý(黑)</text>
+<text x="28" y="326" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">波兰 / 捷克</text>
+<text x="148" y="326" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">Kowalski · Kovář</text>
+<text x="296" y="326" font-size="10.5" fill="#1e293b" text-anchor="start">Młynarski · Mlynář</text>
+<text x="444" y="326" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="600">Janowski · Janák</text>
+<text x="596" y="326" font-size="10.5" fill="#1e293b" text-anchor="start">Nowak(新户) · Černý(黑)</text>
 <rect x="20" y="344" width="720" height="36" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
-<text x="28" y="366" font-size="10.2" fill="#0f172a" text-anchor="start" font-weight="700">俄语 / 罗马尼亚</text>
-<text x="148" y="366" font-size="10.1" fill="#1d6fa5" text-anchor="start" font-weight="700">俄 Kuznetsov</text>
-<text x="296" y="366" font-size="10.0" fill="#1e293b" text-anchor="start">俄 Melnikov</text>
-<text x="444" y="366" font-size="9.9" fill="#6d28d9" text-anchor="start" font-weight="600">俄 Ivanov · 罗 Popescu</text>
-<text x="596" y="366" font-size="9.8" fill="#1e293b" text-anchor="start">Belyaev(白) · Chernov</text>
+<text x="28" y="366" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">俄语 / 罗马尼亚</text>
+<text x="148" y="366" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">俄 Kuznetsov</text>
+<text x="296" y="366" font-size="10.5" fill="#1e293b" text-anchor="start">俄 Melnikov</text>
+<text x="444" y="366" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="600">俄 Ivanov · 罗 Popescu</text>
+<text x="596" y="366" font-size="10.5" fill="#1e293b" text-anchor="start">Belyaev(白) · Chernov</text>
 <rect x="20" y="384" width="720" height="36" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.8"/>
-<text x="28" y="406" font-size="10.2" fill="#0f172a" text-anchor="start" font-weight="700">匈牙利 / 芬 / 希</text>
-<text x="148" y="406" font-size="10.1" fill="#1d6fa5" text-anchor="start" font-weight="700">匈 Kovács · 芬 Seppälä</text>
-<text x="296" y="406" font-size="10.0" fill="#1e293b" text-anchor="start">匈 Molnár</text>
-<text x="444" y="406" font-size="9.9" fill="#6d28d9" text-anchor="start" font-weight="600">希 Papadopoulos</text>
-<text x="596" y="406" font-size="9.8" fill="#18794e" text-anchor="start" font-weight="700">匈 Nagy（大，全匈第1姓）</text>
+<text x="28" y="406" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">匈牙利 / 芬 / 希</text>
+<text x="148" y="406" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">匈 Kovács · 芬 Seppälä</text>
+<text x="296" y="406" font-size="10.5" fill="#1e293b" text-anchor="start">匈 Molnár</text>
+<text x="444" y="406" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="600">希 Papadopoulos</text>
+<text x="596" y="406" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">匈 Nagy（大，全匈第1姓）</text>
 <rect x="20" y="430" width="720" height="52" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="380" y="451" font-size="10.2" fill="#1d6fa5" text-anchor="middle" font-weight="700">跨语种破壁彩蛋：超跑法拉利（Ferrari，拉丁语铁匠）、西班牙埃雷拉（Herrera，拉丁语 f→h 音变）、</text>
-<text x="380" y="469" font-size="10.0" fill="#0f172a" text-anchor="middle" font-weight="600">波兰科瓦尔斯基（Kowalski）与匈牙利科瓦奇（Kovács），撕掉翻译滤镜后全都是村头打马掌的“老铁师傅（Smith）”！</text>
+<text x="380" y="451" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">跨语种破壁彩蛋：超跑法拉利（Ferrari，拉丁语铁匠）、西班牙埃雷拉（Herrera，拉丁语 f→h 音变）、</text>
+<text x="380" y="469" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600">波兰科瓦尔斯基（Kowalski）与匈牙利科瓦奇（Kovács），撕掉翻译滤镜后全都是村头打马掌的“老铁师傅（Smith）”！</text>
 </svg>

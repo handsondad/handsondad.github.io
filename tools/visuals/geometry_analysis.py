@@ -7614,7 +7614,8 @@ def build_elliptic_curves():
 
         # Legend & invariant footer inside Right Card
         el.append(txt(400, 422, "蓝实线 sn(u) (周期4K)   橙虚线 cn(u) (周期4K)   绿实线 dn(u)>0 (周期2K)", size=8.9, color=INK, weight="600"))
-        el.append(txt(400, 439, "恒等式处处成立：sn²u + cn²u = 1，dn²u + k²·sn²u = 1（dn 谷底 √(1−k²)≈0.53）", size=8.8, color=MUTED))
+        el.append(txt(400, 431, "恒等式处处成立：sn²u + cn²u = 1，", size=8.8, color=MUTED))
+        el.append(txt(400, 449, "dn²u + k²·sn²u = 1（dn 谷底 √(1−k²)≈0.53）", size=8.8, color=MUTED))
 
         svg = figure(
             468,

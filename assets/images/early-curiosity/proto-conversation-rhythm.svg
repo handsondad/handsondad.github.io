@@ -37,24 +37,24 @@
 <text x="36" y="84" font-size="12.2" fill="#18794e" text-anchor="start" font-weight="700">① 健康的“原初对话（Proto-conversation）”：一发一回，中间留出等待空白</text>
 <line x1="56" y1="138" x2="702.0" y2="138" stroke="#cbd5e1" stroke-width="1.4"/>
 <rect x="67.4" y="102" width="76.0" height="28" rx="6" fill="#fef1e8" stroke="#c25014" stroke-width="1.4"/>
-<text x="105.4" y="120" font-size="10.0" fill="#c25014" text-anchor="middle" font-weight="700">宝宝：凝视+笑</text>
+<text x="105.4" y="120" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">宝宝：凝视+笑</text>
 <rect x="158.6" y="102" width="98.8" height="28" rx="6" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.4"/>
-<text x="208.0" y="120" font-size="10.0" fill="#1d6fa5" text-anchor="middle" font-weight="700">爸妈：“醒啦！”</text>
+<text x="208.0" y="120" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">爸妈：“醒啦！”</text>
 <rect x="272.6" y="102" width="106.4" height="28" rx="6" fill="#e7f6ee" stroke="#18794e" stroke-width="1.4"/>
-<text x="325.8" y="120" font-size="10.0" fill="#18794e" text-anchor="middle" font-weight="700">留白 1.5s 等他接</text>
+<text x="325.8" y="120" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">留白 1.5s 等他接</text>
 <rect x="394.2" y="102" width="83.6" height="28" rx="6" fill="#fef1e8" stroke="#c25014" stroke-width="1.4"/>
-<text x="436.0" y="120" font-size="10.0" fill="#c25014" text-anchor="middle" font-weight="700">宝宝：“啊—咕！”</text>
+<text x="436.0" y="120" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">宝宝：“啊—咕！”</text>
 <rect x="493.0" y="102" width="98.8" height="28" rx="6" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.4"/>
-<text x="542.4" y="120" font-size="10.0" fill="#1d6fa5" text-anchor="middle" font-weight="700">爸妈模仿回应</text>
+<text x="542.4" y="120" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">爸妈模仿回应</text>
 <rect x="607.0" y="102" width="83.6" height="28" rx="6" fill="#fef1e8" stroke="#c25014" stroke-width="1.4"/>
-<text x="648.8" y="120" font-size="10.0" fill="#c25014" text-anchor="middle" font-weight="700">宝宝咯咯大笑!</text>
+<text x="648.8" y="120" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">宝宝咯咯大笑!</text>
 <text x="36" y="164" font-size="10.5" fill="#1e293b" text-anchor="start">效果：宝宝发现“我的声音和笑容能改变大人的反应！” → 轮流对话与语言神经回路高速连线。</text>
 <rect x="20" y="192" width="720" height="112" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <text x="36" y="214" font-size="12.2" fill="#c25014" text-anchor="start" font-weight="700">② 成人“播音员式连珠炮”：全程塞满无留白 → 宝宝过载扭头断开连接</text>
 <line x1="56" y1="264" x2="702.0" y2="264" stroke="#cbd5e1" stroke-width="1.4"/>
 <rect x="71.2" y="230" width="440.8" height="28" rx="6" fill="#fef1e8" stroke="#c25014" stroke-width="1.4"/>
-<text x="291.6" y="248" font-size="10.1" fill="#c25014" text-anchor="middle" font-weight="600">大人连问：“看这是啥？红球！圆不圆？跟爸爸念球球！怎么不笑呀？看镜头！”</text>
+<text x="291.6" y="248" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="600">大人连问：“看这是啥？红球！圆不圆？跟爸爸念球球！怎么不笑呀？看镜头！”</text>
 <rect x="527.2" y="230" width="159.6" height="28" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3"/>
-<text x="607.0" y="248" font-size="10.1" fill="#475569" text-anchor="middle" font-weight="700">宝宝：扭头/打哈欠避开</text>
+<text x="607.0" y="248" font-size="10.5" fill="#475569" text-anchor="middle" font-weight="700">宝宝：扭头/打哈欠避开</text>
 <text x="36" y="288" font-size="10.5" fill="#64748b" text-anchor="start">提醒：宝宝移开视线不是“不理人”，而是大脑在给自己降温减负——停下来安静抱抱就是最好回应。</text>
 </svg>

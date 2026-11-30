@@ -48,7 +48,7 @@
 <rect x="22" y="68" width="344" height="442" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <circle cx="42" cy="92" r="10.5" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.2"/>
 <text x="42" y="96" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">1</text>
-<text x="62" y="97" font-size="12.0" fill="#0f172a" text-anchor="start" font-weight="700">睡眠结构差异：宝宝睡觉不是休息，是在施工！</text>
+<text x="62" y="97" font-size="12" fill="#0f172a" text-anchor="start" font-weight="700">睡眠结构差异：宝宝睡觉不是休息，是在施工！</text>
 <text x="42" y="117" font-size="10.5" fill="#64748b" text-anchor="start">足月新生儿每天睡 16–18 小时，一半是活跃 REM 睡眠</text>
 <text x="42" y="148" font-size="10.8" fill="#0f172a" text-anchor="start" font-weight="700">足月新生儿 24 小时分配（REM 每天超 8 小时！）</text>
 <rect x="42.0" y="156" width="104.5" height="28" rx="4" fill="#6d28d9"/>
@@ -65,7 +65,7 @@
 <text x="241.5" y="241" font-size="10.5" fill="#1e293b" text-anchor="middle">白天清醒 ~16.5 小时</text>
 <text x="44.0" y="266" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="700">↑ REM 仅占睡眠 20%（却是新生儿绝对时长的 1/5.5）</text>
 <rect x="38" y="286" width="312" height="208" rx="8" fill="#f3e8ff" stroke="#d8b4fe" stroke-width="1"/>
-<text x="194" y="310" font-size="11.0" fill="#6d28d9" text-anchor="middle" font-weight="700">为什么小宝宝睡着了总咧嘴笑、手脚一惊一乍？</text>
+<text x="194" y="310" font-size="11" fill="#6d28d9" text-anchor="middle" font-weight="700">为什么小宝宝睡着了总咧嘴笑、手脚一惊一乍？</text>
 <text x="52" y="334" font-size="10.5" fill="#1e293b" text-anchor="start">● 成人做梦时脑干会锁死肌肉（防把梦演出来）；</text>
 <text x="52" y="355" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">● 婴儿脑干抑制未成熟，REM 期手脚胡乱抽动——</text>
 <text x="52" y="376" font-size="10.5" fill="#1e293b" text-anchor="start">每一次指尖抽动都会向体感运动皮层发射一串校准脉冲，</text>
@@ -76,7 +76,7 @@
 <rect x="380" y="68" width="358" height="442" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <circle cx="400" cy="92" r="10.5" fill="#fef1e8" stroke="#c25014" stroke-width="1.2"/>
 <text x="400" y="96" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">2</text>
-<text x="420" y="97" font-size="12.0" fill="#0f172a" text-anchor="start" font-weight="700">婴儿期遗忘症：不是“没存盘”，而是“找不着索引”！</text>
+<text x="420" y="97" font-size="12" fill="#0f172a" text-anchor="start" font-weight="700">婴儿期遗忘症：不是“没存盘”，而是“找不着索引”！</text>
 <text x="400" y="117" font-size="10.5" fill="#64748b" text-anchor="start">Yates &amp; Turk-Browne 等 (2025, Science) 清醒婴儿核磁新发现</text>
 <rect x="396" y="134" width="326" height="62" rx="8" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
 <text x="410" y="156" font-size="10.5" fill="#475569" text-anchor="start" font-weight="700">× 旧教科书假说：“婴儿海马体太稚嫩，根本没法写入情景记忆”</text>

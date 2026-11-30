@@ -56,7 +56,7 @@
 <path d="M 290 134 C 312 118, 356 122, 398 142 C 362 143, 316 141, 290 134 Z" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.8"/>
 <path d="M 304 116 Q 350 102 392 122" fill="none" stroke="#6d28d9" stroke-width="1.7" marker-end="url(#arr-blue)"/>
 <path d="M 384 150 Q 342 158 302 146" fill="none" stroke="#6d28d9" stroke-width="1.7"/>
-<text x="344" y="110" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="700">附着环流 +Γ (顺时针)</text>
+<text x="344" y="110" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="700">附着环流 +Γ (顺时针)</text>
 <path d="M 446 138 m -14 0 a 14 14 0 1 0 28 0 a 14 14 0 1 0 -28 0" fill="none" stroke="#c25014" stroke-width="1.6" stroke-dasharray="4,2"/>
 <text x="446" y="142" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">-Γ</text>
 <text x="380" y="170" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="600">黏性边界层甩出逆时针起始涡</text>
@@ -66,7 +66,7 @@
 <path d="M 522 146 Q 596 154 654 148" fill="none" stroke="#c25014" stroke-width="1.6" marker-end="url(#arr-orange)"/>
 <circle cx="688" cy="131" r="4" fill="#1d6fa5"/>
 <circle cx="634" cy="149" r="4" fill="#c25014"/>
-<text x="624" y="110" font-size="10" fill="#1d6fa5" text-anchor="middle" font-weight="700">上表面同向叠加：高速低压</text>
+<text x="624" y="110" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">上表面同向叠加：高速低压</text>
 <text x="624" y="170" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">上方气团远早于下方冲过尾缘！</text>
 <text x="624" y="184" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="600">绝非“路远赶时间同时到达”</text>
 <rect x="20" y="204" width="720" height="176" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>

@@ -70,20 +70,20 @@
 <rect x="36" y="308" width="158" height="58" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
 <text x="46" y="326" font-size="11.6" fill="#0f172a" text-anchor="start" font-weight="700">1. 定义真问题</text>
 <text x="46" y="343" font-size="10.6" fill="#1e293b" text-anchor="start">厘清真实需求与红线</text>
-<text x="46" y="358" font-size="10.4" fill="#1d6fa5" text-anchor="start" font-weight="600">[人类主导]</text>
+<text x="46" y="358" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="600">[人类主导]</text>
 <line x1="196" y1="337" x2="209" y2="337" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr-muted)"/>
 <rect x="212" y="308" width="158" height="58" rx="8" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1"/>
 <text x="222" y="326" font-size="11.6" fill="#0f172a" text-anchor="start" font-weight="700">2. 生成候选稿</text>
 <text x="222" y="343" font-size="10.6" fill="#1e293b" text-anchor="start">代码/文档/测试初稿</text>
-<text x="222" y="358" font-size="10.4" fill="#6d28d9" text-anchor="start" font-weight="600">[AI 高速辅助]</text>
+<text x="222" y="358" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="600">[AI 高速辅助]</text>
 <line x1="372" y1="337" x2="385" y2="337" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr-muted)"/>
 <rect x="388" y="308" width="158" height="58" rx="8" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
 <text x="398" y="326" font-size="11.6" fill="#0f172a" text-anchor="start" font-weight="700">3. 验证与找反例</text>
 <text x="398" y="343" font-size="10.6" fill="#1e293b" text-anchor="start">跑单测·查不变量·审边界</text>
-<text x="398" y="358" font-size="10.4" fill="#18794e" text-anchor="start" font-weight="600">[人机协同核验]</text>
+<text x="398" y="358" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="600">[人机协同核验]</text>
 <line x1="548" y1="337" x2="561" y2="337" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr-muted)"/>
 <rect x="564" y="308" width="158" height="58" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
 <text x="574" y="326" font-size="11.6" fill="#0f172a" text-anchor="start" font-weight="700">4. 部署与担责</text>
 <text x="574" y="343" font-size="10.6" fill="#1e293b" text-anchor="start">上线演进·承担现实后果</text>
-<text x="574" y="358" font-size="10.4" fill="#c25014" text-anchor="start" font-weight="600">[人类签字负责]</text>
+<text x="574" y="358" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="600">[人类签字负责]</text>
 </svg>

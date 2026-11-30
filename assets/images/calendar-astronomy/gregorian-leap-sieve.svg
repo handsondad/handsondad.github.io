@@ -35,7 +35,7 @@
 <text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">儒略历每 128 年多攒 1 天，至 1582 年被迫连删 10 天；公历靠“四闰、百不闰、四百再闰”锁定春分</text>
 <rect x="20" y="62" width="356" height="326" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <text x="36" y="85" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">① 儒略历滑移与 1582 年“消失的十天”</text>
-<text x="36" y="104" font-size="11.0" fill="#64748b" text-anchor="start">平均 365.25 天比回归年多 11 分 15 秒，约 128 年偏后 1 天</text>
+<text x="36" y="104" font-size="11" fill="#64748b" text-anchor="start">平均 365.25 天比回归年多 11 分 15 秒，约 128 年偏后 1 天</text>
 <line x1="68.0" y1="246.0" x2="350.0" y2="246.0" stroke="#f1f5f9" stroke-width="1"/>
 <text x="61.0" y="250.0" font-size="10.6" fill="#64748b" text-anchor="end">0天</text>
 <line x1="68.0" y1="191.7" x2="350.0" y2="191.7" stroke="#f1f5f9" stroke-width="1"/>
@@ -73,7 +73,7 @@
 <text x="198" y="366" font-size="10.5" fill="#64748b" text-anchor="middle">注：周四睡一觉醒来仍是周五，七日星期循环从未中断</text>
 <rect x="388" y="62" width="352" height="326" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <text x="404" y="85" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">② 400 年 97 闰的“三道筛子”</text>
-<text x="404" y="104" font-size="11.0" fill="#64748b" text-anchor="start">拿任意连续 400 年（如 1601—2000 年）过筛计闰：</text>
+<text x="404" y="104" font-size="11" fill="#64748b" text-anchor="start">拿任意连续 400 年（如 1601—2000 年）过筛计闰：</text>
 <rect x="404" y="116" width="320" height="50" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
 <circle cx="423" cy="141" r="10" fill="#ffffff" stroke="#1d6fa5" stroke-width="1.2"/>
 <text x="423" y="145" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">1</text>
@@ -90,7 +90,7 @@
 <text x="441" y="256" font-size="11.6" fill="#0f172a" text-anchor="start" font-weight="700">第三筛：400 年再闰（保送 2000 年）</text>
 <text x="441" y="275" font-size="10.8" fill="#1e293b" text-anchor="start">100 − 3 = 97 闰！均长 365.2425 天（仅快 26.8 秒）</text>
 <rect x="404" y="298" width="320" height="76" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-<text x="416" y="317" font-size="11.0" fill="#0f172a" text-anchor="start" font-weight="700">每年相对真回归年（365.24219 天）误差压缩 25 倍：</text>
+<text x="416" y="317" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">每年相对真回归年（365.24219 天）误差压缩 25 倍：</text>
 <text x="416" y="339" font-size="10.8" fill="#1e293b" text-anchor="start" font-weight="600">儒略历</text>
 <rect x="496.0" y="328" width="138.0" height="13" rx="3" fill="#c25014"/>
 <text x="640.0" y="339" font-size="10.6" fill="#c25014" text-anchor="start" font-weight="700">+675 秒/年</text>

@@ -41,36 +41,36 @@
 <text x="122" y="132" font-size="10.8" fill="#475569" text-anchor="middle" font-weight="700">① 四脚朝天松手</text>
 <rect x="78" y="160" width="38" height="22" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.6"/>
 <rect x="128" y="160" width="38" height="22" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.6"/>
-<text x="122" y="198" font-size="9.8" fill="#64748b" text-anchor="middle">背朝下 / 爪朝天</text>
-<text x="122" y="226" font-size="10.2" fill="#0f172a" text-anchor="middle" font-weight="600">初态 L_总 = 0</text>
-<text x="122" y="246" font-size="10.2" fill="#475569" text-anchor="middle" font-weight="700">前后半身均未转</text>
-<text x="122" y="266" font-size="10" fill="#1e293b" text-anchor="middle">脊柱柔韧弯曲预备</text>
+<text x="122" y="198" font-size="10.5" fill="#64748b" text-anchor="middle">背朝下 / 爪朝天</text>
+<text x="122" y="226" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600">初态 L_总 = 0</text>
+<text x="122" y="246" font-size="10.5" fill="#475569" text-anchor="middle" font-weight="700">前后半身均未转</text>
+<text x="122" y="266" font-size="10.5" fill="#1e293b" text-anchor="middle">脊柱柔韧弯曲预备</text>
 <rect x="212" y="110" width="164" height="178" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
 <text x="294" y="132" font-size="10.8" fill="#1d6fa5" text-anchor="middle" font-weight="700">② 前爪抱胸+后腿伸直</text>
 <rect x="250" y="164" width="38" height="16" rx="5" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
 <rect x="300" y="148" width="38" height="44" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.6"/>
-<text x="269" y="198" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">小I快转</text>
-<text x="319" y="204" font-size="9.6" fill="#475569" text-anchor="middle">大I慢退</text>
-<text x="294" y="226" font-size="10.2" fill="#0f172a" text-anchor="middle" font-weight="600">I_前 小，I_后 = 3I_前</text>
-<text x="294" y="246" font-size="10.2" fill="#1d6fa5" text-anchor="middle" font-weight="700">前半身顺转 +120°！</text>
-<text x="294" y="266" font-size="10" fill="#1e293b" text-anchor="middle">后半身仅逆退 -40°</text>
+<text x="269" y="198" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">小I快转</text>
+<text x="319" y="204" font-size="10.5" fill="#475569" text-anchor="middle">大I慢退</text>
+<text x="294" y="226" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600">I_前 小，I_后 = 3I_前</text>
+<text x="294" y="246" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">前半身顺转 +120°！</text>
+<text x="294" y="266" font-size="10.5" fill="#1e293b" text-anchor="middle">后半身仅逆退 -40°</text>
 <rect x="384" y="110" width="164" height="178" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
 <text x="466" y="132" font-size="10.8" fill="#c25014" text-anchor="middle" font-weight="700">③ 前爪张开+后腿蜷缩</text>
 <rect x="422" y="148" width="38" height="44" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.6"/>
 <rect x="472" y="164" width="38" height="16" rx="5" fill="#ffffff" stroke="#c25014" stroke-width="2"/>
-<text x="441" y="204" font-size="9.6" fill="#475569" text-anchor="middle">大I稳住</text>
-<text x="491" y="198" font-size="9.6" fill="#c25014" text-anchor="middle" font-weight="700">小I补齐</text>
-<text x="466" y="226" font-size="10.2" fill="#0f172a" text-anchor="middle" font-weight="600">互换：I_前 = 3I_后</text>
-<text x="466" y="246" font-size="10.2" fill="#c25014" text-anchor="middle" font-weight="700">后半身顺追 +120°！</text>
-<text x="466" y="266" font-size="10" fill="#1e293b" text-anchor="middle">前半身仅微退 -40°</text>
+<text x="441" y="204" font-size="10.5" fill="#475569" text-anchor="middle">大I稳住</text>
+<text x="491" y="198" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">小I补齐</text>
+<text x="466" y="226" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600">互换：I_前 = 3I_后</text>
+<text x="466" y="246" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">后半身顺追 +120°！</text>
+<text x="466" y="266" font-size="10.5" fill="#1e293b" text-anchor="middle">前半身仅微退 -40°</text>
 <rect x="556" y="110" width="164" height="178" rx="8" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
 <text x="638" y="132" font-size="10.8" fill="#18794e" text-anchor="middle" font-weight="700">④ 重复配合稳稳落地</text>
 <rect x="594" y="156" width="38" height="22" rx="6" fill="#ffffff" stroke="#18794e" stroke-width="2"/>
 <rect x="644" y="156" width="38" height="22" rx="6" fill="#ffffff" stroke="#18794e" stroke-width="2"/>
-<text x="638" y="198" font-size="9.8" fill="#18794e" text-anchor="middle" font-weight="700">四脚稳稳朝下！</text>
-<text x="638" y="226" font-size="10.2" fill="#0f172a" text-anchor="middle" font-weight="600">每瞬时 L_前+L_后 ≡ 0</text>
-<text x="638" y="246" font-size="10.2" fill="#18794e" text-anchor="middle" font-weight="700">一轮净赚 +80° 姿态</text>
-<text x="638" y="266" font-size="10" fill="#1e293b" text-anchor="middle">约 0.3 秒四脚着地！</text>
+<text x="638" y="198" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">四脚稳稳朝下！</text>
+<text x="638" y="226" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600">每瞬时 L_前+L_后 ≡ 0</text>
+<text x="638" y="246" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">一轮净赚 +80° 姿态</text>
+<text x="638" y="266" font-size="10.5" fill="#1e293b" text-anchor="middle">约 0.3 秒四脚着地！</text>
 <rect x="24" y="318" width="712" height="202" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <circle cx="44" cy="342" r="10.5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
 <text x="44" y="346" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">2</text>
@@ -80,14 +80,14 @@
 <rect x="276" y="374" width="12" height="118" rx="2" fill="#fef1e8" stroke="#c25014" stroke-width="1.4"/>
 <rect x="108" y="406" width="204" height="54" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="2"/>
 <circle cx="210" cy="433" r="19" fill="#ffffff" stroke="#6d28d9" stroke-width="2.2"/>
-<text x="210" y="437" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="700">飞轮</text>
-<text x="210" y="396" font-size="10.2" fill="#6d28d9" text-anchor="middle" font-weight="700" class="halo">内部 45kg 飞轮顺时针转（+I_轮 ω_轮）</text>
-<text x="210" y="482" font-size="10.4" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="halo">11 吨镜筒必逆时针缓转（-I_镜 ω_镜），总 L ≡ 0！</text>
+<text x="210" y="437" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="700">飞轮</text>
+<text x="210" y="396" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="700" class="halo">内部 45kg 飞轮顺时针转（+I_轮 ω_轮）</text>
+<text x="210" y="482" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="halo">11 吨镜筒必逆时针缓转（-I_镜 ω_镜），总 L ≡ 0！</text>
 <rect x="430" y="362" width="290" height="142" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
 <text x="446" y="385" font-size="11.4" fill="#1d6fa5" text-anchor="start" font-weight="700">NASA 哈勃指向控制系统硬核参数：</text>
 <text x="446" y="408" font-size="10.5" fill="#1e293b" text-anchor="start">• 禁用喷气推力器：防止尾气污染光学镜面！</text>
 <text x="446" y="428" font-size="10.5" fill="#1e293b" text-anchor="start">• 4 台直径约 0.6m 飞轮，全靠太阳能供电调速；</text>
 <text x="446" y="448" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">• 锁定精度 0.007 角秒（相当于从北京拿激光稳</text>
 <text x="446" y="468" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">  稳照住 320 km 外一枚硬币上的人像 24 小时）！</text>
-<text x="446" y="488" font-size="10.2" fill="#64748b" text-anchor="start">• 另配 2.4m 磁力矩棒借地磁场给飞轮“卸转速”。</text>
+<text x="446" y="488" font-size="10.5" fill="#64748b" text-anchor="start">• 另配 2.4m 磁力矩棒借地磁场给飞轮“卸转速”。</text>
 </svg>

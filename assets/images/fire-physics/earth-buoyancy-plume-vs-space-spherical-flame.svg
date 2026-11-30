@@ -104,18 +104,18 @@
 <line x1="54.0" y1="292.0" x2="128.0" y2="292.0" stroke="#1d6fa5" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arr-blue)"/>
 <line x1="318.0" y1="292.0" x2="244.0" y2="292.0" stroke="#1d6fa5" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arr-blue)"/>
 <text x="42" y="278" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">重冷空气下沉补氧</text>
-<text x="42" y="310" font-size="10.2" fill="#64748b" text-anchor="start" class="mono">ρ₀ ≈ 1.20 kg/m³</text>
+<text x="42" y="310" font-size="10.5" fill="#64748b" text-anchor="start" class="mono">ρ₀ ≈ 1.20 kg/m³</text>
 <text x="244" y="278" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">横向夹带收拢底座</text>
 <text x="216.0" y="134" font-size="10.8" fill="#dc2626" text-anchor="start" font-weight="700">热羽流飙至 ~0.8 m/s</text>
-<text x="216.0" y="151" font-size="10.0" fill="#1e293b" text-anchor="start" class="mono">高温燃气 ρ_f ≈ 0.24 kg/m³</text>
-<text x="152.0" y="198" font-size="10.3" fill="#c25014" text-anchor="end" font-weight="600">碳烟被热流</text>
-<text x="152.0" y="213" font-size="10.3" fill="#c25014" text-anchor="end" font-weight="600">裹挟向上烧亮</text>
+<text x="216.0" y="151" font-size="10.5" fill="#1e293b" text-anchor="start" class="mono">高温燃气 ρ_f ≈ 0.24 kg/m³</text>
+<text x="152.0" y="198" font-size="10.5" fill="#c25014" text-anchor="end" font-weight="600">碳烟被热流</text>
+<text x="152.0" y="213" font-size="10.5" fill="#c25014" text-anchor="end" font-weight="600">裹挟向上烧亮</text>
 <rect x="34" y="372" width="324" height="100" rx="8" fill="#fef1e8" stroke="#fdba74" stroke-width="1.0"/>
 <text x="46" y="392" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">阿基米德浮力账本（温度暴涨 5 倍 → 密度剩 1/5）：</text>
-<text x="46" y="411" font-size="10.4" fill="#1e293b" text-anchor="start">• 向上净浮力加速度 a = g(T_f/T₀ − 1) ≈ 4.1g（约 40 m/s²）</text>
-<text x="46" y="429" font-size="10.4" fill="#1e293b" text-anchor="start">• 底部源源不断卷入氧气，燃烧猛烈、碳烟多、火焰呈亮黄色；</text>
-<text x="46" y="447" font-size="10.4" fill="#1e293b" text-anchor="start">• 上升气流收束火苗腰身，在顶端交汇削出尖锐“泪滴锥形”。</text>
-<text x="46" y="464" font-size="10.4" fill="#c25014" text-anchor="start" font-weight="700">• 地面同款蜡烛寿命：约 10 分钟迅速烧完。</text>
+<text x="46" y="411" font-size="10.5" fill="#1e293b" text-anchor="start">• 向上净浮力加速度 a = g(T_f/T₀ − 1) ≈ 4.1g（约 40 m/s²）</text>
+<text x="46" y="429" font-size="10.5" fill="#1e293b" text-anchor="start">• 底部源源不断卷入氧气，燃烧猛烈、碳烟多、火焰呈亮黄色；</text>
+<text x="46" y="447" font-size="10.5" fill="#1e293b" text-anchor="start">• 上升气流收束火苗腰身，在顶端交汇削出尖锐“泪滴锥形”。</text>
+<text x="46" y="464" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">• 地面同款蜡烛寿命：约 10 分钟迅速烧完。</text>
 <rect x="388" y="62" width="352" height="424" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
 <circle cx="406" cy="84" r="10.5" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
 <text x="406" y="88" font-size="11.5" fill="#38bdf8" text-anchor="middle" font-weight="700">2</text>
@@ -132,11 +132,11 @@
 <line x1="643.8" y1="275.2" x2="609.3" y2="259.1" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" class="anim-diff" marker-end="url(#arr-blue)"/>
 <text x="564.0" y="132" font-size="10.8" fill="#7dd3fc" text-anchor="middle" font-weight="700">360° 各向同性分子慢扩散供氧（O₂）</text>
 <text x="620.0" y="236" font-size="10.8" fill="#bae6fd" text-anchor="start" font-weight="700">直径 ≈ 1.5 cm</text>
-<text x="620.0" y="253" font-size="10.3" fill="#94a3b8" text-anchor="start">无碳烟 · 纯蓝色</text>
+<text x="620.0" y="253" font-size="10.5" fill="#94a3b8" text-anchor="start">无碳烟 · 纯蓝色</text>
 <rect x="402" y="372" width="324" height="100" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.0"/>
 <text x="414" y="392" font-size="10.8" fill="#38bdf8" text-anchor="start" font-weight="700">NASA 和平号与国际空间站实测（Dietrich 等，2001/2012）：</text>
-<text x="414" y="411" font-size="10.3" fill="#e2e8f0" text-anchor="start">• g = 0 时热空气不再上升！冷热气体不分轻重，浮力对流彻底归零；</text>
-<text x="414" y="429" font-size="10.3" fill="#e2e8f0" text-anchor="start">• 氧气仅靠菲克分子扩散均匀渗入，火焰完美呈球冠／球形且不闪烁；</text>
-<text x="414" y="447" font-size="10.3" fill="#e2e8f0" text-anchor="start">• 慢速充分氧化不生碳烟，黄光消失只剩自由基蓝光，最长慢烧 45 分钟；</text>
-<text x="414" y="464" font-size="10.3" fill="#fde047" text-anchor="start" font-weight="600">• 液滴熄灭后甚至能转为 600–800 K 肉眼看不见的“隐形冷焰”！</text>
+<text x="414" y="411" font-size="10.5" fill="#e2e8f0" text-anchor="start">• g = 0 时热空气不再上升！冷热气体不分轻重，浮力对流彻底归零；</text>
+<text x="414" y="429" font-size="10.5" fill="#e2e8f0" text-anchor="start">• 氧气仅靠菲克分子扩散均匀渗入，火焰完美呈球冠／球形且不闪烁；</text>
+<text x="414" y="447" font-size="10.5" fill="#e2e8f0" text-anchor="start">• 慢速充分氧化不生碳烟，黄光消失只剩自由基蓝光，最长慢烧 45 分钟；</text>
+<text x="414" y="464" font-size="10.5" fill="#fde047" text-anchor="start" font-weight="600">• 液滴熄灭后甚至能转为 600–800 K 肉眼看不见的“隐形冷焰”！</text>
 </svg>

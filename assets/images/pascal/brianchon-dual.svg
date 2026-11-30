@@ -67,7 +67,7 @@
 <rect x="34" y="376" width="326" height="64" rx="7" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
 <text x="46" y="396" font-size="11.4" fill="#0f172a" text-anchor="start" font-weight="700">射影对偶字典：曲线上的点 ↔ 曲线的切线</text>
 <text x="46" y="415" font-size="11.1" fill="#1e293b" text-anchor="start">内接六边形对边交点共线 ↔ 外切六边形对顶点连线共点</text>
-<text x="46" y="432" font-size="11.0" fill="#c81e3a" text-anchor="start" font-weight="600">注意：共点 B 一般不与椭圆中心 O 重合！</text>
+<text x="46" y="432" font-size="11" fill="#c81e3a" text-anchor="start" font-weight="600">注意：共点 B 一般不与椭圆中心 O 重合！</text>
 <rect x="386" y="66" width="354" height="388" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <text x="402" y="89" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">五点定圆锥曲线：只用直尺找第 6 点</text>
 <rect x="640.0" y="73.0" width="86" height="22" rx="11.0" fill="#e7f6ee" stroke="#18794e" stroke-width="1" stroke-opacity="0.35"/>
@@ -108,5 +108,5 @@
 <text x="412" y="382" font-size="11.2" fill="#1e293b" text-anchor="start">1. 求 P = A₁A₂ ∩ A₄A₅，求 R = A₃A₄ ∩ r</text>
 <text x="412" y="400" font-size="11.2" fill="#1e293b" text-anchor="start">2. 连红线 PR（帕斯卡线），交 A₂A₃ 得 Q</text>
 <text x="412" y="418" font-size="11.2" fill="#18794e" text-anchor="start" font-weight="700">3. 连 QA₅ 交绿线 r ⇒ 精准命中曲线上第 6 点 A₆！</text>
-<text x="412" y="434" font-size="11.0" fill="#64748b" text-anchor="start">（若令 A₆→A₁ 合并，同法直接画出 A₁ 处的精确切线！）</text>
+<text x="412" y="434" font-size="11" fill="#64748b" text-anchor="start">（若令 A₆→A₁ 合并，同法直接画出 A₁ 处的精确切线！）</text>
 </svg>

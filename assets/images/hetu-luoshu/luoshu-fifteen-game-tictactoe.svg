@@ -42,31 +42,31 @@
 <text x="28" y="121" font-size="11.5" fill="#1e293b" text-anchor="start">规则：9 张牌 1~9 轮流拿，谁先凑齐任意三张和=15 获胜</text>
 <rect x="28.0" y="134" width="33" height="40" rx="6" fill="#fef1e8" stroke="#c25014" stroke-width="1.3"/>
 <text x="44.5" y="151" font-size="12.5" fill="#c25014" text-anchor="middle" font-weight="700">1</text>
-<text x="44.5" y="167" font-size="9.5" fill="#c25014" text-anchor="middle">后×</text>
+<text x="44.5" y="167" font-size="10.5" fill="#c25014" text-anchor="middle">后×</text>
 <rect x="65.5" y="134" width="33" height="40" rx="6" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.3"/>
 <text x="82.0" y="151" font-size="12.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">2</text>
-<text x="82.0" y="167" font-size="9.5" fill="#1d6fa5" text-anchor="middle">先●</text>
+<text x="82.0" y="167" font-size="10.5" fill="#1d6fa5" text-anchor="middle">先●</text>
 <rect x="103.0" y="134" width="33" height="40" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
 <text x="119.5" y="151" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="700">3</text>
-<text x="119.5" y="167" font-size="9.5" fill="#64748b" text-anchor="middle">空</text>
+<text x="119.5" y="167" font-size="10.5" fill="#64748b" text-anchor="middle">空</text>
 <rect x="140.5" y="134" width="33" height="40" rx="6" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.3"/>
 <text x="157.0" y="151" font-size="12.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">4</text>
-<text x="157.0" y="167" font-size="9.5" fill="#1d6fa5" text-anchor="middle">先●</text>
+<text x="157.0" y="167" font-size="10.5" fill="#1d6fa5" text-anchor="middle">先●</text>
 <rect x="178.0" y="134" width="33" height="40" rx="6" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.3"/>
 <text x="194.5" y="151" font-size="12.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">5</text>
-<text x="194.5" y="167" font-size="9.5" fill="#1d6fa5" text-anchor="middle">先●</text>
+<text x="194.5" y="167" font-size="10.5" fill="#1d6fa5" text-anchor="middle">先●</text>
 <rect x="215.5" y="134" width="33" height="40" rx="6" fill="#fef1e8" stroke="#c25014" stroke-width="1.3"/>
 <text x="232.0" y="151" font-size="12.5" fill="#c25014" text-anchor="middle" font-weight="700">6</text>
-<text x="232.0" y="167" font-size="9.5" fill="#c25014" text-anchor="middle">后×</text>
+<text x="232.0" y="167" font-size="10.5" fill="#c25014" text-anchor="middle">后×</text>
 <rect x="253.0" y="134" width="33" height="40" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
 <text x="269.5" y="151" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="700">7</text>
-<text x="269.5" y="167" font-size="9.5" fill="#64748b" text-anchor="middle">空</text>
+<text x="269.5" y="167" font-size="10.5" fill="#64748b" text-anchor="middle">空</text>
 <rect x="290.5" y="134" width="33" height="40" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
 <text x="307.0" y="151" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="700">8</text>
-<text x="307.0" y="167" font-size="9.5" fill="#64748b" text-anchor="middle">空</text>
+<text x="307.0" y="167" font-size="10.5" fill="#64748b" text-anchor="middle">空</text>
 <rect x="328.0" y="134" width="33" height="40" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
 <text x="344.5" y="151" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="700">9</text>
-<text x="344.5" y="167" font-size="9.5" fill="#64748b" text-anchor="middle">空</text>
+<text x="344.5" y="167" font-size="10.5" fill="#64748b" text-anchor="middle">空</text>
 <rect x="66.0" y="194.0" width="52.0" height="52.0" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.4"/>
 <text x="75.0" y="209.0" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="700">4</text>
 <circle cx="92.0" cy="225.0" r="11" fill="none" stroke="#1d6fa5" stroke-width="2.6"/>

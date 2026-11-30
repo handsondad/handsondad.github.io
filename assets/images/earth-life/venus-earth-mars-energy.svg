@@ -54,32 +54,32 @@
 <line x1="176.0" y1="290.0" x2="712.0" y2="290.0" stroke="#475569" stroke-width="1.2"/>
 <line x1="176.0" y1="152.0" x2="712.0" y2="152.0" stroke="#e2e8f0" stroke-width="0.8"/>
 <text x="36" y="149" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="700">金星 Venus</text>
-<text x="36" y="166" font-size="10.3" fill="#64748b" text-anchor="start" class="mono">0.72 AU｜92 bar</text>
+<text x="36" y="166" font-size="10.5" fill="#64748b" text-anchor="start" class="mono">0.72 AU｜92 bar</text>
 <rect x="228.7" y="146.0" width="451.1" height="12" rx="6" fill="#c25014" opacity="0.24"/>
 <line x1="234.7" y1="152.0" x2="671.8" y2="152.0" stroke="#c25014" stroke-width="2.2" marker-end="url(#arr-orange)"/>
 <circle cx="228.7" cy="152.0" r="5.5" fill="#ffffff" stroke="#1d6fa5" stroke-width="2.2"/>
 <circle cx="679.8" cy="152.0" r="6.0" fill="#c25014" stroke="#ffffff" stroke-width="1.4"/>
 <text x="220.7" y="156" font-size="10.8" fill="#1d6fa5" text-anchor="end" font-weight="700" class="halo mono">-41°C</text>
-<text x="679.8" y="141" font-size="11.0" fill="#c25014" text-anchor="middle" font-weight="700" class="halo mono">+464°C</text>
+<text x="679.8" y="141" font-size="11" fill="#c25014" text-anchor="middle" font-weight="700" class="halo mono">+464°C</text>
 <text x="466.3" y="140" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="600" class="halo">ΔT ≈ +505°C 失控温室效应（浓云反射 ~75% 阳光，厚重 CO₂ 锁死红外热）</text>
 <line x1="176.0" y1="212.0" x2="712.0" y2="212.0" stroke="#e2e8f0" stroke-width="0.8"/>
 <text x="36" y="209" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="700">地球 Earth</text>
-<text x="36" y="226" font-size="10.3" fill="#64748b" text-anchor="start" class="mono">1.00 AU｜1.01 bar</text>
+<text x="36" y="226" font-size="10.5" fill="#64748b" text-anchor="start" class="mono">1.00 AU｜1.01 bar</text>
 <rect x="249.3" y="206.0" width="29.5" height="12" rx="6" fill="#18794e" opacity="0.24"/>
 <line x1="255.3" y1="212.0" x2="270.7" y2="212.0" stroke="#18794e" stroke-width="2.2" marker-end="url(#arr-green)"/>
 <circle cx="249.3" cy="212.0" r="5.5" fill="#ffffff" stroke="#1d6fa5" stroke-width="2.2"/>
 <circle cx="278.7" cy="212.0" r="6.0" fill="#18794e" stroke="#ffffff" stroke-width="1.4"/>
 <text x="241.3" y="216" font-size="10.8" fill="#1d6fa5" text-anchor="end" font-weight="700" class="halo mono">-18°C</text>
-<text x="287.7" y="204" font-size="11.0" fill="#18794e" text-anchor="start" font-weight="700" class="halo mono">+15°C</text>
+<text x="287.7" y="204" font-size="11" fill="#18794e" text-anchor="start" font-weight="700" class="halo mono">+15°C</text>
 <text x="334.7" y="204" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="600" class="halo">ΔT ≈ +33°C 天然温室暖被（把冰封地球托进液态水带！）</text>
 <line x1="176.0" y1="268.0" x2="712.0" y2="268.0" stroke="#e2e8f0" stroke-width="0.8"/>
 <text x="36" y="265" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="700">火星 Mars</text>
-<text x="36" y="282" font-size="10.3" fill="#64748b" text-anchor="start" class="mono">1.52 AU｜0.006 bar</text>
+<text x="36" y="282" font-size="10.5" fill="#64748b" text-anchor="start" class="mono">1.52 AU｜0.006 bar</text>
 <rect x="209.1" y="262.0" width="4.0" height="12" rx="6" fill="#6d28d9" opacity="0.24"/>
 <circle cx="209.1" cy="268.0" r="5.5" fill="#ffffff" stroke="#1d6fa5" stroke-width="2.2"/>
 <circle cx="211.7" cy="268.0" r="6.0" fill="#6d28d9" stroke="#ffffff" stroke-width="1.4"/>
 <text x="201.1" y="272" font-size="10.8" fill="#1d6fa5" text-anchor="end" font-weight="700" class="halo mono">-63°C</text>
-<text x="220.7" y="272" font-size="11.0" fill="#6d28d9" text-anchor="start" font-weight="700" class="halo mono">-60°C</text>
+<text x="220.7" y="272" font-size="11" fill="#6d28d9" text-anchor="start" font-weight="700" class="halo mono">-60°C</text>
 <text x="267.7" y="272" font-size="10.6" fill="#1e293b" text-anchor="start" class="halo">ΔT ≈ +3°C 大气太薄（气压 ~610 Pa 卡在水的三相点）</text>
 <rect x="20" y="336" width="352" height="92" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <text x="36" y="358" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="700">② 反直觉真相：金星的辐射起点比地球还冷！</text>

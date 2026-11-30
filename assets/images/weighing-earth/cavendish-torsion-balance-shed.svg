@@ -75,12 +75,12 @@
 <line x1="140.1" y1="254.2" x2="355.9" y2="261.8" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
 <circle cx="140.1" cy="254.2" r="8" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="3 2"/>
 <circle cx="355.9" cy="261.8" r="8" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="3 2"/>
-<text x="132.1" y="276.2" font-size="9.8" fill="#475569" text-anchor="middle">初态平衡位</text>
+<text x="132.1" y="276.2" font-size="10.5" fill="#475569" text-anchor="middle">初态平衡位</text>
 <circle cx="148.0" cy="201.4" r="24" fill="#334155" stroke="#0f172a" stroke-width="2"/>
-<text x="148.0" y="205.4" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="700">158 kg</text>
+<text x="148.0" y="205.4" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">158 kg</text>
 <text x="118.0" y="185.4" font-size="10.5" fill="#0f172a" text-anchor="end" font-weight="700">大铅球 W₁</text>
 <circle cx="348.0" cy="314.6" r="24" fill="#334155" stroke="#0f172a" stroke-width="2"/>
-<text x="348.0" y="318.6" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="700">158 kg</text>
+<text x="348.0" y="318.6" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">158 kg</text>
 <text x="316.0" y="336.6" font-size="10.5" fill="#0f172a" text-anchor="end" font-weight="700">大铅球 W₂</text>
 <g class="cav-arm-anim">
 <line x1="142.0" y1="237.4" x2="354.0" y2="278.6" stroke="#1d6fa5" stroke-width="4.0" stroke-linecap="round"/>
@@ -90,11 +90,11 @@
 </g>
 <line x1="144.0" y1="228.4" x2="146.0" y2="224.4" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-red)"/>
 <line x1="352.0" y1="287.6" x2="350.0" y2="291.6" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-red)"/>
-<text x="106.0" y="225.4" font-size="10.2" fill="#1d6fa5" text-anchor="end" font-weight="700">小铅球 0.73 kg</text>
-<text x="248.0" y="286.0" font-size="10.2" fill="#1d6fa5" text-anchor="middle" font-weight="700">镀银铜扭丝 + 中心反射镜</text>
-<text x="248.0" y="302.0" font-size="10" fill="#dc2626" text-anchor="middle" font-weight="700">真实偏角仅 0.03°～0.16°</text>
+<text x="106.0" y="225.4" font-size="10.5" fill="#1d6fa5" text-anchor="end" font-weight="700">小铅球 0.73 kg</text>
+<text x="248.0" y="286.0" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">镀银铜扭丝 + 中心反射镜</text>
+<text x="248.0" y="302.0" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">真实偏角仅 0.03°～0.16°</text>
 <rect x="468" y="218" width="12" height="80" rx="3" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
-<text x="458" y="212" font-size="9.8" fill="#475569" text-anchor="end">木屋观测窗</text>
+<text x="458" y="212" font-size="10.5" fill="#475569" text-anchor="end">木屋观测窗</text>
 <line x1="492.0" y1="232.0" x2="252.0" y2="256.0" stroke="#c25014" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/>
 <line x1="252.0" y1="260.0" x2="492.0" y2="286.0" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" class="cav-ray-anim" marker-end="url(#arr-red)"/>
 <rect x="492" y="76" width="246" height="106" rx="10" fill="#eaf4fb" stroke="#93c5fd" stroke-width="1"/>
@@ -121,5 +121,5 @@
 <rect x="22" y="432" width="716" height="86" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
 <text x="380" y="456" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">卡文迪许核心联立：力矩平衡 κ·θ = 2·F·(L/2)   且   自由扭摆周期 T = 2π√(I / κ)</text>
 <text x="380" y="480" font-size="11.3" fill="#0f766e" text-anchor="middle" font-weight="700">消去未知刚度 κ ⇒ G = 2π²·L·r²·θ / (M·T²)  ⇒  与现代真值 5.514 g/cm³ 仅差 1.2%，尘封百年无人超越！</text>
-<text x="380" y="502" font-size="10.2" fill="#64748b" text-anchor="middle">（动画单次播放扭杆趋向引力平衡与光束偏转；开启系统“减少动态效果”或静态查看时保留完整初末态对照）</text>
+<text x="380" y="502" font-size="10.5" fill="#64748b" text-anchor="middle">（动画单次播放扭杆趋向引力平衡与光束偏转；开启系统“减少动态效果”或静态查看时保留完整初末态对照）</text>
 </svg>

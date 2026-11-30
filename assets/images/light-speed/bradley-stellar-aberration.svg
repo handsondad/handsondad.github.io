@@ -48,9 +48,9 @@
 <line x1="238" y1="154" x2="238" y2="226" stroke="#1d6fa5" stroke-width="1.8" marker-end="url(#arr-blue)"/>
 <text x="230" y="194" font-size="11.5" fill="#1d6fa5" text-anchor="end" font-weight="700">c</text>
 <line x1="238" y1="232" x2="288" y2="232" stroke="#18794e" stroke-width="1.8" marker-end="url(#arr-green)"/>
-<text x="263" y="248" font-size="10.2" fill="#18794e" text-anchor="middle" font-weight="700">地球速度 v</text>
+<text x="263" y="248" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">地球速度 v</text>
 <text x="278" y="300" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">必须向运动前方倾斜 θ 角</text>
-<text x="278" y="318" font-size="10.2" fill="#64748b" text-anchor="middle">tan θ = v / c（图中倾角放大示意）</text>
+<text x="278" y="318" font-size="10.5" fill="#64748b" text-anchor="middle">tan θ = v / c（图中倾角放大示意）</text>
 <rect x="40" y="352" width="324" height="120" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
 <text x="54" y="375" font-size="11.6" fill="#1d6fa5" text-anchor="start" font-weight="700">泰晤士河游船上的顿悟：</text>
 <text x="54" y="397" font-size="10.8" fill="#1e293b" text-anchor="start">• 布拉德雷乘帆船时发现，风向明明没变，船一转向，桅杆</text>
@@ -64,11 +64,11 @@
 <line x1="469" y1="188" x2="661" y2="188" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/>
 <line x1="565" y1="138" x2="565" y2="238" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/>
 <circle cx="565" cy="188" r="4" fill="#475569"/>
-<text x="565" y="178" font-size="10.2" fill="#475569" text-anchor="middle">真实恒星方向</text>
+<text x="565" y="178" font-size="10.5" fill="#475569" text-anchor="middle">真实恒星方向</text>
 <line x1="565" y1="206" x2="649" y2="206" stroke="#c25014" stroke-width="1.8" marker-end="url(#arr-orange)"/>
 <text x="608" y="222" font-size="11" fill="#c25014" text-anchor="middle" font-weight="700" class="halo">θ ≈ 20.25″</text>
 <text x="565" y="128" font-size="11" fill="#18794e" text-anchor="middle" font-weight="700">伦敦天顶恒星一年内在天球画出的视椭圆</text>
-<text x="565" y="260" font-size="10.4" fill="#64748b" text-anchor="middle">注：20.5 角秒仅相当于满月视直径的约 1/90！</text>
+<text x="565" y="260" font-size="10.5" fill="#64748b" text-anchor="middle">注：20.5 角秒仅相当于满月视直径的约 1/90！</text>
 <rect x="410" y="286" width="310" height="186" rx="8" fill="#fffdf9" stroke="#18794e" stroke-width="1"/>
 <text x="426" y="310" font-size="11.6" fill="#18794e" text-anchor="start" font-weight="700">布拉德雷的三步神算（1728 皇家学会论文）：</text>
 <text x="426" y="334" font-size="10.8" fill="#1e293b" text-anchor="start">① 测得全年最大光行差半角 θ ≈ 20.25″（现代 20.50″）</text>

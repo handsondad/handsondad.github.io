@@ -49,8 +49,8 @@
 <text x="34" y="85" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">① 磁控管横截面：正交 E × B 场与 4 道电子轮辐</text>
 <rect x="196.0" y="96" width="20" height="32" rx="3" fill="#e2e8f0" stroke="#475569" stroke-width="1.2"/>
 <line x1="206.0" y1="149.0" x2="206.0" y2="98.0" stroke="#c25014" stroke-width="2.6" marker-end="url(#arr-orange)"/>
-<text x="222.0" y="109" font-size="9.8" fill="#c25014" text-anchor="start" font-weight="700">天线探针耦合输出</text>
-<text x="222.0" y="122" font-size="9.4" fill="#64748b" text-anchor="start" class="mono">2.45 GHz → 波导管</text>
+<text x="222.0" y="109" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">天线探针耦合输出</text>
+<text x="222.0" y="122" font-size="10.5" fill="#64748b" text-anchor="start" class="mono">2.45 GHz → 波导管</text>
 <circle cx="206.0" cy="222.0" r="98.0" fill="#fed7aa" stroke="#c2410c" stroke-width="2.0"/>
 <circle cx="206.0" cy="222.0" r="46.0" fill="#fffbeb" stroke="#c2410c" stroke-width="1.5"/>
 <circle cx="279.0" cy="222.0" r="14.5" fill="#fffbeb" stroke="#c2410c" stroke-width="1.5"/>
@@ -87,53 +87,53 @@
 </g>
 <line x1="193.7" y1="214.3" x2="169.5" y2="199.2" stroke="#475569" stroke-width="1.4" stroke-dasharray="3 2" marker-end="url(#arr-muted)"/>
 <circle cx="206.0" cy="222.0" r="12.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
-<text x="206.0" y="225.8" font-size="8.8" fill="#ffffff" text-anchor="middle" font-weight="700" class="mono">−4kV</text>
-<text x="34" y="148" font-size="9.6" fill="#475569" text-anchor="start" font-weight="700">无磁场 B=0：</text>
-<text x="34" y="162" font-size="9.4" fill="#64748b" text-anchor="start">直撞阳极只发热</text>
+<text x="206.0" y="225.8" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700" class="mono">−4kV</text>
+<text x="34" y="148" font-size="10.5" fill="#475569" text-anchor="start" font-weight="700">无磁场 B=0：</text>
+<text x="34" y="162" font-size="10.5" fill="#64748b" text-anchor="start">直撞阳极只发热</text>
 <rect x="298" y="142" width="82" height="46" rx="6" fill="#f3e8ff" stroke="#6d28d9" stroke-width="0.9"/>
-<text x="339" y="160" font-size="9.6" fill="#6d28d9" text-anchor="middle" font-weight="700">⊙ 轴向磁场</text>
-<text x="339" y="177" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="700" class="mono">B ≈ 0.18 T</text>
-<text x="302" y="294" font-size="9.7" fill="#c25014" text-anchor="start" font-weight="700">铜阳极块 (0 V)</text>
-<text x="302" y="309" font-size="9.4" fill="#1e293b" text-anchor="start">8 个 LC 谐振腔</text>
-<text x="34" y="294" font-size="9.7" fill="#6d28d9" text-anchor="start" font-weight="700">π 模均压环：</text>
-<text x="34" y="309" font-size="9.4" fill="#1e293b" text-anchor="start">相邻腔反相 180°</text>
+<text x="339" y="160" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="700">⊙ 轴向磁场</text>
+<text x="339" y="177" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="700" class="mono">B ≈ 0.18 T</text>
+<text x="302" y="294" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">铜阳极块 (0 V)</text>
+<text x="302" y="309" font-size="10.5" fill="#1e293b" text-anchor="start">8 个 LC 谐振腔</text>
+<text x="34" y="294" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="700">π 模均压环：</text>
+<text x="34" y="309" font-size="10.5" fill="#1e293b" text-anchor="start">相邻腔反相 180°</text>
 <rect x="34" y="332" width="344" height="98" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.0"/>
-<text x="46" y="351" font-size="9.7" fill="#0f172a" text-anchor="start" font-weight="600">• 洛伦兹力 F = −e(E + v × B) 把径向飞出的电子掰弯成回旋曲线；</text>
-<text x="46" y="370" font-size="9.7" fill="#1e293b" text-anchor="start">• 跑得快的电子被逆向射频场减速，聚拢成 N/2 = 4 道旋转“电子轮辐”；</text>
-<text x="46" y="389" font-size="9.7" fill="#1e293b" text-anchor="start">• 轮辐同步扫过腔口，源源不断把 −4000 V 势能泵成 2.45 GHz 电磁波，</text>
-<text x="46" y="408" font-size="9.7" fill="#1d6fa5" text-anchor="start" font-weight="700">  就像对着一排空啤酒瓶口吹气，激发出极其纯粹的高频哨音！</text>
+<text x="46" y="351" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600">• 洛伦兹力 F = −e(E + v × B) 把径向飞出的电子掰弯成回旋曲线；</text>
+<text x="46" y="370" font-size="10.5" fill="#1e293b" text-anchor="start">• 跑得快的电子被逆向射频场减速，聚拢成 N/2 = 4 道旋转“电子轮辐”；</text>
+<text x="46" y="389" font-size="10.5" fill="#1e293b" text-anchor="start">• 轮辐同步扫过腔口，源源不断把 −4000 V 势能泵成 2.45 GHz 电磁波，</text>
+<text x="46" y="408" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">  就像对着一排空啤酒瓶口吹气，激发出极其纯粹的高频哨音！</text>
 <rect x="404" y="62" width="336" height="380" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <text x="418" y="85" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">② 按下“中火 50%”，火力真的变小了吗？</text>
 <rect x="418" y="100" width="308" height="142" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1.0"/>
 <text x="430" y="120" font-size="10.6" fill="#c25014" text-anchor="start" font-weight="700">A. 传统变压器微波炉：继电器“打打停停”</text>
 <line x1="462.0" y1="144.0" x2="462.0" y2="206.0" stroke="#475569" stroke-width="1.2"/>
 <line x1="462.0" y1="206.0" x2="708.0" y2="206.0" stroke="#475569" stroke-width="1.2"/>
-<text x="457.0" y="148.0" font-size="9.2" fill="#c25014" text-anchor="end" font-weight="700" class="mono">800W</text>
-<text x="457.0" y="209.0" font-size="9.2" fill="#64748b" text-anchor="end" class="mono">0W</text>
+<text x="457.0" y="148.0" font-size="10.5" fill="#c25014" text-anchor="end" font-weight="700" class="mono">800W</text>
+<text x="457.0" y="209.0" font-size="10.5" fill="#64748b" text-anchor="end" class="mono">0W</text>
 <rect x="462.0" y="144.0" width="123.0" height="62.0" fill="#c25014" opacity="0.25"/>
 <path d="M 462.0,144.0 L 583.4,144.0 L 583.4,206.0 L 704.7,206.0" fill="none" stroke="#c25014" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="462.0" y1="175.0" x2="708.0" y2="175.0" stroke="#475569" stroke-width="1.1" stroke-dasharray="4 3"/>
-<text x="523.5" y="160.0" font-size="9.3" fill="#0f172a" text-anchor="middle" font-weight="700">满功率 800 W 猛轰 15s</text>
-<text x="646.5" y="198.0" font-size="9.3" fill="#64748b" text-anchor="middle" font-weight="600">断电 0 W 停歇 15s</text>
-<text x="708.0" y="170.0" font-size="9.0" fill="#475569" text-anchor="end" font-weight="600">平均 400W</text>
-<text x="462.0" y="220.0" font-size="9.0" fill="#64748b" text-anchor="middle" class="mono">0s</text>
-<text x="585.0" y="220.0" font-size="9.0" fill="#64748b" text-anchor="middle" class="mono">15s</text>
-<text x="708.0" y="220.0" font-size="9.0" fill="#64748b" text-anchor="middle" class="mono">30s</text>
-<text x="430" y="233" font-size="9.4" fill="#dc2626" text-anchor="start" font-weight="700">痛点：前 15 秒仍是 100% 猛火，化黄油/热牛奶照样扑锅！</text>
+<text x="523.5" y="160.0" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">满功率 800 W 猛轰 15s</text>
+<text x="646.5" y="198.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="600">断电 0 W 停歇 15s</text>
+<text x="708.0" y="170.0" font-size="10.5" fill="#475569" text-anchor="end" font-weight="600">平均 400W</text>
+<text x="462.0" y="220.0" font-size="10.5" fill="#64748b" text-anchor="middle" class="mono">0s</text>
+<text x="585.0" y="220.0" font-size="10.5" fill="#64748b" text-anchor="middle" class="mono">15s</text>
+<text x="708.0" y="220.0" font-size="10.5" fill="#64748b" text-anchor="middle" class="mono">30s</text>
+<text x="430" y="233" font-size="10.5" fill="#dc2626" text-anchor="start" font-weight="700">痛点：前 15 秒仍是 100% 猛火，化黄油/热牛奶照样扑锅！</text>
 <rect x="418" y="254" width="308" height="134" rx="8" fill="#e7f6ee" stroke="#18794e" stroke-width="1.0"/>
 <text x="430" y="274" font-size="10.6" fill="#18794e" text-anchor="start" font-weight="700">B. 变频微波炉（Inverter）：IGBT 真连续半火</text>
 <line x1="462.0" y1="298.0" x2="462.0" y2="356.0" stroke="#475569" stroke-width="1.2"/>
 <line x1="462.0" y1="356.0" x2="708.0" y2="356.0" stroke="#475569" stroke-width="1.2"/>
-<text x="457.0" y="302.0" font-size="9.2" fill="#64748b" text-anchor="end" class="mono">800W</text>
-<text x="457.0" y="331.0" font-size="9.2" fill="#18794e" text-anchor="end" font-weight="700" class="mono">400W</text>
-<text x="457.0" y="359.0" font-size="9.2" fill="#64748b" text-anchor="end" class="mono">0W</text>
+<text x="457.0" y="302.0" font-size="10.5" fill="#64748b" text-anchor="end" class="mono">800W</text>
+<text x="457.0" y="331.0" font-size="10.5" fill="#18794e" text-anchor="end" font-weight="700" class="mono">400W</text>
+<text x="457.0" y="359.0" font-size="10.5" fill="#64748b" text-anchor="end" class="mono">0W</text>
 <rect x="462.0" y="327.0" width="246.0" height="29.0" fill="#18794e" opacity="0.22"/>
 <line x1="462.0" y1="327.0" x2="708.0" y2="327.0" stroke="#18794e" stroke-width="2.6"/>
-<text x="585.0" y="320.0" font-size="9.4" fill="#18794e" text-anchor="middle" font-weight="700">20–40 kHz 逆变电源：全程恒定输出 400 W</text>
-<text x="462.0" y="370.0" font-size="9.0" fill="#64748b" text-anchor="middle" class="mono">0s</text>
-<text x="585.0" y="370.0" font-size="9.0" fill="#64748b" text-anchor="middle" class="mono">15s</text>
-<text x="708.0" y="370.0" font-size="9.0" fill="#64748b" text-anchor="middle" class="mono">30s</text>
-<text x="430" y="380" font-size="9.4" fill="#0f172a" text-anchor="start" font-weight="600">优势：温火慢炖不溢锅，化冻边缘不易被脉冲峰值烤熟。</text>
-<text x="418" y="409" font-size="9.7" fill="#0f172a" text-anchor="start" font-weight="700">👂 听声音秒辨你家是哪一种：设中火加热 1 分钟——</text>
-<text x="418" y="427" font-size="9.5" fill="#1e293b" text-anchor="start">每隔十多秒“咔哒”变安静的是传统通断式；全程平稳轻响是真变频！</text>
+<text x="585.0" y="320.0" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">20–40 kHz 逆变电源：全程恒定输出 400 W</text>
+<text x="462.0" y="370.0" font-size="10.5" fill="#64748b" text-anchor="middle" class="mono">0s</text>
+<text x="585.0" y="370.0" font-size="10.5" fill="#64748b" text-anchor="middle" class="mono">15s</text>
+<text x="708.0" y="370.0" font-size="10.5" fill="#64748b" text-anchor="middle" class="mono">30s</text>
+<text x="430" y="380" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600">优势：温火慢炖不溢锅，化冻边缘不易被脉冲峰值烤熟。</text>
+<text x="418" y="409" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">👂 听声音秒辨你家是哪一种：设中火加热 1 分钟——</text>
+<text x="418" y="427" font-size="10.5" fill="#1e293b" text-anchor="start">每隔十多秒“咔哒”变安静的是传统通断式；全程平稳轻响是真变频！</text>
 </svg>

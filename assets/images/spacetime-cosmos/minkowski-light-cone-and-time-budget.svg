@@ -88,20 +88,20 @@
 <text x="573.0" y="89.0" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="600">B · 时间膨胀圆弧与大气 μ 子铁证</text>
 <line x1="472.0" y1="266.0" x2="636.0" y2="266.0" stroke="#475569" stroke-width="1.2" marker-end="url(#arr-muted)"/>
 <line x1="472.0" y1="266.0" x2="472.0" y2="104.0" stroke="#475569" stroke-width="1.2" marker-end="url(#arr-muted)"/>
-<text x="466.0" y="124.0" font-size="10" fill="#64748b" text-anchor="end">1.0</text>
-<text x="466.0" y="270.0" font-size="10" fill="#64748b" text-anchor="end">0</text>
-<text x="618.0" y="280.0" font-size="10" fill="#64748b" text-anchor="middle">1.0 c</text>
+<text x="466.0" y="124.0" font-size="10.5" fill="#64748b" text-anchor="end">1.0</text>
+<text x="466.0" y="270.0" font-size="10.5" fill="#64748b" text-anchor="end">0</text>
+<text x="618.0" y="280.0" font-size="10.5" fill="#64748b" text-anchor="middle">1.0 c</text>
 <text x="545.0" y="281.0" font-size="10.5" fill="#475569" text-anchor="middle" font-weight="600">空间速度 v / c →</text>
 <text x="480.0" y="106.0" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="700">自身时间流速 dτ/dt</text>
 <polyline points="472.00,120.00 474.43,120.02 476.87,120.08 479.30,120.18 481.73,120.32 484.17,120.51 486.60,120.73 489.03,121.00 491.47,121.30 493.90,121.65 496.33,122.04 498.77,122.47 501.20,122.95 503.63,123.47 506.07,124.03 508.50,124.64 510.93,125.29 513.37,125.98 515.80,126.72 518.23,127.51 520.67,128.35 523.10,129.23 525.53,130.17 527.97,131.15 530.40,132.19 532.83,133.28 535.27,134.42 537.70,135.62 540.13,136.87 542.57,138.19 545.00,139.56 547.43,141.00 549.87,142.50 552.30,144.07 554.73,145.70 557.17,147.41 559.60,149.20 562.03,151.07 564.47,153.01 566.90,155.05 569.33,157.18 571.77,159.40 574.20,161.74 576.63,164.18 579.07,166.74 581.50,169.43 583.93,172.26 586.37,175.25 588.80,178.40 591.23,181.74 593.67,185.30 596.10,189.09 598.53,193.16 600.97,197.56 603.40,202.36 605.83,207.65 608.27,213.58 610.70,220.41 613.13,228.62 615.57,239.46 618.00,266.00" fill="none" stroke="#6d28d9" stroke-width="2.5"/>
 <circle cx="472.0" cy="120.0" r="4" fill="#18794e"/>
-<text x="480.0" y="133.0" font-size="10" fill="#18794e" text-anchor="start" font-weight="700">静止 (100%)</text>
+<text x="480.0" y="133.0" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">静止 (100%)</text>
 <circle cx="559.6" cy="149.2" r="4" fill="#c25014"/>
-<text x="567.6" y="145.2" font-size="10" fill="#c25014" text-anchor="start" font-weight="700">0.6c → 80%</text>
+<text x="567.6" y="145.2" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">0.6c → 80%</text>
 <circle cx="598.4" cy="193.0" r="4" fill="#1d6fa5"/>
-<text x="606.4" y="191.0" font-size="10" fill="#1d6fa5" text-anchor="start" font-weight="700">0.87c → 50%</text>
+<text x="606.4" y="191.0" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">0.87c → 50%</text>
 <circle cx="617.4" cy="252.5" r="4" fill="#b91c1c"/>
-<text x="625.4" y="246.5" font-size="10" fill="#b91c1c" text-anchor="start" font-weight="700">μ子 0.9957c → 11%</text>
+<text x="625.4" y="246.5" font-size="10.5" fill="#b91c1c" text-anchor="start" font-weight="700">μ子 0.9957c → 11%</text>
 <rect x="436" y="296" width="290" height="210" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
 <text x="448" y="318" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">大自然每天上演的铁证：高空宇宙线 μ 子</text>
 <text x="448" y="340" font-size="11" fill="#0f172a" text-anchor="start" font-weight="600">• 静止固有寿命 τ₀ = 2.197 微秒 (MuLan)</text>

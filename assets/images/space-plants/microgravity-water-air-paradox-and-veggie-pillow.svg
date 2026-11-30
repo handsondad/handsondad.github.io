@@ -59,7 +59,7 @@
 <rect x="34.0" y="74.0" width="264" height="22" rx="11.0" fill="#fef2f2" stroke="#b91c1c" stroke-width="1" stroke-opacity="0.35"/>
 <text x="166.0" y="89.0" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="600">A · 地球 1 g 顺畅循环 vs 失重 μg 水气死局</text>
 <rect x="34" y="106" width="156" height="216" rx="8" fill="#e7f6ee" stroke="#18794e" stroke-width="1.1"/>
-<text x="112" y="125" font-size="12.0" fill="#18794e" text-anchor="middle" font-weight="700">地球重力场 (1 g)</text>
+<text x="112" y="125" font-size="12" fill="#18794e" text-anchor="middle" font-weight="700">地球重力场 (1 g)</text>
 <line x1="112" y1="145" x2="112" y2="232" stroke="#18794e" stroke-width="2.6"/>
 <ellipse cx="95" cy="166" rx="16" ry="7" transform="rotate(-22 95 166)" fill="#18794e"/>
 <ellipse cx="129" cy="166" rx="16" ry="7" transform="rotate(22 129 166)" fill="#18794e"/>
@@ -74,7 +74,7 @@
 <text x="112" y="291" font-size="11.5" fill="#1e293b" text-anchor="middle">孔隙留足 21% O2</text>
 <text x="112" y="310" font-size="11.5" fill="#64748b" text-anchor="middle">根系自由呼吸不烂根</text>
 <rect x="204" y="106" width="156" height="216" rx="8" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2"/>
-<text x="282" y="125" font-size="12.0" fill="#b91c1c" text-anchor="middle" font-weight="700">轨道微重力 (μg ≈ 0)</text>
+<text x="282" y="125" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="700">轨道微重力 (μg ≈ 0)</text>
 <ellipse class="sp-halo" cx="282" cy="164" rx="46" ry="24" fill="#fde68a" fill-opacity="0.55" stroke="#c25014" stroke-width="1.3" stroke-dasharray="4 3"/>
 <line x1="282" y1="145" x2="282" y2="232" stroke="#65a30d" stroke-width="2.6"/>
 <ellipse cx="266" cy="166" rx="14" ry="6" transform="rotate(-15 266 166)" fill="#65a30d"/>
@@ -134,27 +134,27 @@
 <text x="206" y="374" font-size="11.5" fill="#64748b" text-anchor="start">为什么果树、高秆玉米在第一轮选拔就会直接出局？</text>
 <rect x="34" y="392" width="132" height="114" rx="8" fill="#e7f6ee" stroke="#18794e" stroke-width="1.2"/>
 <text x="100" y="413" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">① 超高收获指数</text>
-<text x="100" y="437" font-size="12.0" fill="#0f172a" text-anchor="middle" font-weight="700">HI → 80%–100%</text>
+<text x="100" y="437" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">HI → 80%–100%</text>
 <text x="100" y="463" font-size="11.5" fill="#1e293b" text-anchor="middle">少长树皮木秆与果壳</text>
 <text x="100" y="486" font-size="11.5" fill="#64748b" text-anchor="middle">省电又免堆肥耗氧</text>
 <rect x="174" y="392" width="132" height="114" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
 <text x="240" y="413" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">② 极致矮小紧凑</text>
-<text x="240" y="437" font-size="12.0" fill="#0f172a" text-anchor="middle" font-weight="700">株高 0.1–45 cm</text>
+<text x="240" y="437" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">株高 0.1–45 cm</text>
 <text x="240" y="463" font-size="11.5" fill="#1e293b" text-anchor="middle">多层栽培架立体叠放</text>
 <text x="240" y="486" font-size="11.5" fill="#64748b" text-anchor="middle">压低宝贵压力舱容积</text>
 <rect x="314" y="392" width="132" height="114" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1.2"/>
 <text x="380" y="413" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">③ 飞速倍增周期</text>
-<text x="380" y="437" font-size="12.0" fill="#0f172a" text-anchor="middle" font-weight="700">29 h 至 28–90 d</text>
+<text x="380" y="437" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">29 h 至 28–90 d</text>
 <text x="380" y="463" font-size="11.5" fill="#1e293b" text-anchor="middle">快速接力产氧与口粮</text>
 <text x="380" y="486" font-size="11.5" fill="#64748b" text-anchor="middle">断供故障后迅速恢复</text>
 <rect x="454" y="392" width="132" height="114" rx="8" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.2"/>
 <text x="520" y="413" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">④ 高密营养护盾</text>
-<text x="520" y="437" font-size="12.0" fill="#0f172a" text-anchor="middle" font-weight="700">全蛋白+维C/花青素</text>
+<text x="520" y="437" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">全蛋白+维C/花青素</text>
 <text x="520" y="463" font-size="11.5" fill="#1e293b" text-anchor="middle">补齐冻干粮降解缺口</text>
 <text x="520" y="486" font-size="11.5" fill="#64748b" text-anchor="middle">清除宇宙射线自由基</text>
 <rect x="594" y="392" width="132" height="114" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2"/>
 <text x="660" y="413" font-size="11.5" fill="#0f766e" text-anchor="middle" font-weight="700">⑤ 免媒授粉耐逆</text>
-<text x="660" y="437" font-size="12.0" fill="#0f172a" text-anchor="middle" font-weight="700">芽殖/扦插/自花</text>
+<text x="660" y="437" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">芽殖/扦插/自花</text>
 <text x="660" y="463" font-size="11.5" fill="#1e293b" text-anchor="middle">太空没有蜜蜂与大风</text>
 <text x="660" y="486" font-size="11.5" fill="#64748b" text-anchor="middle">耐高 CO2 与辐射温差</text>
 </svg>

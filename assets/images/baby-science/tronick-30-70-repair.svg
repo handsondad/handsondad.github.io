@@ -37,35 +37,35 @@
 <text x="36" y="88" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">① 典型健康亲子互动的 60 秒微观切片（同步总计 18s = 30%，错拍与修复 42s = 70%）</text>
 <rect x="44.0" y="118" width="89.6" height="42" rx="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.4"/>
 <text x="88.8" y="135" font-size="10.8" fill="#1d6fa5" text-anchor="middle" font-weight="700">同频</text>
-<text x="88.8" y="151" font-size="9.8" fill="#475569" text-anchor="middle" class="mono">0–8s</text>
-<text x="88.8" y="110" font-size="10.0" fill="#1e293b" text-anchor="middle">对视微笑 (8s)</text>
+<text x="88.8" y="151" font-size="10.5" fill="#475569" text-anchor="middle" class="mono">0–8s</text>
+<text x="88.8" y="110" font-size="10.5" fill="#1e293b" text-anchor="middle">对视微笑 (8s)</text>
 <rect x="133.6" y="118" width="123.2" height="42" rx="5" fill="#fef1e8" stroke="#c25014" stroke-width="1.4"/>
 <text x="195.2" y="135" font-size="10.8" fill="#c25014" text-anchor="middle" font-weight="700">错拍</text>
-<text x="195.2" y="151" font-size="9.8" fill="#475569" text-anchor="middle" class="mono">8–19s</text>
-<text x="195.2" y="178" font-size="10.0" fill="#1e293b" text-anchor="middle">宝宝扭头歇气·大人仍逗 (11s)</text>
+<text x="195.2" y="151" font-size="10.5" fill="#475569" text-anchor="middle" class="mono">8–19s</text>
+<text x="195.2" y="178" font-size="10.5" fill="#1e293b" text-anchor="middle">宝宝扭头歇气·大人仍逗 (11s)</text>
 <rect x="256.8" y="118" width="67.2" height="42" rx="5" fill="#e7f6ee" stroke="#18794e" stroke-width="1.4"/>
 <text x="290.4" y="135" font-size="10.8" fill="#18794e" text-anchor="middle" font-weight="700">修复</text>
-<text x="290.4" y="151" font-size="9.8" fill="#475569" text-anchor="middle" class="mono">19–25s</text>
-<text x="290.4" y="110" font-size="10.0" fill="#1e293b" text-anchor="middle">停手等待 (6s)</text>
+<text x="290.4" y="151" font-size="10.5" fill="#475569" text-anchor="middle" class="mono">19–25s</text>
+<text x="290.4" y="110" font-size="10.5" fill="#1e293b" text-anchor="middle">停手等待 (6s)</text>
 <rect x="324.0" y="118" width="112.0" height="42" rx="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.4"/>
 <text x="380.0" y="135" font-size="10.8" fill="#1d6fa5" text-anchor="middle" font-weight="700">同频</text>
-<text x="380.0" y="151" font-size="9.8" fill="#475569" text-anchor="middle" class="mono">25–35s</text>
-<text x="380.0" y="178" font-size="10.0" fill="#1e293b" text-anchor="middle">转回咯咯笑 (10s)</text>
+<text x="380.0" y="151" font-size="10.5" fill="#475569" text-anchor="middle" class="mono">25–35s</text>
+<text x="380.0" y="178" font-size="10.5" fill="#1e293b" text-anchor="middle">转回咯咯笑 (10s)</text>
 <rect x="436.0" y="118" width="168.0" height="42" rx="5" fill="#fef1e8" stroke="#c25014" stroke-width="1.4"/>
 <text x="520.0" y="135" font-size="10.8" fill="#c25014" text-anchor="middle" font-weight="700">错拍</text>
-<text x="520.0" y="151" font-size="9.8" fill="#475569" text-anchor="middle" class="mono">35–50s</text>
-<text x="520.0" y="110" font-size="10.0" fill="#1e293b" text-anchor="middle">大人疲惫慢半拍·语气急 (15s)</text>
+<text x="520.0" y="151" font-size="10.5" fill="#475569" text-anchor="middle" class="mono">35–50s</text>
+<text x="520.0" y="110" font-size="10.5" fill="#1e293b" text-anchor="middle">大人疲惫慢半拍·语气急 (15s)</text>
 <rect x="604.0" y="118" width="112.0" height="42" rx="5" fill="#e7f6ee" stroke="#18794e" stroke-width="1.4"/>
 <text x="660.0" y="135" font-size="10.8" fill="#18794e" text-anchor="middle" font-weight="700">修复</text>
-<text x="660.0" y="151" font-size="9.8" fill="#475569" text-anchor="middle" class="mono">50–60s</text>
-<text x="660.0" y="178" font-size="10.0" fill="#1e293b" text-anchor="middle">温和抱起安抚重连 (10s)</text>
+<text x="660.0" y="151" font-size="10.5" fill="#475569" text-anchor="middle" class="mono">50–60s</text>
+<text x="660.0" y="178" font-size="10.5" fill="#1e293b" text-anchor="middle">温和抱起安抚重连 (10s)</text>
 <text x="44" y="202" font-size="10.5" fill="#64748b" text-anchor="start">图例：蓝框 = 协调同频（30%） | 橙框 = 短暂错拍失调 + 绿框 = 主动修复（合计 70%，健康常态！）</text>
 <rect x="20" y="228" width="352" height="162" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <text x="36" y="252" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">② 实验室量化真相：完美同频只是幻觉</text>
 <rect x="36" y="268" width="96.0" height="28" rx="5" fill="#1d6fa5" />
 <rect x="135.0" y="268" width="221.0" height="28" rx="5" fill="#e7f6ee" stroke="#18794e" stroke-width="1.4"/>
-<text x="84.0" y="286" font-size="11.0" fill="#ffffff" text-anchor="middle" font-weight="700">同频 ~30%</text>
-<text x="244.0" y="286" font-size="11.0" fill="#18794e" text-anchor="middle" font-weight="700">短暂失调 + 及时修复 ~70%</text>
+<text x="84.0" y="286" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">同频 ~30%</text>
+<text x="244.0" y="286" font-size="11" fill="#18794e" text-anchor="middle" font-weight="700">短暂失调 + 及时修复 ~70%</text>
 <text x="36" y="318" font-size="10.5" fill="#1e293b" text-anchor="start">• 哪怕最温柔敏感的妈妈，也有约 70% 时间没对上节拍</text>
 <text x="36" y="337" font-size="10.5" fill="#1e293b" text-anchor="start">• 真正伤人的不是“偶尔急躁/没听懂”，而是像“静止脸实验”</text>
 <text x="36" y="355" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="600">  那样长期冷漠、持续无回应且从不修复（慢性毒性压力）</text>

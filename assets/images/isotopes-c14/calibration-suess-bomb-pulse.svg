@@ -61,31 +61,31 @@
 <text x="414" y="94" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="700">反转三：1963“核爆脉冲”变身现代鉴伪神尺</text>
 <text x="394" y="118" font-size="10.5" fill="#64748b" text-anchor="start">大气核试验瞬间让北半球 ¹⁴C 暴涨近一倍（Δ¹⁴C ‰，据 NOAA）：</text>
 <path d="M426.0,302.4 L716.0,302.4" fill="none" stroke="#475569" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="420.0" y="306.4" font-size="10" fill="#475569" text-anchor="end" class="mono">0‰</text>
+<text x="420.0" y="306.4" font-size="10.5" fill="#475569" text-anchor="end" class="mono">0‰</text>
 <path d="M426.0,262.4 L716.0,262.4" fill="none" stroke="#cbd5e1" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
-<text x="420.0" y="266.4" font-size="10" fill="#475569" text-anchor="end" class="mono">+250‰</text>
+<text x="420.0" y="266.4" font-size="10.5" fill="#475569" text-anchor="end" class="mono">+250‰</text>
 <path d="M426.0,222.4 L716.0,222.4" fill="none" stroke="#cbd5e1" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
-<text x="420.0" y="226.4" font-size="10" fill="#475569" text-anchor="end" class="mono">+500‰</text>
+<text x="420.0" y="226.4" font-size="10.5" fill="#475569" text-anchor="end" class="mono">+500‰</text>
 <path d="M426.0,182.4 L716.0,182.4" fill="none" stroke="#cbd5e1" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
-<text x="420.0" y="186.4" font-size="10" fill="#475569" text-anchor="end" class="mono">+750‰</text>
+<text x="420.0" y="186.4" font-size="10.5" fill="#475569" text-anchor="end" class="mono">+750‰</text>
 <path d="M426.0,142.4 L716.0,142.4" fill="none" stroke="#cbd5e1" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
-<text x="420.0" y="146.4" font-size="10" fill="#475569" text-anchor="end" class="mono">+1000‰</text>
+<text x="420.0" y="146.4" font-size="10.5" fill="#475569" text-anchor="end" class="mono">+1000‰</text>
 <line x1="426.0" y1="312.0" x2="426.0" y2="316.0" stroke="#475569"/>
-<text x="426.0" y="328.0" font-size="10" fill="#475569" text-anchor="middle" class="mono">1950</text>
+<text x="426.0" y="328.0" font-size="10.5" fill="#475569" text-anchor="middle" class="mono">1950</text>
 <line x1="476.3" y1="312.0" x2="476.3" y2="316.0" stroke="#475569"/>
-<text x="476.3" y="328.0" font-size="10" fill="#dc2626" text-anchor="middle" font-weight="700" class="mono">1963</text>
+<text x="476.3" y="328.0" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700" class="mono">1963</text>
 <line x1="542.0" y1="312.0" x2="542.0" y2="316.0" stroke="#475569"/>
-<text x="542.0" y="328.0" font-size="10" fill="#475569" text-anchor="middle" class="mono">1980</text>
+<text x="542.0" y="328.0" font-size="10.5" fill="#475569" text-anchor="middle" class="mono">1980</text>
 <line x1="619.3" y1="312.0" x2="619.3" y2="316.0" stroke="#475569"/>
-<text x="619.3" y="328.0" font-size="10" fill="#475569" text-anchor="middle" class="mono">2000</text>
+<text x="619.3" y="328.0" font-size="10.5" fill="#475569" text-anchor="middle" class="mono">2000</text>
 <line x1="696.7" y1="312.0" x2="696.7" y2="316.0" stroke="#475569"/>
-<text x="696.7" y="328.0" font-size="10" fill="#475569" text-anchor="middle" class="mono">2020</text>
+<text x="696.7" y="328.0" font-size="10.5" fill="#475569" text-anchor="middle" class="mono">2020</text>
 <path d="M426.0,305.6 L445.3,305.3 L460.8,280.0 L472.4,265.6 L484.0,198.4 L495.6,216.0 L511.1,235.2 L542.0,261.6 L580.7,279.7 L619.3,289.6 L658.0,296.3 L696.7,302.1 L712.1,304.3" fill="none" stroke="#1d6fa5" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
 <path d="M426.0,305.6 L441.5,305.9 L449.2,295.2 L456.9,276.8 L460.8,256.0 L468.5,264.0 L472.4,233.6 L478.6,152.0 L484.0,180.8 L495.6,212.8 L511.1,233.6 L526.5,249.6 L542.0,260.8 L561.3,271.2 L580.7,279.2 L600.0,285.1 L619.3,289.3 L638.7,293.1 L658.0,296.3 L677.3,299.5 L696.7,302.4 L712.1,304.6" fill="none" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="478.6" cy="152.0" r="3.8" fill="#dc2626" stroke="#fff" stroke-width="1"/>
-<text x="486.6" y="156.0" font-size="10" fill="#dc2626" text-anchor="start" font-weight="700" class="halo">1963 禁试条约生效（北半球峰值近翻倍！）</text>
-<text x="545.9" y="212.8" font-size="10" fill="#475569" text-anchor="start" class="halo">海洋与森林快速吸走核爆 ¹⁴C</text>
-<text x="487.9" y="246.4" font-size="9.8" fill="#1d6fa5" text-anchor="start" font-weight="600" class="halo">南半球（滞后约1年）</text>
+<text x="486.6" y="156.0" font-size="10.5" fill="#dc2626" text-anchor="start" font-weight="700" class="halo">1963 禁试条约生效（北半球峰值近翻倍！）</text>
+<text x="545.9" y="212.8" font-size="10.5" fill="#475569" text-anchor="start" class="halo">海洋与森林快速吸走核爆 ¹⁴C</text>
+<text x="487.9" y="246.4" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="600" class="halo">南半球（滞后约1年）</text>
 <rect x="392" y="338" width="328" height="128" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.1"/>
 <text x="404" y="359" font-size="11" fill="#dc2626" text-anchor="start" font-weight="700">1955 年后每一年浓度都不同 → 精确到“哪一年生”：</text>
 <text x="404" y="380" font-size="10.5" fill="#1e293b" text-anchor="start">① 抓假陈年名酒/假字画：标称 1945 年红酒若含核爆 ¹⁴C 必假！</text>

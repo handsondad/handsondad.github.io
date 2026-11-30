@@ -57,13 +57,13 @@
 <rect x="32" y="112" width="368" height="156" rx="9" fill="#f4fbf7" stroke="#18794e" stroke-width="1.3"/>
 <text x="216" y="132" font-size="12.2" fill="#18794e" text-anchor="middle" font-weight="700">叶绿体 → 衰老质体（占叶肉总氮 75%–80%！）</text>
 <rect x="42" y="142" width="168" height="114" rx="7" fill="#ffffff" stroke="#18794e" stroke-width="1.1"/>
-<text x="126" y="162" font-size="12.0" fill="#18794e" text-anchor="middle" font-weight="700">蛋白金库 (Rubisco 等)</text>
+<text x="126" y="162" font-size="12" fill="#18794e" text-anchor="middle" font-weight="700">蛋白金库 (Rubisco 等)</text>
 <text x="126" y="184" font-size="11.5" fill="#1e293b" text-anchor="middle">自噬小体剪成游离氨基酸</text>
 <text x="126" y="205" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="700">73%–80% 宝贵氮与磷</text>
 <text x="126" y="226" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">装车撤回树干与树根！</text>
 <text x="126" y="246" font-size="11.5" fill="#b45309" text-anchor="middle" font-weight="600">（类胡萝卜素留守显黄）</text>
 <rect x="220" y="142" width="168" height="114" rx="7" fill="#ffffff" stroke="#c25014" stroke-width="1.1"/>
-<text x="304" y="162" font-size="12.0" fill="#dc2626" text-anchor="middle" font-weight="700">游离叶绿素 = 光毒雷!</text>
+<text x="304" y="162" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="700">游离叶绿素 = 光毒雷!</text>
 <text x="304" y="184" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600">孟德尔基因 SGR 拔出 Mg²⁺</text>
 <text x="304" y="205" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">PAO 酶剪开卟啉环排雷</text>
 <text x="304" y="226" font-size="11.5" fill="#1e293b" text-anchor="middle">解除单线态氧 ¹O₂ 威胁</text>

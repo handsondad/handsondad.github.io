@@ -80,7 +80,7 @@
 <text x="40" y="380" font-size="11" fill="#0f172a" text-anchor="start">• 右心室压力升高，缺氧血经左右主动脉根部的【潘氏孔】改道</text>
 <text x="40" y="400" font-size="11" fill="#0f172a" text-anchor="start">  注入体循环（右向左分流），优先保住大脑与心脏供血；</text>
 <rect x="40.0" y="414.0" width="314" height="22" rx="11.0" fill="#ffedd5" stroke="#c25014" stroke-width="1" stroke-opacity="0.35"/>
-<text x="197.0" y="429.0" font-size="10.3" fill="#9a3412" text-anchor="middle" font-weight="600">副产物：高 CO₂ 血液直送胃部，造出溶化兽骨的超强胃酸！</text>
+<text x="197.0" y="429.0" font-size="10.5" fill="#9a3412" text-anchor="middle" font-weight="600">副产物：高 CO₂ 血液直送胃部，造出溶化兽骨的超强胃酸！</text>
 <rect x="388" y="288" width="348" height="160" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="1"/>
 <text x="404" y="312" font-size="12.5" fill="#b91c1c" text-anchor="start" font-weight="700">高空黑科技 ②：长颈鹿把血顶上 2 米高空的四重防护</text>
 <text x="404" y="336" font-size="11" fill="#0f172a" text-anchor="start" font-weight="600">• 光克服 2 m 血柱静水压 (ρgh) 就得先损耗 ~155 mmHg！</text>
@@ -88,7 +88,7 @@
 <text x="404" y="380" font-size="11" fill="#0f172a" text-anchor="start">• ② 低头喝水防脑溢血：颈静脉 ~7 道单向瓣 + 颅底奇网缓冲；</text>
 <text x="404" y="400" font-size="11" fill="#0f172a" text-anchor="start">• ③ 猛抬头防晕厥：奇网血管收缩补血，不患体位性低血压；</text>
 <rect x="404.0" y="414.0" width="314" height="22" rx="11.0" fill="#fee2e2" stroke="#b91c1c" stroke-width="1" stroke-opacity="0.35"/>
-<text x="561.0" y="429.0" font-size="10.3" fill="#b91c1c" text-anchor="middle" font-weight="600">④ 小腿紧绷厚皮筋膜 = 战斗机飞行员“天然抗荷服”防腿肿！</text>
+<text x="561.0" y="429.0" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="600">④ 小腿紧绷厚皮筋膜 = 战斗机飞行员“天然抗荷服”防腿肿！</text>
 <rect x="24" y="460" width="712" height="42" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
 <text x="380" y="486" font-size="11.1" fill="#0f172a" text-anchor="middle" font-weight="600">演化视角：没有“绝对完美”的心脏——两栖与鳄鱼的受控分流是外温动物省能杰作，恒温四腔则是高能耗发动机</text>
 </svg>

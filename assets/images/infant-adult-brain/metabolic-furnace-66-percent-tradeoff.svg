@@ -78,7 +78,7 @@
 <polyline points="76.0,228.9 104.3,211.4 146.8,193.9 203.5,182.4 246.0,197.4 288.5,253.3 331.0,302.2 373.5,330.2 416.0,344.1" fill="none" stroke="#c25014" stroke-width="3.0"/>
 <circle cx="203.5" cy="182.4" r="5.5" fill="#c25014" stroke="#ffffff" stroke-width="1.5"/>
 <polyline points="76.0,176.5 104.3,288.2 146.8,337.1 203.5,365.1 246.0,358.1 288.5,330.2 325.7,260.3 362.9,361.6 416.0,400.0" fill="none" stroke="#1d6fa5" stroke-width="2.4" stroke-dasharray="6,4"/>
-<text x="209.5" y="174.4" font-size="11.0" fill="#c25014" text-anchor="start" font-weight="700" class="halo">峰值 66.3% RMR！</text>
+<text x="209.5" y="174.4" font-size="11" fill="#c25014" text-anchor="start" font-weight="700" class="halo">峰值 66.3% RMR！</text>
 <text x="325.7" y="250.3" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="halo">青春期身高体重猛蹿</text>
 <text x="203.5" y="383.1" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="halo">童年身体增速谷底</text>
 <text x="389.4" y="335.1" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700" class="halo">成人稳态 ~20%</text>
@@ -91,14 +91,14 @@
 <text x="474" y="117" font-size="10.5" fill="#64748b" text-anchor="start">为什么幼童玩一会儿就饿、低血糖更危险？</text>
 <rect x="470" y="136" width="252" height="152" rx="8" fill="#fef1e8" stroke="#fdba74" stroke-width="1"/>
 <text x="596" y="159" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">幼儿 / 学龄前大脑（4–5 岁峰值）</text>
-<text x="596" y="188" font-size="15.0" fill="#c25014" text-anchor="middle" font-weight="700">66% 静息代谢热量</text>
-<text x="596" y="211" font-size="11.0" fill="#0f172a" text-anchor="middle" font-weight="700">（占全天总活动能耗的 43%！）</text>
+<text x="596" y="188" font-size="15" fill="#c25014" text-anchor="middle" font-weight="700">66% 静息代谢热量</text>
+<text x="596" y="211" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="700">（占全天总活动能耗的 43%！）</text>
 <text x="596" y="236" font-size="10.5" fill="#1e293b" text-anchor="middle">● 约 30% 葡萄糖走“有氧糖酵解”，</text>
 <text x="596" y="255" font-size="10.5" fill="#1e293b" text-anchor="middle">专门当砖瓦合成突触蛋白与细胞膜脂质</text>
 <text x="596" y="274" font-size="10.5" fill="#64748b" text-anchor="middle">● 密集突触不停放电维护，耗能是成人3倍</text>
 <rect x="470" y="304" width="252" height="112" rx="8" fill="#eaf4fb" stroke="#93c5fd" stroke-width="1"/>
 <text x="596" y="327" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">成年人大脑（修剪定型后）</text>
-<text x="596" y="356" font-size="15.0" fill="#1d6fa5" text-anchor="middle" font-weight="700">~20% 静息代谢热量</text>
+<text x="596" y="356" font-size="15" fill="#1d6fa5" text-anchor="middle" font-weight="700">~20% 静息代谢热量</text>
 <text x="596" y="380" font-size="10.5" fill="#1e293b" text-anchor="middle">体重占比仅 ~2%，但路线精简高效，</text>
 <text x="596" y="399" font-size="10.5" fill="#1e293b" text-anchor="middle">像修好的高速公路，日常养护省电得多</text>
 <rect x="470" y="430" width="252" height="54" rx="8" fill="#e7f6ee" stroke="#86efac" stroke-width="1"/>

@@ -82,16 +82,16 @@
 <text x="148" y="211" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="700">⁸Be 瞬态</text>
 <text x="148" y="236" font-size="10.5" fill="#b91c1c" text-anchor="middle">仅活 8.2×10⁻¹⁷s</text>
 <circle cx="148" cy="126" r="14" fill="#fef1e8" stroke="#c25014" stroke-width="1.4" stroke-dasharray="3 2"/>
-<text x="148" y="130" font-size="9.5" fill="#c25014" text-anchor="middle" font-weight="700">第3颗⁴He</text>
+<text x="148" y="130" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">第3颗⁴He</text>
 <line x1="164.0" y1="134.0" x2="212.0" y2="170.0" stroke="#c25014" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr-orange)"/>
 <line x1="184.0" y1="194.0" x2="212.0" y2="194.0" stroke="#c25014" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-orange)"/>
 <text x="206" y="146" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">② 趁未散架闪击!</text>
 <rect x="216" y="162" width="80" height="64" rx="9" fill="#fffbeb" stroke="#b45309" stroke-width="1.8"/>
 <g class="ta-3"><circle cx="256" cy="176" r="6.5" fill="#c25014"/></g>
 <text x="256" y="198" font-size="11" fill="#b45309" text-anchor="middle" font-weight="700">¹²C* 霍伊尔态</text>
-<text x="256" y="216" font-size="10" fill="#1e293b" text-anchor="middle">7.654 MeV 共振</text>
+<text x="256" y="216" font-size="10.5" fill="#1e293b" text-anchor="middle">7.654 MeV 共振</text>
 <line x1="300.0" y1="194.0" x2="322.0" y2="194.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-green)"/>
-<text x="311" y="178" font-size="10" fill="#18794e" text-anchor="middle" font-weight="700">③放γ</text>
+<text x="311" y="178" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">③放γ</text>
 <g class="ta-fin"><rect x="326" y="164" width="66" height="60" rx="9" fill="#e7f6ee" stroke="#18794e" stroke-width="1.8"/><text x="359" y="191" font-size="12" fill="#18794e" text-anchor="middle" font-weight="700">稳定 ¹²C</text><text x="359" y="212" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="600">碳诞生!</text></g>
 <rect x="28" y="256" width="364" height="190" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
 <text x="40" y="278" font-size="12" fill="#0f172a" text-anchor="start" font-weight="700">为什么霍伊尔敢靠“人类存在”倒推核能级？</text>
@@ -114,7 +114,7 @@
 <line x1="546.0" y1="226.0" x2="582.0" y2="226.0" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr-crimson)"/>
 <circle cx="610" cy="226" r="23" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.8"/>
 <text x="610" y="223" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">¹²C / ¹⁶O</text>
-<text x="610" y="238" font-size="9.5" fill="#1e293b" text-anchor="middle">星际重核</text>
+<text x="610" y="238" font-size="10.5" fill="#1e293b" text-anchor="middle">星际重核</text>
 <line x1="634.0" y1="212.0" x2="668.0" y2="186.0" stroke="#6d28d9" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr-purple)"/>
 <line x1="636.0" y1="226.0" x2="668.0" y2="226.0" stroke="#6d28d9" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr-purple)"/>
 <line x1="634.0" y1="240.0" x2="668.0" y2="266.0" stroke="#6d28d9" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr-purple)"/>

@@ -93,8 +93,8 @@
 <text x="410" y="155" font-size="10.5" fill="#1e293b" text-anchor="start">h₁: 至少亮1个?</text>
 <text x="410" y="174" font-size="10.5" fill="#1e293b" text-anchor="start">h₂: 两个全亮?</text>
 <text x="410" y="196" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="700">输出: h₁ − h₂</text>
-<text x="410" y="214" font-size="10.3" fill="#64748b" text-anchor="start">恰亮1个才得 1!</text>
+<text x="410" y="214" font-size="10.5" fill="#64748b" text-anchor="start">恰亮1个才得 1!</text>
 <text x="404" y="268" font-size="11.2" fill="#1e293b" text-anchor="start">深层网络的魔法：每一层把杂乱数据重新扭转折叠，</text>
 <rect x="404.0" y="286.0" width="324" height="24" rx="12.0" fill="#e7f6ee" stroke="#18794e" stroke-width="1" stroke-opacity="0.35"/>
-<text x="566.0" y="302.3" font-size="10.0" fill="#18794e" text-anchor="middle" font-weight="600">底层边缘 → 局部特征 → 高层概念（CNN / ResNet / Transformer）</text>
+<text x="566.0" y="302.3" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="600">底层边缘 → 局部特征 → 高层概念（CNN / ResNet / Transformer）</text>
 </svg>

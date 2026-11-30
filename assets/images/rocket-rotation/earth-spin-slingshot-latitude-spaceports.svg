@@ -88,7 +88,7 @@
 <text x="494" y="97" font-size="11.8" fill="#0f172a" text-anchor="start" font-weight="700">才省 400 多米/秒，凭啥省出几吨载荷？</text>
 <text x="474" y="117" font-size="10.5" fill="#64748b" text-anchor="start">火箭方程的“指数暴政”＋赤道变轨双杀红利</text>
 <rect x="470" y="136" width="252" height="166" rx="8" fill="#fef1e8" stroke="#fdba74" stroke-width="1"/>
-<text x="596" y="158" font-size="11.0" fill="#c25014" text-anchor="middle" font-weight="700">第一重暴击：燃料也要烧燃料推着飞！</text>
+<text x="596" y="158" font-size="11" fill="#c25014" text-anchor="middle" font-weight="700">第一重暴击：燃料也要烧燃料推着飞！</text>
 <text x="596" y="182" font-size="11.2" fill="#0f172a" text-anchor="middle" font-weight="700">入轨总需求 Δv ≈ 9,300 m/s</text>
 <text x="484" y="206" font-size="10.5" fill="#1e293b" text-anchor="start">● 无自转借力：质量比 m₀/mf ≈ 18.3</text>
 <text x="484" y="226" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">● 文昌顺风东射：质量比降至 ≈ 16.0</text>
@@ -96,7 +96,7 @@
 <text x="484" y="269" font-size="10.5" fill="#64748b" text-anchor="start">因为被省掉的是最底层要托举全箭的燃料，</text>
 <text x="484" y="288" font-size="10.5" fill="#64748b" text-anchor="start">每少带 1 吨末级燃料，起飞少装十几吨！</text>
 <rect x="470" y="316" width="252" height="182" rx="8" fill="#e7f6ee" stroke="#86efac" stroke-width="1"/>
-<text x="596" y="338" font-size="11.0" fill="#18794e" text-anchor="middle" font-weight="700">第二重暴击：地球静止轨道（GEO）倾角税</text>
+<text x="596" y="338" font-size="11" fill="#18794e" text-anchor="middle" font-weight="700">第二重暴击：地球静止轨道（GEO）倾角税</text>
 <text x="484" y="362" font-size="10.5" fill="#1e293b" text-anchor="start">静止通信卫星必须悬在 0° 赤道正上空。</text>
 <text x="484" y="383" font-size="10.5" fill="#1e293b" text-anchor="start">发射场纬度 φ 越高，入轨轨道面越歪，</text>
 <text x="484" y="404" font-size="10.5" fill="#1e293b" text-anchor="start">在远地点强行把轨道“掰平”需额外消耗：</text>

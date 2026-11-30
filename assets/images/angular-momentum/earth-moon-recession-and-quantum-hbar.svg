@@ -39,12 +39,12 @@
 <ellipse cx="110" cy="198" rx="34" ry="26" transform="rotate(-18 110 198)" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.6"/>
 <circle cx="110" cy="198" r="22" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.8"/>
 <text x="110" y="202" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">地球</text>
-<text x="110" y="246" font-size="10.2" fill="#c25014" text-anchor="middle" font-weight="700">潮汐摩擦给自转刹车</text>
-<text x="110" y="264" font-size="10" fill="#64748b" text-anchor="middle">每百年一天变长 ~1.7 ms</text>
+<text x="110" y="246" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">潮汐摩擦给自转刹车</text>
+<text x="110" y="264" font-size="10.5" fill="#64748b" text-anchor="middle">每百年一天变长 ~1.7 ms</text>
 <path d="M150,184 Q216,148 266,172" fill="none" stroke="#18794e" stroke-width="2.2" marker-end="url(#arr-green)"/>
 <text x="212" y="148" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">角动量转移 ΔL</text>
 <circle cx="288" cy="182" r="13" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/>
-<text x="288" y="186" font-size="10" fill="#475569" text-anchor="middle" font-weight="700">月</text>
+<text x="288" y="186" font-size="10.5" fill="#475569" text-anchor="middle" font-weight="700">月</text>
 <line x1="304" y1="182" x2="346" y2="182" stroke="#18794e" stroke-width="2" marker-end="url(#arr-green)"/>
 <text x="292" y="220" font-size="10.8" fill="#18794e" text-anchor="middle" font-weight="700">外推 +3.8 cm/年！</text>
 <rect x="40" y="298" width="324" height="180" rx="8" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
@@ -61,14 +61,14 @@
 <text x="426" y="132" font-size="11.3" fill="#1d6fa5" text-anchor="start" font-weight="700">① 为什么角动量绝对守恒？（诺特定理，1918）</text>
 <text x="426" y="156" font-size="10.6" fill="#1e293b" text-anchor="start">• 数学家埃米·诺特证明：每一条物理守恒律背后，</text>
 <text x="426" y="176" font-size="10.6" fill="#1e293b" text-anchor="start">  都对应着宇宙的一种对称性：</text>
-<text x="426" y="198" font-size="10.4" fill="#475569" text-anchor="start" font-weight="600">  时间平移不变 → 能量守恒；空间平移 → 动量守恒；</text>
+<text x="426" y="198" font-size="10.5" fill="#475569" text-anchor="start" font-weight="600">  时间平移不变 → 能量守恒；空间平移 → 动量守恒；</text>
 <text x="426" y="220" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="700">  空间各向同性（旋转对称） → 角动量守恒！</text>
-<text x="426" y="240" font-size="10.2" fill="#64748b" text-anchor="start">  因为宇宙空间没有“偏心的方向”，L 才永不凭空生灭。</text>
+<text x="426" y="240" font-size="10.5" fill="#64748b" text-anchor="start">  因为宇宙空间没有“偏心的方向”，L 才永不凭空生灭。</text>
 <rect x="410" y="266" width="310" height="212" rx="8" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1"/>
 <text x="426" y="290" font-size="11.1" fill="#6d28d9" text-anchor="start" font-weight="700">② 微观彩蛋：普朗克常数 ℏ 就是“角动量最小硬币”！</text>
 <text x="426" y="314" font-size="10.6" fill="#1e293b" text-anchor="start">• 拆开约化普朗克常数 ℏ = h/(2π) 的国际单位看看：</text>
 <rect x="426.0" y="326.0" width="278" height="24" rx="12.0" fill="#ffffff" stroke="#6d28d9" stroke-width="1" stroke-opacity="0.35"/>
-<text x="565.0" y="342.3" font-size="10.4" fill="#6d28d9" text-anchor="middle" font-weight="600">1 J·s = 1 (N·m)·s = 1 kg·m²/s ≡ 角动量单位！</text>
+<text x="565.0" y="342.3" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="600">1 J·s = 1 (N·m)·s = 1 kg·m²/s ≡ 角动量单位！</text>
 <text x="426" y="370" font-size="10.6" fill="#1e293b" text-anchor="start">• 在原子尺度，角动量不能连续变化，只能按</text>
 <text x="426" y="390" font-size="10.6" fill="#0f172a" text-anchor="start" font-weight="700">  ℏ ≈ 1.055 × 10⁻³⁴ J·s 一份份整数／半整数跳变！</text>
 <text x="426" y="414" font-size="10.6" fill="#6d28d9" text-anchor="start" font-weight="700">• 医院核磁共振（MRI）怎么拍清大脑与内脏？</text>

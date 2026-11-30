@@ -65,14 +65,14 @@
 <circle cx="218" cy="184" r="9.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="215" cy="181" r="2.2" fill="#64748b"/>
 <text x="188" y="286" font-size="10.6" fill="#dc2626" text-anchor="middle" font-weight="700">果腔几乎被直径 4–6 mm 的黑色硬籽塞满！</text>
-<text x="188" y="306" font-size="10.3" fill="#1e293b" text-anchor="middle">• 东南亚丛林里的野生小果野蕉 (M. acuminata) 与</text>
-<text x="188" y="324" font-size="10.3" fill="#1e293b" text-anchor="middle">  野芭蕉 (M. balbisiana) 必须经蝙蝠或鸟类传粉受精</text>
-<text x="188" y="342" font-size="10.3" fill="#1e293b" text-anchor="middle">  才能结果；黑籽硬如碎石，果肉只剩薄薄几丝。</text>
+<text x="188" y="306" font-size="10.5" fill="#1e293b" text-anchor="middle">• 东南亚丛林里的野生小果野蕉 (M. acuminata) 与</text>
+<text x="188" y="324" font-size="10.5" fill="#1e293b" text-anchor="middle">  野芭蕉 (M. balbisiana) 必须经蝙蝠或鸟类传粉受精</text>
+<text x="188" y="342" font-size="10.5" fill="#1e293b" text-anchor="middle">  才能结果；黑籽硬如碎石，果肉只剩薄薄几丝。</text>
 <rect x="36" y="360" width="304" height="88" rx="7" fill="#f1f5f9" stroke="#475569" stroke-width="1"/>
-<text x="48" y="380" font-size="10.3" fill="#0f172a" text-anchor="start" font-weight="700">🍌 植物学冷知识：香蕉是如假包换的【下位子房浆果】！</text>
-<text x="48" y="398" font-size="10.0" fill="#1e293b" text-anchor="start">• 因为香蕉花子房长在花萼下方（跟黄瓜、蓝莓一样），</text>
-<text x="48" y="415" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="600">  你剥掉的黄香蕉皮 = 外层【花筒 + 外果皮】愈合外衣；</text>
-<text x="48" y="432" font-size="10.0" fill="#64748b" text-anchor="start">  撕皮时粘手的“白筋” = 给果实运糖的韧皮部维管束！</text>
+<text x="48" y="380" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">🍌 植物学冷知识：香蕉是如假包换的【下位子房浆果】！</text>
+<text x="48" y="398" font-size="10.5" fill="#1e293b" text-anchor="start">• 因为香蕉花子房长在花萼下方（跟黄瓜、蓝莓一样），</text>
+<text x="48" y="415" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600">  你剥掉的黄香蕉皮 = 外层【花筒 + 外果皮】愈合外衣；</text>
+<text x="48" y="432" font-size="10.5" fill="#64748b" text-anchor="start">  撕皮时粘手的“白筋” = 给果实运糖的韧皮部维管束！</text>
 <rect x="376" y="68" width="364" height="396" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="392.0" y="82.0" width="294" height="22" rx="11.0" fill="#fffbeb" stroke="#d97706" stroke-width="1" stroke-opacity="0.35"/>
 <text x="539.0" y="97.0" font-size="11.2" fill="#d97706" text-anchor="middle" font-weight="600">现代栽培香牙蕉（三倍体 2n = 3x = 33）</text>
@@ -97,21 +97,21 @@
 <circle cx="489.0" cy="193.3" r="1.9" fill="#78350f"/>
 <circle cx="490.4" cy="190.8" r="1.9" fill="#78350f"/>
 <line x1="562" y1="172" x2="604" y2="144" stroke="#ca8a04" stroke-width="1.4"/>
-<text x="608" y="140" font-size="10.1" fill="#b45309" text-anchor="start" font-weight="700">黄皮：花筒+外果皮</text>
-<text x="608" y="154" font-size="9.5" fill="#64748b" text-anchor="start">(剥掉不吃)</text>
+<text x="608" y="140" font-size="10.5" fill="#b45309" text-anchor="start" font-weight="700">黄皮：花筒+外果皮</text>
+<text x="608" y="154" font-size="10.5" fill="#64748b" text-anchor="start">(剥掉不吃)</text>
 <line x1="536" y1="204" x2="604" y2="196" stroke="#18794e" stroke-width="1.4"/>
-<text x="608" y="192" font-size="10.1" fill="#18794e" text-anchor="start" font-weight="700">甜糯果肉：内层果皮</text>
-<text x="608" y="206" font-size="9.5" fill="#64748b" text-anchor="start">(淀粉熟化转果糖/蔗糖)</text>
+<text x="608" y="192" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">甜糯果肉：内层果皮</text>
+<text x="608" y="206" font-size="10.5" fill="#64748b" text-anchor="start">(淀粉熟化转果糖/蔗糖)</text>
 <line x1="512" y1="214" x2="604" y2="246" stroke="#78350f" stroke-width="1.4"/>
-<text x="608" y="242" font-size="10.1" fill="#78350f" text-anchor="start" font-weight="700">中心三排小褐点：</text>
-<text x="608" y="256" font-size="9.8" fill="#dc2626" text-anchor="start" font-weight="700">退化的未受精胚珠！</text>
+<text x="608" y="242" font-size="10.5" fill="#78350f" text-anchor="start" font-weight="700">中心三排小褐点：</text>
+<text x="608" y="256" font-size="10.5" fill="#dc2626" text-anchor="start" font-weight="700">退化的未受精胚珠！</text>
 <rect x="392" y="282" width="332" height="166" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1"/>
-<text x="404" y="303" font-size="10.4" fill="#0f172a" text-anchor="start" font-weight="700">✨ 人类驯化史上的两记绝杀（约 7000 年前东南亚起源）：</text>
-<text x="404" y="323" font-size="10.2" fill="#1e293b" text-anchor="start">① 单性结实突变 (Parthenocarpy)：子房不需要受精就能自己</text>
-<text x="404" y="341" font-size="10.2" fill="#1e293b" text-anchor="start">   分泌生长素，让内果皮与胎座填满柔滑淀粉果肉；</text>
-<text x="404" y="360" font-size="10.2" fill="#0f172a" text-anchor="start" font-weight="600">② 三倍体卡死减数分裂 (3x = 33)：每组染色体有 3 条，配对</text>
-<text x="404" y="378" font-size="10.2" fill="#1e293b" text-anchor="start">   分家时 2:1 乱成一团，99.99% 胚珠刚起步就发育中止，</text>
-<text x="404" y="396" font-size="10.2" fill="#d97706" text-anchor="start" font-weight="700">   只留下香蕉正中央那三排人畜无害的小褐点！（无籽西瓜同理）</text>
-<text x="404" y="417" font-size="10.0" fill="#dc2626" text-anchor="start" font-weight="600">⚠️ 代价：没有种子只能靠地下吸芽无性克隆，全球华蕉基因</text>
-<text x="404" y="434" font-size="10.0" fill="#1e293b" text-anchor="start">   几乎一模一样，面对热带枯萎病 TR4 真菌极其脆弱！</text>
+<text x="404" y="303" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">✨ 人类驯化史上的两记绝杀（约 7000 年前东南亚起源）：</text>
+<text x="404" y="323" font-size="10.5" fill="#1e293b" text-anchor="start">① 单性结实突变 (Parthenocarpy)：子房不需要受精就能自己</text>
+<text x="404" y="341" font-size="10.5" fill="#1e293b" text-anchor="start">   分泌生长素，让内果皮与胎座填满柔滑淀粉果肉；</text>
+<text x="404" y="360" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600">② 三倍体卡死减数分裂 (3x = 33)：每组染色体有 3 条，配对</text>
+<text x="404" y="378" font-size="10.5" fill="#1e293b" text-anchor="start">   分家时 2:1 乱成一团，99.99% 胚珠刚起步就发育中止，</text>
+<text x="404" y="396" font-size="10.5" fill="#d97706" text-anchor="start" font-weight="700">   只留下香蕉正中央那三排人畜无害的小褐点！（无籽西瓜同理）</text>
+<text x="404" y="417" font-size="10.5" fill="#dc2626" text-anchor="start" font-weight="600">⚠️ 代价：没有种子只能靠地下吸芽无性克隆，全球华蕉基因</text>
+<text x="404" y="434" font-size="10.5" fill="#1e293b" text-anchor="start">   几乎一模一样，面对热带枯萎病 TR4 真菌极其脆弱！</text>
 </svg>

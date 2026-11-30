@@ -53,7 +53,7 @@
 <rect x="34" y="108" width="316" height="124" rx="8" fill="#e7f6ee" stroke="#18794e" stroke-width="1.1"/>
 <text x="46" y="128" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">① 自然北半球地磁场 (对照)</text>
 <line x1="294" y1="142" x2="294" y2="184" stroke="#475569" stroke-width="1.3" stroke-dasharray="3 2"/>
-<text x="300" y="184" font-size="10" fill="#475569" text-anchor="start" font-weight="700">g</text>
+<text x="300" y="184" font-size="10.5" fill="#475569" text-anchor="start" font-weight="700">g</text>
 <line x1="268" y1="142" x2="320" y2="182" stroke="#18794e" stroke-width="2.2" marker-end="url(#arr-green)"/>
 <text x="294" y="220" font-size="11" fill="#18794e" text-anchor="middle" font-weight="700">飞向北方 ↑</text>
 <text x="46" y="152" font-size="11" fill="#1e293b" text-anchor="start">水平 Bx 向北，垂直 Bz 向下 →</text>
@@ -63,7 +63,7 @@
 <rect x="34" y="244" width="316" height="124" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1.1"/>
 <text x="46" y="264" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">② 只反转垂直分量 Bz (或只反 Bx)</text>
 <line x1="294" y1="278" x2="294" y2="320" stroke="#475569" stroke-width="1.3" stroke-dasharray="3 2"/>
-<text x="300" y="320" font-size="10" fill="#475569" text-anchor="start" font-weight="700">g</text>
+<text x="300" y="320" font-size="10.5" fill="#475569" text-anchor="start" font-weight="700">g</text>
 <line x1="268" y1="318" x2="320" y2="278" stroke="#c25014" stroke-width="2.2" marker-end="url(#arr-orange)"/>
 <text x="294" y="356" font-size="11" fill="#c25014" text-anchor="middle" font-weight="700">掉头飞南 ↓</text>
 <text x="46" y="288" font-size="11" fill="#1e293b" text-anchor="start">磁感线变成向南斜下钻地（锐角开口掉头！</text>
@@ -73,7 +73,7 @@
 <rect x="34" y="380" width="316" height="124" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.1"/>
 <text x="46" y="400" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">③ 同时反转 Bx 与 Bz（N/S 极性全反！）</text>
 <line x1="294" y1="414" x2="294" y2="456" stroke="#475569" stroke-width="1.3" stroke-dasharray="3 2"/>
-<text x="300" y="456" font-size="10" fill="#475569" text-anchor="start" font-weight="700">g</text>
+<text x="300" y="456" font-size="10.5" fill="#475569" text-anchor="start" font-weight="700">g</text>
 <line x1="320" y1="454" x2="268" y2="414" stroke="#1d6fa5" stroke-width="2.2" marker-end="url(#arr-blue)"/>
 <text x="294" y="492" font-size="11" fill="#1d6fa5" text-anchor="middle" font-weight="700">照旧飞北 ↑!</text>
 <text x="46" y="424" font-size="11" fill="#1e293b" text-anchor="start">箭头方向全反，但直线斜率与重力锐角丝毫</text>

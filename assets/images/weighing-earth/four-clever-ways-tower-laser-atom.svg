@@ -58,7 +58,7 @@
 <rect x="56" y="214" width="20" height="5" fill="#0284c7"/>
 <circle cx="66" cy="208" r="6" fill="#0284c7"/>
 <circle cx="66" cy="242" r="18" fill="#334155" stroke="#0f172a" stroke-width="1.5"/>
-<text x="66" y="246" font-size="9.2" fill="#ffffff" text-anchor="middle" font-weight="700">5.8吨</text>
+<text x="66" y="246" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">5.8吨</text>
 <text x="152" y="134" font-size="10.8" fill="#0f172a" text-anchor="start">• 21 米长悬丝上下挂两副秤盘：</text>
 <text x="152" y="154" font-size="10.8" fill="#0f172a" text-anchor="start">  5 kg 球移到下盘先增重 ~31 mg</text>
 <text x="152" y="176" font-size="10.8" fill="#0f172a" text-anchor="start">• 再往底盘正下方推入一颗重达</text>
@@ -75,11 +75,11 @@
 <circle cx="442" cy="154" r="3" fill="#ffffff"/><circle cx="452" cy="152" r="3" fill="#ffffff"/><circle cx="460" cy="158" r="3" fill="#ffffff"/>
 <circle cx="440" cy="166" r="3" fill="#ffffff"/><circle cx="450" cy="164" r="3" fill="#ffffff"/><circle cx="458" cy="170" r="3" fill="#ffffff"/>
 <line x1="416.0" y1="246.0" x2="444.0" y2="184.0" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-red)"/>
-<text x="450" y="204" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">426 块角反射器</text>
+<text x="450" y="204" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">426 块角反射器</text>
 <rect x="414" y="224" width="18" height="10" rx="2" fill="#0f766e"/>
 <rect x="468" y="224" width="18" height="10" rx="2" fill="#0f766e"/>
 <line x1="434.0" y1="229.0" x2="466.0" y2="229.0" stroke="#0f766e" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 2"/>
-<text x="450" y="254" font-size="9.6" fill="#0f766e" text-anchor="middle">双星距 220 km</text>
+<text x="450" y="254" font-size="10.5" fill="#0f766e" text-anchor="middle">双星距 220 km</text>
 <text x="510" y="134" font-size="10.8" fill="#0f172a" text-anchor="start">• LAGEOS（60 cm 实心黄铜球，</text>
 <text x="510" y="154" font-size="10.8" fill="#0f172a" text-anchor="start">  重 407 kg）：地面毫米级激光</text>
 <text x="510" y="174" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="700">  测距把 G·M⊕ 锁准到 2×10⁻⁹！</text>
@@ -94,10 +94,10 @@
 <rect x="44" y="334" width="94" height="146" rx="8" fill="#faf5ff" stroke="#d8b4fe"/>
 <rect x="52" y="366" width="18" height="68" rx="3" fill="#475569"/>
 <rect x="112" y="366" width="18" height="68" rx="3" fill="#475569"/>
-<text x="91" y="352" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="700">516 kg 钨柱阵</text>
+<text x="91" y="352" font-size="10.5" fill="#475569" text-anchor="middle" font-weight="700">516 kg 钨柱阵</text>
 <path d="M 91,446 Q 76,406 91,368 Q 106,406 91,446" fill="none" stroke="#7c3aed" stroke-width="2"/>
 <circle cx="91" cy="406" r="5" fill="#7c3aed"/>
-<text x="91" y="466" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="700">⁸⁷Rb 物质波</text>
+<text x="91" y="466" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="700">⁸⁷Rb 物质波</text>
 <text x="152" y="350" font-size="10.8" fill="#6d28d9" text-anchor="start" font-weight="700">• 彻底抛弃宏观悬丝（零机械老化</text>
 <text x="152" y="369" font-size="10.8" fill="#0f172a" text-anchor="start">  与金属滞弹性误差）！</text>
 <text x="152" y="391" font-size="10.8" fill="#0f172a" text-anchor="start">• 激光冷却铷-87 原子团至接近</text>
@@ -115,7 +115,7 @@
 <rect x="432" y="412" width="36" height="10" rx="2" fill="#15803d"/>
 <circle cx="422" cy="417" r="8" fill="#334155"/>
 <circle cx="478" cy="417" r="8" fill="#334155"/>
-<text x="450" y="450" font-size="9.5" fill="#18794e" text-anchor="middle" font-weight="700">恒温山洞实验室</text>
+<text x="450" y="450" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">恒温山洞实验室</text>
 <text x="510" y="350" font-size="10.8" fill="#0f172a" text-anchor="start">• 躲进武汉喻家山防震恒温山洞，</text>
 <text x="510" y="369" font-size="10.8" fill="#0f172a" text-anchor="start">  镀膜石英块镀金悬丝抑制静电力；</text>
 <text x="510" y="391" font-size="10.8" fill="#0f172a" text-anchor="start" font-weight="700">• 同时采用两套独立物理原理：</text>

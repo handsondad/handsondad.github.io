@@ -42,7 +42,7 @@
 <polygon points="92,224 128,176 162,224" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
 <ellipse cx="182" cy="206" rx="20" ry="13" fill="#ccfbf1" stroke="#115e59" stroke-width="2"/>
 <path d="M 166 198 Q 182 190 198 199" fill="none" stroke="#d97706" stroke-width="2.5"/>
-<text x="182" y="229" font-size="10.2" fill="#115e59" text-anchor="middle" font-weight="700">红皮籽料</text>
+<text x="182" y="229" font-size="10.5" fill="#115e59" text-anchor="middle" font-weight="700">红皮籽料</text>
 <text x="134" y="258" font-size="11.6" fill="#115e59" text-anchor="middle" font-weight="700">【地下高温高压变质与冰河筛选】</text>
 <text x="38" y="281" font-size="10.8" fill="#1e293b" text-anchor="start">• 软玉（和田玉/良渚玉）：岩浆热液</text>
 <text x="38" y="305" font-size="10.8" fill="#1e293b" text-anchor="start">  交代白云质大理岩，长出毛毡纤维；</text>
@@ -78,8 +78,8 @@
 <circle cx="626" cy="195" r="10" fill="#f8fafc" stroke="#78716c" stroke-width="1.8"/>
 <path d="M 604 182 Q 614 176 622 183" fill="none" stroke="#dc2626" stroke-width="3"/>
 <path d="M 638 206 Q 646 212 634 218" fill="none" stroke="#1e293b" stroke-width="3"/>
-<text x="564" y="188" font-size="10.2" fill="#57534e" text-anchor="middle" font-weight="700">鸡骨白</text>
-<text x="688" y="188" font-size="10.2" fill="#dc2626" text-anchor="middle" font-weight="700">朱砂/黑沁</text>
+<text x="564" y="188" font-size="10.5" fill="#57534e" text-anchor="middle" font-weight="700">鸡骨白</text>
+<text x="688" y="188" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">朱砂/黑沁</text>
 <text x="626" y="258" font-size="11.6" fill="#6d28d9" text-anchor="middle" font-weight="700">【地下水淋滤受沁与祭祀火燎】</text>
 <text x="530" y="281" font-size="10.8" fill="#1e293b" text-anchor="start">• 弱酸碱地下水溶蚀晶界，蚀出纳米微孔，</text>
 <text x="530" y="305" font-size="10.8" fill="#1e293b" text-anchor="start">  漫反射白化成象牙般的“鸡骨白”；</text>

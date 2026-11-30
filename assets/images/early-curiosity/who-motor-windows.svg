@@ -49,29 +49,29 @@
 <text x="454.0" y="282" font-size="10.5" fill="#64748b" text-anchor="middle">18月</text>
 <text x="140" y="123" font-size="11.2" fill="#1e293b" text-anchor="end" font-weight="600">独坐（不扶）</text>
 <rect x="184.2" y="110" width="102.6" height="17" rx="8.5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.4"/>
-<text x="180.2" y="122.5" font-size="9.8" fill="#1d6fa5" text-anchor="end" class="mono">3.8</text>
-<text x="290.8" y="122.5" font-size="9.8" fill="#1d6fa5" text-anchor="start" font-weight="700">9.2月</text>
+<text x="180.2" y="122.5" font-size="10.5" fill="#1d6fa5" text-anchor="end" class="mono">3.8</text>
+<text x="290.8" y="122.5" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">9.2月</text>
 <text x="140" y="149" font-size="11.2" fill="#1e293b" text-anchor="end" font-weight="600">扶站</text>
 <rect x="203.2" y="136" width="125.4" height="17" rx="8.5" fill="#e7f6ee" stroke="#18794e" stroke-width="1.4"/>
-<text x="199.2" y="148.5" font-size="9.8" fill="#18794e" text-anchor="end" class="mono">4.8</text>
-<text x="332.6" y="148.5" font-size="9.8" fill="#18794e" text-anchor="start" font-weight="700">11.4月</text>
+<text x="199.2" y="148.5" font-size="10.5" fill="#18794e" text-anchor="end" class="mono">4.8</text>
+<text x="332.6" y="148.5" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">11.4月</text>
 <text x="140" y="175" font-size="11.2" fill="#1e293b" text-anchor="end" font-weight="600">手膝爬行*</text>
 <rect x="210.8" y="162" width="157.7" height="17" rx="8.5" fill="#fef1e8" stroke="#c25014" stroke-width="1.4"/>
-<text x="206.8" y="174.5" font-size="9.8" fill="#c25014" text-anchor="end" class="mono">5.2</text>
-<text x="372.5" y="174.5" font-size="9.8" fill="#c25014" text-anchor="start" font-weight="700">13.5月</text>
+<text x="206.8" y="174.5" font-size="10.5" fill="#c25014" text-anchor="end" class="mono">5.2</text>
+<text x="372.5" y="174.5" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">13.5月</text>
 <text x="140" y="201" font-size="11.2" fill="#1e293b" text-anchor="end" font-weight="600">扶走</text>
 <rect x="224.1" y="188" width="148.2" height="17" rx="8.5" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.4"/>
-<text x="220.1" y="200.5" font-size="9.8" fill="#6d28d9" text-anchor="end" class="mono">5.9</text>
-<text x="376.3" y="200.5" font-size="9.8" fill="#6d28d9" text-anchor="start" font-weight="700">13.7月</text>
+<text x="220.1" y="200.5" font-size="10.5" fill="#6d28d9" text-anchor="end" class="mono">5.9</text>
+<text x="376.3" y="200.5" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="700">13.7月</text>
 <text x="140" y="227" font-size="11.2" fill="#1e293b" text-anchor="end" font-weight="600">独站</text>
 <rect x="243.1" y="214" width="190.0" height="17" rx="8.5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.4"/>
-<text x="239.1" y="226.5" font-size="9.8" fill="#1d6fa5" text-anchor="end" class="mono">6.9</text>
-<text x="437.1" y="226.5" font-size="9.8" fill="#1d6fa5" text-anchor="start" font-weight="700">16.9月</text>
+<text x="239.1" y="226.5" font-size="10.5" fill="#1d6fa5" text-anchor="end" class="mono">6.9</text>
+<text x="437.1" y="226.5" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">16.9月</text>
 <text x="140" y="253" font-size="11.2" fill="#1e293b" text-anchor="end" font-weight="600">独立行走</text>
 <rect x="267.8" y="240" width="178.6" height="17" rx="8.5" fill="#e7f6ee" stroke="#18794e" stroke-width="1.4"/>
-<text x="263.8" y="252.5" font-size="9.8" fill="#18794e" text-anchor="end" class="mono">8.2</text>
-<text x="450.4" y="252.5" font-size="9.8" fill="#18794e" text-anchor="start" font-weight="700">17.6月</text>
-<text x="36" y="305" font-size="10.2" fill="#64748b" text-anchor="start">*注：WHO 样本中约 4.3% 健康婴儿不经历手膝爬行而直接扶站学走；独走正常跨度达 9.4 个月！</text>
+<text x="263.8" y="252.5" font-size="10.5" fill="#18794e" text-anchor="end" class="mono">8.2</text>
+<text x="450.4" y="252.5" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">17.6月</text>
+<text x="36" y="305" font-size="10.5" fill="#64748b" text-anchor="start">*注：WHO 样本中约 4.3% 健康婴儿不经历手膝爬行而直接扶站学走；独走正常跨度达 9.4 个月！</text>
 <rect x="524" y="62" width="216" height="258" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <text x="538" y="84" font-size="12.6" fill="#0f172a" text-anchor="start" font-weight="700">② 百分位 ≠ 考试分数</text>
 <rect x="538" y="98" width="188" height="96" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
@@ -80,9 +80,9 @@
 <text x="548" y="154" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">• 关键看是否沿着自己的轨道</text>
 <text x="548" y="171" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">  平稳长，而非人人都得挤 P90</text>
 <rect x="538" y="204" width="188" height="102" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
-<text x="548" y="223" font-size="11.0" fill="#c25014" text-anchor="start" font-weight="700">何时不必干等、及时就医？</text>
-<text x="548" y="242" font-size="10.3" fill="#1e293b" text-anchor="start">• 超出窗口上限（如18月未独走）</text>
-<text x="548" y="260" font-size="10.3" fill="#1e293b" text-anchor="start">• 左右肢体用力明显不对称</text>
-<text x="548" y="278" font-size="10.3" fill="#c25014" text-anchor="start" font-weight="700">• 原本已经会的技能突然倒退！</text>
-<text x="548" y="295" font-size="10.2" fill="#1e293b" text-anchor="start">→ 带具体记录找儿保/儿科评估</text>
+<text x="548" y="223" font-size="11" fill="#c25014" text-anchor="start" font-weight="700">何时不必干等、及时就医？</text>
+<text x="548" y="242" font-size="10.5" fill="#1e293b" text-anchor="start">• 超出窗口上限（如18月未独走）</text>
+<text x="548" y="260" font-size="10.5" fill="#1e293b" text-anchor="start">• 左右肢体用力明显不对称</text>
+<text x="548" y="278" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">• 原本已经会的技能突然倒退！</text>
+<text x="548" y="295" font-size="10.5" fill="#1e293b" text-anchor="start">→ 带具体记录找儿保/儿科评估</text>
 </svg>

@@ -76,17 +76,17 @@
 <path d="M 454.4,182.2 L 454.4,181.3 L 454.6,180.3 L 455.1,179.3 L 455.9,178.4 L 456.9,177.4 L 458.2,176.4 L 459.7,175.4 L 461.5,174.5 L 463.5,173.5 L 465.8,172.6 L 468.3,171.8 L 471.0,171.0 L 474.0,170.2 L 477.2,169.5 L 480.5,168.9 L 484.1,168.4 L 487.8,168.0 L 491.8,167.7 L 495.8,167.6 L 500.0,167.5 L 504.3,167.6 L 508.8,167.9 L 513.3,168.2 L 517.9,168.7 L 522.5,169.4 L 527.1,170.2 L 531.7,171.0 L 536.3,171.9 L 541.0,172.9 L 545.6,174.0 L 550.2,175.2 L 554.8,176.4 L 559.3,177.6 L 563.8,178.9 L 568.3,180.3 L 572.6,181.6 L 576.9,183.0 L 581.0,184.4 L 585.1,185.9 L 589.0,187.3 L 592.8,188.7 L 596.5,190.1 L 600.0,191.5 L 603.4,192.9 L 606.6,194.2 L 609.6,195.5 L 612.4,196.8 L 615.1,197.9 L 617.6,199.0 L 619.8,200.1 L 621.9,201.1 L 623.8,201.9 L 625.4,202.7 L 626.8,203.4 L 628.1,204.0 L 629.1,204.5 L 629.9,204.9 L 630.4,205.2 L 630.7,205.4 L 630.9,205.4 L 630.7,205.4 L 630.4,205.4 L 629.7,205.3 L 628.9,205.1 L 627.8,205.0 L 626.4,204.8 L 624.9,204.5 L 623.0,204.3 L 621.0,204.0 L 618.8,203.7 L 616.3,203.3 L 613.6,203.0 L 610.8,202.6 L 607.7,202.2 L 604.5,201.7 L 601.1,201.3 L 597.6,200.8 L 593.9,200.4 L 590.1,199.9 L 586.1,199.4 L 582.0,199.0 L 577.8,198.5 L 573.6,198.0 L 569.2,197.6 L 564.8,197.1 L 560.3,196.7 L 555.8,196.2 L 551.3,195.8 L 546.7,195.3 L 542.1,194.9 L 537.5,194.5 L 533.0,194.1 L 528.5,193.6 L 524.0,193.2 L 519.6,192.8 L 515.4,192.5 L 511.2,192.1 L 507.1,191.8 L 503.1,191.6 L 499.2,191.3 L 495.5,191.1 L 491.8,190.9 L 488.2,190.6 L 484.8,190.4 L 481.5,190.2 L 478.4,189.9 L 475.4,189.6 L 472.6,189.3 L 469.9,189.0 L 467.4,188.6 L 465.2,188.2 L 463.1,187.8 L 461.2,187.2 L 459.5,186.7 L 458.1,186.1 L 456.9,185.4 L 455.9,184.7 L 455.2,183.9 L 454.6,183.1 Z" fill="#94a3b8" stroke="#0f172a" stroke-width="1.7"/>
 <circle cx="418" cy="178" r="4.2" fill="#1d6fa5"/>
 <circle cx="418" cy="193" r="4.2" fill="#c25014"/>
-<text x="418" y="166" font-size="10.2" fill="#475569" text-anchor="middle">t₀ 同发</text>
+<text x="418" y="166" font-size="10.5" fill="#475569" text-anchor="middle">t₀ 同发</text>
 <circle cx="682" cy="213" r="5.0" fill="#1d6fa5" stroke="#fff" stroke-width="1.2"/>
 <circle cx="584" cy="207" r="5.0" fill="#c25014" stroke="#fff" stroke-width="1.2"/>
 <line x1="584" y1="207" x2="682" y2="213" stroke="#18794e" stroke-width="1.3" stroke-dasharray="3 3"/>
 <text x="678" y="201" font-size="10.5" fill="#1d6fa5" text-anchor="end" font-weight="700" class="halo">t₁ 上方早冲过尾缘！</text>
-<text x="578" y="225" font-size="10.3" fill="#c25014" text-anchor="middle" font-weight="600" class="halo">t₁ 下方还在半路</text>
+<text x="578" y="225" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="600" class="halo">t₁ 下方还在半路</text>
 <text x="530" y="146" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="halo">低压吸力区 (流速大, p上 &lt; p∞)</text>
 <line x1="532" y1="180" x2="532" y2="124" stroke="#18794e" stroke-width="2.6" marker-end="url(#arr-green)"/>
 <text x="540" y="130" font-size="11.2" fill="#18794e" text-anchor="start" font-weight="700" class="halo">升力 L</text>
 <line x1="706" y1="190" x2="706" y2="230" stroke="#c25014" stroke-width="2.0" marker-end="url(#arr-orange)"/>
-<text x="698" y="184" font-size="10.3" fill="#c25014" text-anchor="end" font-weight="700" class="halo">下洗 Δv_y</text>
+<text x="698" y="184" font-size="10.5" fill="#c25014" text-anchor="end" font-weight="700" class="halo">下洗 Δv_y</text>
 <rect x="394" y="240" width="332" height="104" rx="8" fill="#e7f6ee" stroke="#bbf7d0" stroke-width="1"/>
 <text x="406" y="260" font-size="11.2" fill="#18794e" text-anchor="start" font-weight="700">两种解释不是死对头，而是同一流场的两本账：</text>
 <text x="406" y="281" font-size="10.5" fill="#1e293b" text-anchor="start">• 压强账（伯努利）：上翼面低压吸起 + 下翼面高压托起；</text>

@@ -61,17 +61,17 @@
 <rect x="406" y="104" width="86" height="86" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
 <text x="449" y="138" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700">🐼 原图 x</text>
 <text x="449" y="158" font-size="11" fill="#1d6fa5" text-anchor="middle" font-weight="600">判为：熊猫</text>
-<text x="449" y="176" font-size="10.2" fill="#64748b" text-anchor="middle" class="mono">得分 −0.40</text>
+<text x="449" y="176" font-size="10.5" fill="#64748b" text-anchor="middle" class="mono">得分 −0.40</text>
 <text x="506" y="151" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">+</text>
 <rect x="520" y="104" width="92" height="86" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1" stroke-dasharray="3 2"/>
 <text x="566" y="136" font-size="11.8" fill="#c25014" text-anchor="middle" font-weight="700">微小噪声</text>
 <text x="566" y="155" font-size="10.5" fill="#1e293b" text-anchor="middle" class="mono">±0.02·sign∇</text>
-<text x="566" y="174" font-size="10.2" fill="#64748b" text-anchor="middle">肉眼完全透明</text>
+<text x="566" y="174" font-size="10.5" fill="#64748b" text-anchor="middle">肉眼完全透明</text>
 <text x="625" y="151" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">=</text>
 <rect x="638" y="104" width="86" height="86" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1.6"/>
 <text x="681" y="138" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700">🐼 新图 x&#x27;</text>
 <text x="681" y="158" font-size="11" fill="#c25014" text-anchor="middle" font-weight="700">误判长臂猿!</text>
-<text x="681" y="176" font-size="10.2" fill="#c25014" text-anchor="middle" class="mono">得分 +0.60</text>
+<text x="681" y="176" font-size="10.5" fill="#c25014" text-anchor="middle" class="mono">得分 +0.60</text>
 <rect x="406" y="204" width="318" height="108" rx="7" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
 <text x="418" y="224" font-size="11.2" fill="#0f172a" text-anchor="start" font-weight="700">高维累加账本（Goodfellow 等 2015 经典机理）：</text>
 <text x="418" y="244" font-size="10.8" fill="#1e293b" text-anchor="start">• 单个像素只改 0.02（人眼根本看不出任何区别）；</text>

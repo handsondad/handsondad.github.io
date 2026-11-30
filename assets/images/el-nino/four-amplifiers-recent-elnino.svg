@@ -49,7 +49,7 @@
 <rect x="212" y="128" width="64" height="54" rx="3" fill="#dc2626"/>
 <text x="244" y="122" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="700">破历史极值！</text>
 <text x="244" y="158" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">ENSO 振幅</text>
-<text x="244" y="197" font-size="10" fill="#ffffff" text-anchor="middle">全球底温抬升</text>
+<text x="244" y="197" font-size="10.5" fill="#ffffff" text-anchor="middle">全球底温抬升</text>
 <text x="244" y="215" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">2023–2026 年</text>
 <text x="42" y="242" font-size="11.5" fill="#1e293b" text-anchor="start">• 温室效应逾 90% 额外热量存入海洋（海洋热含量屡创新高）</text>
 <text x="42" y="261" font-size="11.5" fill="#1e293b" text-anchor="start">• 同样幅度的圣婴叠加在变暖底座上，使 2024 首破 +1.5°C 关口</text>
@@ -65,10 +65,10 @@
 <path d="M607,120 L607,202" fill="none" stroke="#dc2626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
 <text x="603" y="132" font-size="10.5" fill="#dc2626" text-anchor="end" font-weight="700">28 °C 深对流门槛</text>
 <path d="M436,197 Q555,195 607,178 Q645,142 692,124" fill="none" stroke="#1d6fa5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="442" y="214" font-size="10" fill="#64748b" text-anchor="start" class="mono">24°C</text>
-<text x="520" y="214" font-size="10" fill="#64748b" text-anchor="start" class="mono">26°C</text>
-<text x="607" y="214" font-size="10" fill="#dc2626" text-anchor="middle" font-weight="700" class="mono">28°C</text>
-<text x="684" y="214" font-size="10" fill="#dc2626" text-anchor="middle" class="mono">30°C</text>
+<text x="442" y="214" font-size="10.5" fill="#64748b" text-anchor="start" class="mono">24°C</text>
+<text x="520" y="214" font-size="10.5" fill="#64748b" text-anchor="start" class="mono">26°C</text>
+<text x="607" y="214" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700" class="mono">28°C</text>
+<text x="684" y="214" font-size="10.5" fill="#dc2626" text-anchor="middle" class="mono">30°C</text>
 <text x="652" y="172" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="halo">暴雨非线性暴增</text>
 <text x="406" y="242" font-size="11.5" fill="#1e293b" text-anchor="start">• 克劳修斯—克拉佩龙：每升 1°C 饱和水汽增约 6%–7%</text>
 <text x="406" y="261" font-size="11.5" fill="#1e293b" text-anchor="start">• 热带海温一旦跨过约 28°C 门槛，雷暴深对流像点火一样爆发</text>

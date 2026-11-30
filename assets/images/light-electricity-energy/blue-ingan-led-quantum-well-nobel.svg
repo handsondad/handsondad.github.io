@@ -39,52 +39,52 @@
 <path d="M 48,146 L 166,146 L 166,184 L 222,184 L 222,130 L 356,130" fill="none" stroke="#1d6fa5" stroke-width="2.6"/>
 <path d="M 48,256 L 166,256 L 166,242 L 222,242 L 222,268 L 356,268" fill="none" stroke="#0d9488" stroke-width="2.6"/>
 <rect x="166" y="184" width="56" height="58" fill="#eaf4fb" opacity="0.8"/>
-<text x="194" y="174" font-size="9.6" fill="#6d28d9" text-anchor="middle" font-weight="700">InGaN 量子阱</text>
+<text x="194" y="174" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="700">InGaN 量子阱</text>
 <circle cx="112" cy="138" r="7" fill="#1d6fa5"/>
 <text x="112" y="142" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">-</text>
 <line x1="124.0" y1="138.0" x2="184.0" y2="178.0" stroke="#1d6fa5" stroke-width="1.8" marker-end="url(#arr-blue)"/>
 <circle cx="282" cy="276" r="7" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
-<text x="282" y="280" font-size="10" fill="#dc2626" text-anchor="middle" font-weight="700">+</text>
+<text x="282" y="280" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">+</text>
 <line x1="270.0" y1="276.0" x2="204.0" y2="246.0" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-orange)"/>
 <circle cx="194" cy="192" r="5.5" fill="#1d6fa5"/>
 <line x1="194.0" y1="199.0" x2="194.0" y2="232.0" stroke="#6d28d9" stroke-width="2.4" marker-end="url(#arr-blue)"/>
 <circle cx="194" cy="236" r="5.5" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
 <path d="M 206,214 Q 230,198 254,214 T 302,214 L 332,214" fill="none" stroke="#2563eb" stroke-width="2.8" marker-end="url(#arr-blue)"/>
-<text x="274" y="198" font-size="10.2" fill="#1d4ed8" text-anchor="start" font-weight="700">450 nm 蓝光!</text>
-<text x="264" y="232" font-size="9.2" fill="#6d28d9" text-anchor="start" font-weight="700" class="mono">hν = ΔE_g ≈ 2.75 eV</text>
-<text x="96" y="128" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">n 型 GaN (富电子)</text>
-<text x="302" y="120" font-size="9.6" fill="#dc2626" text-anchor="middle" font-weight="700">p 型 GaN:Mg (富空穴)</text>
+<text x="274" y="198" font-size="10.5" fill="#1d4ed8" text-anchor="start" font-weight="700">450 nm 蓝光!</text>
+<text x="264" y="232" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="700" class="mono">hν = ΔE_g ≈ 2.75 eV</text>
+<text x="96" y="128" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">n 型 GaN (富电子)</text>
+<text x="302" y="120" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">p 型 GaN:Mg (富空穴)</text>
 <rect x="36" y="300" width="344" height="166" rx="7" fill="#f1f5f9" stroke="#475569" stroke-width="1"/>
-<text x="48" y="320" font-size="10.2" fill="#0f172a" text-anchor="start" font-weight="700">🏆 为什么赤崎勇、天野浩、中村修二能拿 2014 诺贝尔奖？</text>
-<text x="48" y="340" font-size="9.8" fill="#1e293b" text-anchor="start">• 发光二极管 (LED) 光子能量严格等于半导体禁带宽度 E_g：</text>
-<text x="48" y="358" font-size="9.8" fill="#1e293b" text-anchor="start">  发红光只需窄带隙 (~1.9 eV)，发蓝光却必须宽带隙【氮化镓 GaN】！</text>
-<text x="48" y="377" font-size="9.8" fill="#0f172a" text-anchor="start" font-weight="600">• 当年全球大厂纷纷放弃 GaN，唯独三人死磕攻克两座天险：</text>
-<text x="48" y="395" font-size="9.8" fill="#1d6fa5" text-anchor="start" font-weight="700">  ① 低温缓冲层在蓝宝石衬底长出无裂纹镜面 GaN 单晶；</text>
-<text x="48" y="413" font-size="9.8" fill="#1d6fa5" text-anchor="start" font-weight="700">  ② 破解氢钝化谜团（400°C 退火赶走氢原子），首次激活低阻 p 型</text>
-<text x="48" y="431" font-size="9.8" fill="#1e293b" text-anchor="start">     掺镁 GaN，并叠出 InGaN 双异质结量子阱，蓝光效率一飞冲天！</text>
-<text x="48" y="450" font-size="9.6" fill="#18794e" text-anchor="start" font-weight="700">  （无需烧钨丝、零水银，电能一步到位直接变高纯光子！）</text>
+<text x="48" y="320" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">🏆 为什么赤崎勇、天野浩、中村修二能拿 2014 诺贝尔奖？</text>
+<text x="48" y="340" font-size="10.5" fill="#1e293b" text-anchor="start">• 发光二极管 (LED) 光子能量严格等于半导体禁带宽度 E_g：</text>
+<text x="48" y="358" font-size="10.5" fill="#1e293b" text-anchor="start">  发红光只需窄带隙 (~1.9 eV)，发蓝光却必须宽带隙【氮化镓 GaN】！</text>
+<text x="48" y="377" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600">• 当年全球大厂纷纷放弃 GaN，唯独三人死磕攻克两座天险：</text>
+<text x="48" y="395" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">  ① 低温缓冲层在蓝宝石衬底长出无裂纹镜面 GaN 单晶；</text>
+<text x="48" y="413" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">  ② 破解氢钝化谜团（400°C 退火赶走氢原子），首次激活低阻 p 型</text>
+<text x="48" y="431" font-size="10.5" fill="#1e293b" text-anchor="start">     掺镁 GaN，并叠出 InGaN 双异质结量子阱，蓝光效率一飞冲天！</text>
+<text x="48" y="450" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">  （无需烧钨丝、零水银，电能一步到位直接变高纯光子！）</text>
 <rect x="412" y="68" width="328" height="412" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="428.0" y="82.0" width="296" height="22" rx="11.0" fill="#fffbeb" stroke="#d97706" stroke-width="1" stroke-opacity="0.35"/>
 <text x="576.0" y="97.0" font-size="10.6" fill="#d97706" text-anchor="middle" font-weight="600">蓝光芯片怎样变出温和白光？(蓝+黄混光术)</text>
 <polygon points="500,220 652,220 628,246 524,246" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/>
 <path d="M 508,220 A 68,62 0 0,1 644,220 Z" fill="#fef08a" stroke="#d97706" stroke-width="2.2"/>
 <rect x="558" y="222" width="36" height="14" rx="2" fill="#2563eb"/>
-<text x="576" y="232" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700" class="mono">InGaN</text>
-<text x="576" y="206" font-size="9.6" fill="#92400e" text-anchor="middle" font-weight="700">YAG:Ce 黄色荧光粉胶层</text>
+<text x="576" y="232" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700" class="mono">InGaN</text>
+<text x="576" y="206" font-size="10.5" fill="#92400e" text-anchor="middle" font-weight="700">YAG:Ce 黄色荧光粉胶层</text>
 <line x1="566.0" y1="218.0" x2="548.0" y2="142.0" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blue)"/>
 <line x1="586.0" y1="218.0" x2="604.0" y2="142.0" stroke="#d97706" stroke-width="2.6" marker-end="url(#arr-orange)"/>
-<text x="530" y="136" font-size="9.6" fill="#2563eb" text-anchor="middle" font-weight="700">透射蓝光</text>
-<text x="622" y="136" font-size="9.6" fill="#d97706" text-anchor="middle" font-weight="700">受激黄红宽谱光</text>
+<text x="530" y="136" font-size="10.5" fill="#2563eb" text-anchor="middle" font-weight="700">透射蓝光</text>
+<text x="622" y="136" font-size="10.5" fill="#d97706" text-anchor="middle" font-weight="700">受激黄红宽谱光</text>
 <text x="576" y="122" font-size="10.6" fill="#0f172a" text-anchor="middle" font-weight="700">人眼混合 = 纯净白光！</text>
 <rect x="428" y="262" width="296" height="204" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1"/>
-<text x="440" y="282" font-size="10.0" fill="#d97706" text-anchor="start" font-weight="700">💡 算一算为什么白光 LED 把斯托克斯损耗砍到了极致：</text>
-<text x="440" y="302" font-size="9.7" fill="#1e293b" text-anchor="start">• 荧光灯拿 4.89 eV 紫外线转 2.2 eV 黄绿光，每颗光子亏 55%；</text>
-<text x="440" y="320" font-size="9.6" fill="#1e293b" text-anchor="start">• 白光 LED 拿 2.75 eV 蓝光去激 YAG:Ce 荧光粉发 ~2.15 eV 黄光，</text>
-<text x="440" y="338" font-size="9.6" fill="#18794e" text-anchor="start" font-weight="700">  能量保留率高达 2.15 / 2.75 ≈ 78%（透射蓝光更 0 损耗）！</text>
-<text x="440" y="359" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="700">🎨 冷白光 vs 暖黄光 + 护眼高显色指数 (Ra &gt; 95)：</text>
-<text x="440" y="377" font-size="9.6" fill="#1e293b" text-anchor="start">• 荧光粉涂薄一点→蓝光多→6000 K 清醒冷白光；</text>
-<text x="440" y="394" font-size="9.6" fill="#1e293b" text-anchor="start">• 荧光粉加红色氮化物粉→压低蓝光峰→2700–3000 K 暖黄光，</text>
-<text x="440" y="411" font-size="9.6" fill="#0f172a" text-anchor="start" font-weight="600">  且全光谱连续饱满分毫不输日光！</text>
-<text x="440" y="431" font-size="9.6" fill="#18794e" text-anchor="start" font-weight="700">• 寿命高达 25,000–50,000 小时（每天亮 5 小时够用 15–27 年），</text>
-<text x="440" y="448" font-size="9.4" fill="#64748b" text-anchor="start">  唯一弱点跟磁铁一样怕闷热（灯罩散热差会加速驱动与光衰）！</text>
+<text x="440" y="282" font-size="10.5" fill="#d97706" text-anchor="start" font-weight="700">💡 算一算为什么白光 LED 把斯托克斯损耗砍到了极致：</text>
+<text x="440" y="302" font-size="10.5" fill="#1e293b" text-anchor="start">• 荧光灯拿 4.89 eV 紫外线转 2.2 eV 黄绿光，每颗光子亏 55%；</text>
+<text x="440" y="320" font-size="10.5" fill="#1e293b" text-anchor="start">• 白光 LED 拿 2.75 eV 蓝光去激 YAG:Ce 荧光粉发 ~2.15 eV 黄光，</text>
+<text x="440" y="338" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">  能量保留率高达 2.15 / 2.75 ≈ 78%（透射蓝光更 0 损耗）！</text>
+<text x="440" y="359" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">🎨 冷白光 vs 暖黄光 + 护眼高显色指数 (Ra &gt; 95)：</text>
+<text x="440" y="377" font-size="10.5" fill="#1e293b" text-anchor="start">• 荧光粉涂薄一点→蓝光多→6000 K 清醒冷白光；</text>
+<text x="440" y="394" font-size="10.5" fill="#1e293b" text-anchor="start">• 荧光粉加红色氮化物粉→压低蓝光峰→2700–3000 K 暖黄光，</text>
+<text x="440" y="411" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600">  且全光谱连续饱满分毫不输日光！</text>
+<text x="440" y="431" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">• 寿命高达 25,000–50,000 小时（每天亮 5 小时够用 15–27 年），</text>
+<text x="440" y="448" font-size="10.5" fill="#64748b" text-anchor="start">  唯一弱点跟磁铁一样怕闷热（灯罩散热差会加速驱动与光衰）！</text>
 </svg>

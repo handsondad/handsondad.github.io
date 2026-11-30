@@ -64,7 +64,7 @@
 <rect x="378" y="64" width="362" height="214" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="392.0" y="78.0" width="334" height="23" rx="11.5" fill="#fef1e8" stroke="#c25014" stroke-width="1" stroke-opacity="0.35"/>
 <text x="559.0" y="93.6" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="600">第 84 卷 (1878, p.242–258) · 维数崩塌风暴</text>
-<text x="392" y="118" font-size="12.0" fill="#0f172a" text-anchor="start" font-weight="700">康托尔致信戴德金：“我看到了，但我简直不敢相信！”</text>
+<text x="392" y="118" font-size="12" fill="#0f172a" text-anchor="start" font-weight="700">康托尔致信戴德金：“我看到了，但我简直不敢相信！”</text>
 <rect x="392" y="128" width="334" height="82" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
 <text x="404" y="149" font-size="11.6" fill="#1d6fa5" text-anchor="start" font-weight="700" class="mono">横坐标 x = 0 .</text>
 <text x="404" y="171" font-size="11.6" fill="#c25014" text-anchor="start" font-weight="700" class="mono">纵坐标 y = 0 .</text>
@@ -92,25 +92,25 @@
 <circle cx="78" cy="366" r="6.5" fill="#1d6fa5" stroke="#ffffff" stroke-width="2"/>
 <text x="78" y="344" font-size="11.2" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="mono">1826–1855</text>
 <text x="78" y="392" font-size="11.8" fill="#0f172a" text-anchor="middle" font-weight="700">克列尔</text>
-<text x="78" y="412" font-size="11.0" fill="#64748b" text-anchor="middle">亲编 52 卷</text>
+<text x="78" y="412" font-size="11" fill="#64748b" text-anchor="middle">亲编 52 卷</text>
 <circle cx="194" cy="366" r="6.5" fill="#0f766e" stroke="#ffffff" stroke-width="2"/>
 <text x="194" y="344" font-size="11.2" fill="#0f766e" text-anchor="middle" font-weight="700" class="mono">1856–1880</text>
 <text x="194" y="392" font-size="11.8" fill="#0f172a" text-anchor="middle" font-weight="700">博夏特</text>
-<text x="194" y="412" font-size="11.0" fill="#64748b" text-anchor="middle">严谨黄金期</text>
+<text x="194" y="412" font-size="11" fill="#64748b" text-anchor="middle">严谨黄金期</text>
 <circle cx="310" cy="366" r="6.5" fill="#6d28d9" stroke="#ffffff" stroke-width="2"/>
 <text x="310" y="344" font-size="11.2" fill="#6d28d9" text-anchor="middle" font-weight="700" class="mono">1881–1892</text>
 <text x="310" y="392" font-size="11.8" fill="#0f172a" text-anchor="middle" font-weight="700">克罗内克/魏氏</text>
-<text x="310" y="412" font-size="11.0" fill="#64748b" text-anchor="middle">柏林双雄执掌</text>
+<text x="310" y="412" font-size="11" fill="#64748b" text-anchor="middle">柏林双雄执掌</text>
 <circle cx="426" cy="366" r="6.5" fill="#b45309" stroke="#ffffff" stroke-width="2"/>
 <text x="426" y="344" font-size="11.2" fill="#b45309" text-anchor="middle" font-weight="700" class="mono">1892–1936</text>
 <text x="426" y="392" font-size="11.8" fill="#0f172a" text-anchor="middle" font-weight="700">富克斯→亨泽尔</text>
-<text x="426" y="412" font-size="11.0" fill="#64748b" text-anchor="middle">p 进数时代</text>
+<text x="426" y="412" font-size="11" fill="#64748b" text-anchor="middle">p 进数时代</text>
 <circle cx="542" cy="366" r="6.5" fill="#c25014" stroke="#ffffff" stroke-width="2"/>
 <text x="542" y="344" font-size="11.2" fill="#c25014" text-anchor="middle" font-weight="700" class="mono">1929–1979</text>
 <text x="542" y="392" font-size="11.8" fill="#0f172a" text-anchor="middle" font-weight="700">哈塞执编50年</text>
-<text x="542" y="412" font-size="11.0" fill="#64748b" text-anchor="middle">渡过二战浩劫</text>
+<text x="542" y="412" font-size="11" fill="#64748b" text-anchor="middle">渡过二战浩劫</text>
 <circle cx="658" cy="366" r="6.5" fill="#18794e" stroke="#ffffff" stroke-width="2"/>
 <text x="658" y="344" font-size="11.2" fill="#18794e" text-anchor="middle" font-weight="700" class="mono">1980–2026</text>
 <text x="658" y="392" font-size="11.8" fill="#0f172a" text-anchor="middle" font-weight="700">国际编委会</text>
-<text x="658" y="412" font-size="11.0" fill="#64748b" text-anchor="middle">满 200 周年!</text>
+<text x="658" y="412" font-size="11" fill="#64748b" text-anchor="middle">满 200 周年!</text>
 </svg>

@@ -87,7 +87,7 @@
 <circle cx="86" cy="206" r="6.5" fill="#1d6fa5"/>
 <text x="86" y="244" font-size="11.2" fill="#1d6fa5" text-anchor="middle" font-weight="700">恒星真位置 S</text>
 <path d="M 86,206 Q 378,154 662,206" fill="none" stroke="#c25014" stroke-width="3" class="anim-ray" marker-end="url(#arr-o)"/>
-<text x="245" y="166" font-size="11.0" fill="#c25014" text-anchor="middle" font-weight="700" class="halo">① 真实星光在太阳引力下向内弯折 α</text>
+<text x="245" y="166" font-size="11" fill="#c25014" text-anchor="middle" font-weight="700" class="halo">① 真实星光在太阳引力下向内弯折 α</text>
 <line x1="662" y1="206" x2="94" y2="134" stroke="#6d28d9" stroke-width="2.2" stroke-dasharray="6,4" class="anim-sight" marker-end="url(#arr-p)"/>
 <circle cx="86" cy="134" r="6.5" fill="#f3e8ff" stroke="#6d28d9" stroke-width="2.2" class="anim-sight"/>
 <text x="150" y="125" font-size="11.5" fill="#6d28d9" text-anchor="start" font-weight="700" class="halo">日食拍到的视位置 S′（向外推开 α！）</text>
@@ -136,9 +136,9 @@
 <text x="442" y="335" font-size="12.4" fill="#0f172a" text-anchor="start" font-weight="700">1.75 角秒到底有多小？苛刻到极致的精度</text>
 <text x="422" y="355" font-size="10.8" fill="#64748b" text-anchor="start">1 度 = 60 角分 = 3,600 角秒 → 1.75″ ≈ 0.000486°</text>
 <rect x="420" y="372" width="300" height="60" rx="8" fill="#fef1e8" stroke="#fdba74" stroke-width="1"/>
-<text x="570" y="395" font-size="12.0" fill="#c25014" text-anchor="middle" font-weight="700">一枚直径 25 mm 的 1 元硬币</text>
+<text x="570" y="395" font-size="12" fill="#c25014" text-anchor="middle" font-weight="700">一枚直径 25 mm 的 1 元硬币</text>
 <text x="570" y="417" font-size="11.2" fill="#0f172a" text-anchor="middle" font-weight="700">放到 2.95 公里（近 6 里地）外张开的视角！</text>
 <rect x="420" y="444" width="300" height="58" rx="8" fill="#eaf4fb" stroke="#93c5fd" stroke-width="1"/>
-<text x="570" y="466" font-size="11.0" fill="#1d6fa5" text-anchor="middle" font-weight="700">在索布拉尔 5.8 米长焦望远镜底片上：</text>
+<text x="570" y="466" font-size="11" fill="#1d6fa5" text-anchor="middle" font-weight="700">在索布拉尔 5.8 米长焦望远镜底片上：</text>
 <text x="570" y="487" font-size="10.6" fill="#0f172a" text-anchor="middle">2 倍太阳半径处星点仅挪动 0.025 mm（1/3 根头发丝）</text>
 </svg>

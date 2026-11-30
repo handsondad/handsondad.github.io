@@ -94,9 +94,9 @@
 <text x="169.3" y="152.6" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="600" class="halo">图像 A（侧脸）</text>
 <text x="169.3" y="290.4" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="600" class="halo">图像 B（正脸）</text>
 <text x="153.3" y="213.0" font-size="10.8" fill="#c25014" text-anchor="end" font-weight="700" class="halo">欧氏捷径</text>
-<text x="153.3" y="229.0" font-size="10.2" fill="#c25014" text-anchor="end" class="halo">（穿雪花区）</text>
+<text x="153.3" y="229.0" font-size="10.5" fill="#c25014" text-anchor="end" class="halo">（穿雪花区）</text>
 <text x="272.0" y="214.0" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="700" class="halo">流形测地路径</text>
-<text x="272.0" y="230.0" font-size="10.2" fill="#18794e" text-anchor="start" class="halo">（沿姿态渐变）</text>
+<text x="272.0" y="230.0" font-size="10.5" fill="#18794e" text-anchor="start" class="halo">（沿姿态渐变）</text>
 <text x="36" y="322" font-size="10.8" fill="#64748b" text-anchor="start">截面示意：真实数据像素高度耦合，局部内在维度 k ≪ D</text>
 <text x="36" y="338" font-size="10.8" fill="#64748b" text-anchor="start">直接对原始像素算直线均值，只会得到模糊重影而非新侧脸</text>
 <rect x="388" y="64" width="352" height="286" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>

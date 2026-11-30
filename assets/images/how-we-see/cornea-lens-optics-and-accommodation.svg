@@ -50,7 +50,7 @@
 <text x="194.0" y="154.0" font-size="10.8" fill="#1d6fa5" text-anchor="middle" font-weight="700">角膜 (~43 D)</text>
 <text x="240.0" y="246.0" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="600">晶状体 (~15–20 D)</text>
 <text x="354.0" y="130.0" font-size="10.8" fill="#b91c1c" text-anchor="middle" font-weight="700">视网膜倒像</text>
-<text x="92" y="128" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="700">空气 n=1.000 → 角膜 n≈1.376</text>
+<text x="92" y="128" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">空气 n=1.000 → 角膜 n≈1.376</text>
 <rect x="34" y="304" width="402" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
 <text x="46" y="326" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">为什么薄薄一层角膜反而是折光主力？</text>
 <text x="46" y="347" font-size="11" fill="#0f172a" text-anchor="start" font-weight="600">• 折射强弱取决于界面两侧的折射率差 Δn：</text>

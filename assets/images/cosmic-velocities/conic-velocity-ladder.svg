@@ -82,5 +82,5 @@
 <text x="494.8" y="241.1" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="600" class="halo">v₁ = 7.91 圆轨：E = −31.2（半井深）</text>
 <text x="536" y="314" font-size="10.6" fill="#1d6fa5" text-anchor="start" font-weight="600" class="halo">地表井底 U(R_E) = −62.5 MJ/kg</text>
 <rect x="412" y="336" width="312" height="36" rx="6" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
-<text x="568" y="358" font-size="11.0" fill="#c25014" text-anchor="middle" font-weight="700">圆轨动能 31.2 抵消半口井；逃逸需 62.5 ⇒ v₂ = √2 v₁</text>
+<text x="568" y="358" font-size="11" fill="#c25014" text-anchor="middle" font-weight="700">圆轨动能 31.2 抵消半口井；逃逸需 62.5 ⇒ v₂ = √2 v₁</text>
 </svg>

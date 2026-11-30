@@ -36,29 +36,29 @@
 <rect x="20" y="62" width="360" height="252" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <text x="36" y="85" font-size="12.4" fill="#0f172a" text-anchor="start" font-weight="700">① 核聚变天平：1000 克氢变成 992.9 克氦</text>
 <rect x="36" y="102" width="146" height="74" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
-<text x="109" y="124" font-size="11.0" fill="#1d6fa5" text-anchor="middle" font-weight="700">反应前：4 个氢原子</text>
+<text x="109" y="124" font-size="11" fill="#1d6fa5" text-anchor="middle" font-weight="700">反应前：4 个氢原子</text>
 <text x="109" y="145" font-size="10.8" fill="#1e293b" text-anchor="middle" class="mono">4 × 1.0078 u</text>
 <text x="109" y="164" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="700" class="mono">= 4.0313 u</text>
 <line x1="186" y1="139" x2="212" y2="139" stroke="#c25014" stroke-width="1.8" marker-end="url(#arr-orange)"/>
 <rect x="218" y="102" width="146" height="74" rx="8" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
-<text x="291" y="124" font-size="11.0" fill="#18794e" text-anchor="middle" font-weight="700">反应后：1 个氦-4</text>
+<text x="291" y="124" font-size="11" fill="#18794e" text-anchor="middle" font-weight="700">反应后：1 个氦-4</text>
 <text x="291" y="145" font-size="10.6" fill="#1e293b" text-anchor="middle">实测质量仅</text>
 <text x="291" y="164" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="700" class="mono">= 4.0026 u</text>
 <rect x="36" y="190" width="328" height="108" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
 <text x="48" y="212" font-size="11.2" fill="#c25014" text-anchor="start" font-weight="700">亏损质量 Δm = 0.0287 u（占原质量 0.71%）</text>
 <text x="48" y="234" font-size="10.6" fill="#1e293b" text-anchor="start">• 按 E = Δmc² 换算：单次净释放约 26.73 MeV</text>
 <text x="48" y="254" font-size="10.6" fill="#1e293b" text-anchor="start">• 整颗太阳每秒“烧掉”约 426 万吨质量化作辐射！</text>
-<text x="48" y="274" font-size="10.4" fill="#64748b" text-anchor="start">• 但太阳总重 2×10²⁷ 吨，烧百亿年也只耗万分之七体重</text>
+<text x="48" y="274" font-size="10.5" fill="#64748b" text-anchor="start">• 但太阳总重 2×10²⁷ 吨，烧百亿年也只耗万分之七体重</text>
 <rect x="392" y="62" width="348" height="252" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <text x="408" y="85" font-size="12.4" fill="#0f172a" text-anchor="start" font-weight="700">② 恒星“自动恒温器”：为什么温和烧 100 亿年？</text>
 <rect x="408" y="102" width="316" height="62" rx="8" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
 <text x="566" y="123" font-size="11.2" fill="#0f172a" text-anchor="middle" font-weight="700">流体静力平衡：两股巨力时刻顶牛</text>
 <text x="566" y="145" font-size="10.6" fill="#1d6fa5" text-anchor="middle" font-weight="600">向内万有引力挤压  ⇄  向外高温等离子体热压力托举</text>
 <rect x="408" y="178" width="316" height="28" rx="6" fill="#ffffff" stroke="#c25014" stroke-width="1"/>
-<text x="420" y="196" font-size="10.4" fill="#c25014" text-anchor="start" font-weight="600">假如聚变稍微变快一点 → 核心多产热、向外膨胀</text>
+<text x="420" y="196" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="600">假如聚变稍微变快一点 → 核心多产热、向外膨胀</text>
 <rect x="408" y="214" width="316" height="28" rx="6" fill="#ffffff" stroke="#18794e" stroke-width="1"/>
-<text x="420" y="232" font-size="10.4" fill="#18794e" text-anchor="start" font-weight="600">核心一膨胀 → 密度与温度自动下降，聚变立刻减速！</text>
+<text x="420" y="232" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="600">核心一膨胀 → 密度与温度自动下降，聚变立刻减速！</text>
 <rect x="408" y="250" width="316" height="28" rx="6" fill="#ffffff" stroke="#1d6fa5" stroke-width="1"/>
-<text x="420" y="268" font-size="10.4" fill="#1d6fa5" text-anchor="start" font-weight="600">反之若聚变变慢 → 引力略微压紧核心 → 升温恢复输出</text>
-<text x="408" y="298" font-size="10.4" fill="#64748b" text-anchor="start">加上第一步弱相互作用极慢，太阳成了最稳的核聚变炉。</text>
+<text x="420" y="268" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="600">反之若聚变变慢 → 引力略微压紧核心 → 升温恢复输出</text>
+<text x="408" y="298" font-size="10.5" fill="#64748b" text-anchor="start">加上第一步弱相互作用极慢，太阳成了最稳的核聚变炉。</text>
 </svg>

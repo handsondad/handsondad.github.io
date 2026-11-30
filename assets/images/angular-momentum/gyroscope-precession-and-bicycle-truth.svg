@@ -43,20 +43,20 @@
 <line x1="186" y1="256" x2="258" y2="134" stroke="#1d6fa5" stroke-width="2.8" marker-end="url(#arr-blue)"/>
 <g transform="translate(216,204) rotate(30)"><ellipse cx="0" cy="0" rx="34" ry="11" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="2"/></g>
 <line x1="216" y1="204" x2="216" y2="254" stroke="#c25014" stroke-width="2" marker-end="url(#arr-orange)"/>
-<text x="224" y="248" font-size="10.2" fill="#c25014" text-anchor="start" font-weight="700">重力 Mg</text>
+<text x="224" y="248" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">重力 Mg</text>
 <line x1="254" y1="140" x2="214" y2="128" stroke="#18794e" stroke-width="2.4" marker-end="url(#arr-green)"/>
 <text x="268" y="160" font-size="10.6" fill="#1d6fa5" text-anchor="start" font-weight="700">自转角动量 L</text>
 <text x="196" y="124" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700" class="halo">ΔL = τΔt 垂直于 L → 推着轴尖水平绕圈！</text>
-<text x="102" y="182" font-size="10.2" fill="#64748b" text-anchor="middle">若不转(L=0)</text>
-<text x="102" y="198" font-size="10.2" fill="#c25014" text-anchor="middle" font-weight="700">直接砸倒！</text>
+<text x="102" y="182" font-size="10.5" fill="#64748b" text-anchor="middle">若不转(L=0)</text>
+<text x="102" y="198" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">直接砸倒！</text>
 <rect x="458" y="108" width="262" height="174" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
 <text x="474" y="132" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">进动快慢公式：Ω_P = r M g / (I ω)</text>
 <text x="474" y="156" font-size="10.6" fill="#1e293b" text-anchor="start">• 重力力矩 τ = r × Mg 始终处于水平面，</text>
 <text x="474" y="176" font-size="10.6" fill="#1e293b" text-anchor="start">  与倾斜的 L 永远成 90° 正交；</text>
 <text x="474" y="198" font-size="10.6" fill="#0f172a" text-anchor="start" font-weight="700">• 反直觉推论：陀螺自转 ω 越快，分母越</text>
 <text x="474" y="218" font-size="10.6" fill="#0f172a" text-anchor="start" font-weight="700">  大，水平兜圈进动 Ω_P 反而越慢越稳！</text>
-<text x="474" y="242" font-size="10.4" fill="#64748b" text-anchor="start">• 地球本身也是大陀螺：太阳与月球拉扯赤</text>
-<text x="474" y="260" font-size="10.4" fill="#64748b" text-anchor="start">  道隆起，使地轴每 2.58 万年进动一圈！</text>
+<text x="474" y="242" font-size="10.5" fill="#64748b" text-anchor="start">• 地球本身也是大陀螺：太阳与月球拉扯赤</text>
+<text x="474" y="260" font-size="10.5" fill="#64748b" text-anchor="start">  道隆起，使地轴每 2.58 万年进动一圈！</text>
 <rect x="24" y="312" width="712" height="204" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <circle cx="44" cy="336" r="10.5" fill="#e7f6ee" stroke="#18794e" stroke-width="1.2"/>
 <text x="44" y="340" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">2</text>

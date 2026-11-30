@@ -42,13 +42,13 @@
 <line x1="152.0" y1="139.0" x2="170.0" y2="206.0" stroke="#c25014" stroke-width="1.2" stroke-dasharray="3 2"/>
 <path d="M 52.00,208.00 L 52.80,204.73 L 53.70,201.56 L 54.68,198.50 L 55.76,195.54 L 56.93,192.69 L 58.18,189.95 L 59.52,187.31 L 60.93,184.78 L 62.41,182.36 L 63.97,180.03 L 65.60,177.82 L 67.29,175.71 L 69.04,173.70 L 70.86,171.80 L 72.73,170.01 L 74.66,168.31 L 76.63,166.72 L 78.66,165.24 L 80.72,163.86 L 82.83,162.58 L 84.98,161.41 L 87.16,160.33 L 89.38,159.37 L 91.62,158.50 L 93.89,157.74 L 96.18,157.08 L 98.50,156.52 L 100.83,156.06 L 103.17,155.71 L 105.52,155.45 L 107.88,155.30 L 110.25,155.25 L 112.62,155.30 L 114.98,155.45 L 117.34,155.70 L 119.70,156.06 L 122.04,156.51 L 124.37,157.06 L 126.68,157.72 L 128.97,158.47 L 131.24,159.32 L 133.48,160.27 L 135.70,161.32 L 137.88,162.47 L 140.02,163.72 L 142.13,165.07 L 144.20,166.52 L 146.22,168.06 L 148.19,169.71 L 150.12,171.45 L 151.98,173.28 L 153.80,175.22 L 155.55,177.25 L 157.24,179.39 L 158.86,181.61 L 160.42,183.94 L 161.90,186.36 L 163.31,188.88 L 164.64,191.49 L 165.88,194.20 L 167.05,197.01 L 168.12,199.91 L 169.11,202.91 L 170.00,206.00" fill="none" stroke="#1d6fa5" stroke-width="3.2" stroke-linecap="round"/>
 <circle cx="52.0" cy="208.0" r="3.5" fill="#ffffff" stroke="#c25014" stroke-width="1.6"/>
-<text x="52.0" y="222.0" font-size="10.2" fill="#c25014" text-anchor="middle" font-weight="700" class="mono">P0</text>
+<text x="52.0" y="222.0" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700" class="mono">P0</text>
 <circle cx="68.0" cy="137.0" r="3.5" fill="#ffffff" stroke="#c25014" stroke-width="1.6"/>
-<text x="68.0" y="131.0" font-size="10.2" fill="#c25014" text-anchor="middle" font-weight="700" class="mono">P1</text>
+<text x="68.0" y="131.0" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700" class="mono">P1</text>
 <circle cx="152.0" cy="139.0" r="3.5" fill="#ffffff" stroke="#c25014" stroke-width="1.6"/>
-<text x="152.0" y="133.0" font-size="10.2" fill="#c25014" text-anchor="middle" font-weight="700" class="mono">P2</text>
+<text x="152.0" y="133.0" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700" class="mono">P2</text>
 <circle cx="170.0" cy="206.0" r="3.5" fill="#ffffff" stroke="#c25014" stroke-width="1.6"/>
-<text x="170.0" y="220.0" font-size="10.2" fill="#c25014" text-anchor="middle" font-weight="700" class="mono">P3</text>
+<text x="170.0" y="220.0" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700" class="mono">P3</text>
 <text x="110" y="241" font-size="10.6" fill="#18794e" text-anchor="middle" font-weight="600">放大 800%：实时重算光滑边界</text>
 <rect x="202" y="102" width="162" height="146" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
 <text x="283" y="119" font-size="11.8" fill="#c25014" text-anchor="middle" font-weight="700">位图光栅 (存固定像素格)</text>
@@ -219,7 +219,7 @@
 <rect x="626.8" y="308" width="30.4" height="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.7"/>
 <rect x="657.2" y="308" width="30.4" height="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.7"/>
 <rect x="687.6" y="308" width="30.4" height="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.7"/>
-<text x="672.4" y="322" font-size="10.2" fill="#dc2626" text-anchor="middle" font-weight="700">255 死白截断!</text>
+<text x="672.4" y="322" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">255 死白截断!</text>
 <text x="414" y="350" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="600">14-bit RAW（每通道 2¹⁴ = 16,384 级，精细度高 64 倍）：</text>
 <rect x="414.0" y="358" width="9.9" height="20" fill="#18222e"/>
 <rect x="423.5" y="358" width="9.9" height="20" fill="#1f2935"/>
@@ -254,7 +254,7 @@
 <rect x="699.0" y="358" width="9.9" height="20" fill="#eaf4ff"/>
 <rect x="708.5" y="358" width="9.9" height="20" fill="#f2fcff"/>
 <rect x="414" y="358" width="304" height="20" fill="none" stroke="#94a3b8" stroke-width="0.8"/>
-<text x="666.3" y="372" font-size="10.2" fill="#0f172a" text-anchor="middle" font-weight="700" class="halo">云层层次完整保留</text>
+<text x="666.3" y="372" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700" class="halo">云层层次完整保留</text>
 <text x="414" y="398" font-size="10.8" fill="#1e293b" text-anchor="start">• 印刷归档 TIFF 支持 16-bit 多图层；网页图标 ICO 单文件</text>
 <text x="414" y="416" font-size="10.8" fill="#1e293b" text-anchor="start">  打包 16×16 / 32×32 / 256×256 多尺寸，小字号绝不发糊。</text>
 </svg>

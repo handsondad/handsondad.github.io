@@ -58,14 +58,14 @@
 <line x1="156.0" y1="202.0" x2="116.0" y2="202.0" stroke="#c25014" stroke-width="1.6" marker-end="url(#arr-orange)"/>
 <line x1="236.0" y1="202.0" x2="276.0" y2="202.0" stroke="#c25014" stroke-width="1.6" marker-end="url(#arr-orange)"/>
 <text x="196" y="222.0" font-size="11.2" fill="#c25014" text-anchor="middle" font-weight="700" class="halo">横向钻蚀掏空！</text>
-<text x="196" y="272" font-size="11.0" fill="#475569" text-anchor="middle" font-weight="600">硅晶圆衬底 (Si)</text>
+<text x="196" y="272" font-size="11" fill="#475569" text-anchor="middle" font-weight="600">硅晶圆衬底 (Si)</text>
 <text x="36" y="322" font-size="11.3" fill="#0f172a" text-anchor="start" font-weight="600">向下腐蚀 50 nm，两侧也会同步掏空约 50 nm</text>
 <text x="36" y="344" font-size="11.3" fill="#64748b" text-anchor="start">掩模悬空坍塌，根本刻不出几纳米宽的深沟槽</text>
 <rect x="388" y="62" width="352" height="298" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <text x="404" y="84" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="600">② 等离子体反应离子刻蚀（RIE 垂直精雕）</text>
 <rect x="404" y="96" width="320" height="204" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
 <rect x="405" y="97" width="318" height="37" rx="6" fill="#f3e8ff"/>
-<text x="416" y="114" font-size="10.3" fill="#6d28d9" text-anchor="start" font-weight="600">13.56 MHz 射频等离子体区（正离子 ⊕ + 活性自由基 F*）</text>
+<text x="416" y="114" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="600">13.56 MHz 射频等离子体区（正离子 ⊕ + 活性自由基 F*）</text>
 <circle cx="442.0" cy="125.0" r="4.8" fill="#fef1e8" stroke="#c25014" stroke-width="1.3"/>
 <line x1="439.7" y1="125.0" x2="444.3" y2="125.0" stroke="#c25014" stroke-width="1.5" stroke-linecap="round"/>
 <line x1="442.0" y1="122.7" x2="442.0" y2="127.3" stroke="#c25014" stroke-width="1.5" stroke-linecap="round"/>
@@ -88,7 +88,7 @@
 <line x1="692.2" y1="125.0" x2="695.8" y2="125.0" stroke="#1d6fa5" stroke-width="1.5" stroke-linecap="round"/>
 <rect x="405" y="134" width="318" height="50" fill="#eff6ff"/>
 <text x="414" y="150" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">鞘层垂直强电场 E ↓</text>
-<text x="714" y="150" font-size="10.3" fill="#1d6fa5" text-anchor="end" font-weight="600">晶圆台带负偏压</text>
+<text x="714" y="150" font-size="10.5" fill="#1d6fa5" text-anchor="end" font-weight="600">晶圆台带负偏压</text>
 <line x1="542.0" y1="138" x2="542.0" y2="242.0" stroke="#1d6fa5" stroke-width="1.7" marker-end="url(#arr-blue)"/>
 <circle cx="542.0" cy="148.0" r="5.2" fill="#fef1e8" stroke="#c25014" stroke-width="1.3"/>
 <line x1="539.5" y1="148.0" x2="544.5" y2="148.0" stroke="#c25014" stroke-width="1.5" stroke-linecap="round"/>
@@ -112,7 +112,7 @@
 <rect x="612.0" y="206.0" width="98" height="20" rx="10.0" fill="#e7f6ee" stroke="#18794e" stroke-width="1" stroke-opacity="0.35"/>
 <text x="661.0" y="219.6" font-size="10.8" fill="#18794e" text-anchor="middle" font-weight="600">90° 垂直侧壁</text>
 <text x="661" y="242" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="600">3–5 nm 先进制程</text>
-<text x="564" y="274" font-size="11.0" fill="#475569" text-anchor="middle" font-weight="600">硅晶圆衬底 (Si)</text>
+<text x="564" y="274" font-size="11" fill="#475569" text-anchor="middle" font-weight="600">硅晶圆衬底 (Si)</text>
 <text x="404" y="322" font-size="11.3" fill="#0f172a" text-anchor="start" font-weight="600">鞘层电场给正离子精准定向，只打沟底不啃侧壁</text>
 <text x="404" y="344" font-size="11.3" fill="#64748b" text-anchor="start">配合挥发性化学反应，雕出手机里的百亿晶体管</text>
 </svg>

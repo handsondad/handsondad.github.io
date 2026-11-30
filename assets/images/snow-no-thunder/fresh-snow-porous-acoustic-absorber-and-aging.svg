@@ -52,11 +52,11 @@
 <line x1="68.0" y1="262.0" x2="124.0" y2="286.0" stroke="#93c5fd" stroke-width="2.2"/>
 <line x1="122.0" y1="260.0" x2="100.0" y2="298.0" stroke="#93c5fd" stroke-width="2.2"/>
 <path d="M 136 198 C 152 220 122 238 150 256 C 172 272 148 292 174 302" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-dasharray="4 2"/>
-<text x="260" y="236" font-size="11.0" fill="#0f766e" text-anchor="middle" font-weight="700">孔隙率 φ ≈ 89%~93%！</text>
+<text x="260" y="236" font-size="11" fill="#0f766e" text-anchor="middle" font-weight="700">孔隙率 φ ≈ 89%~93%！</text>
 <text x="260" y="258" font-size="10.5" fill="#1e293b" text-anchor="middle">0.08 mm 冰针迷宫黏滞摩擦</text>
 <text x="260" y="280" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">声波 → 耗散为微弱热能</text>
 <rect x="34" y="338" width="324" height="138" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.1"/>
-<text x="46" y="360" font-size="11.0" fill="#0f766e" text-anchor="start" font-weight="700">美国陆军寒区实验室（CRREL μCT 扫描与外场实测）：</text>
+<text x="46" y="360" font-size="11" fill="#0f766e" text-anchor="start" font-weight="700">美国陆军寒区实验室（CRREL μCT 扫描与外场实测）：</text>
 <text x="46" y="384" font-size="10.8" fill="#1e293b" text-anchor="start">• 刚落新雪超 90% 体积全是彼此连通的微米级空气通道，</text>
 <text x="46" y="406" font-size="10.8" fill="#1e293b" text-anchor="start">  比表面积达 64 mm⁻¹（每 cm³ 藏着 640 cm² 摩擦壁）；</text>
 <text x="46" y="428" font-size="10.8" fill="#1e293b" text-anchor="start">• 地面铺 25 cm 新雪后，声幅按距离 -1.6 次方陡降（夏地</text>
@@ -81,21 +81,21 @@
 <text x="444" y="142.0" font-size="10.5" fill="#64748b" text-anchor="end">1.0</text>
 <text x="412" y="128" font-size="10.8" fill="#64748b" text-anchor="start">吸声系数 α（1.0=全吸）</text>
 <line x1="452.0" y1="316.0" x2="452.0" y2="320.0" stroke="#0f172a" stroke-width="1.1"/>
-<text x="452.0" y="334" font-size="10.2" fill="#1e293b" text-anchor="middle">125Hz</text>
+<text x="452.0" y="334" font-size="10.5" fill="#1e293b" text-anchor="middle">125Hz</text>
 <line x1="516.0" y1="316.0" x2="516.0" y2="320.0" stroke="#0f172a" stroke-width="1.1"/>
-<text x="516.0" y="334" font-size="10.2" fill="#1e293b" text-anchor="middle">250</text>
+<text x="516.0" y="334" font-size="10.5" fill="#1e293b" text-anchor="middle">250</text>
 <line x1="580.0" y1="316.0" x2="580.0" y2="320.0" stroke="#0f172a" stroke-width="1.1"/>
-<text x="580.0" y="334" font-size="10.2" fill="#1e293b" text-anchor="middle">500</text>
+<text x="580.0" y="334" font-size="10.5" fill="#1e293b" text-anchor="middle">500</text>
 <line x1="644.0" y1="316.0" x2="644.0" y2="320.0" stroke="#0f172a" stroke-width="1.1"/>
-<text x="644.0" y="334" font-size="10.2" fill="#1e293b" text-anchor="middle">1kHz</text>
+<text x="644.0" y="334" font-size="10.5" fill="#1e293b" text-anchor="middle">1kHz</text>
 <line x1="708.0" y1="316.0" x2="708.0" y2="320.0" stroke="#0f172a" stroke-width="1.1"/>
-<text x="708.0" y="334" font-size="10.2" fill="#1e293b" text-anchor="middle">2~4kHz</text>
+<text x="708.0" y="334" font-size="10.5" fill="#1e293b" text-anchor="middle">2~4kHz</text>
 <polyline points="452.0,284.0 516.0,248.4 580.0,195.0 644.0,164.7 708.0,155.8" fill="none" stroke="#0f766e" stroke-width="2.5"/>
-<text x="704" y="148.8" font-size="10.2" fill="#0f766e" text-anchor="end" font-weight="700">刚落蓬松新雪 (φ≈90%, α≈0.7~0.9)</text>
+<text x="704" y="148.8" font-size="10.5" fill="#0f766e" text-anchor="end" font-weight="700">刚落蓬松新雪 (φ≈90%, α≈0.7~0.9)</text>
 <polyline points="452.0,298.2 516.0,276.8 580.0,248.4 644.0,228.8 708.0,219.9" fill="none" stroke="#1d6fa5" stroke-width="2.5" stroke-dasharray="5 3"/>
-<text x="704" y="212.9" font-size="10.2" fill="#1d6fa5" text-anchor="end" font-weight="700">烧结压实陈雪 (φ≈70%)</text>
+<text x="704" y="212.9" font-size="10.5" fill="#1d6fa5" text-anchor="end" font-weight="700">烧结压实陈雪 (φ≈70%)</text>
 <polyline points="452.0,310.7 516.0,308.9 580.0,307.1 644.0,305.3 708.0,303.5" fill="none" stroke="#dc2626" stroke-width="2.5"/>
-<text x="704" y="293.8" font-size="10.2" fill="#dc2626" text-anchor="end" font-weight="700">融冻硬冰壳 / 水泥地 (α&lt;0.08 全反射)</text>
+<text x="704" y="293.8" font-size="10.5" fill="#dc2626" text-anchor="end" font-weight="700">融冻硬冰壳 / 水泥地 (α&lt;0.08 全反射)</text>
 <rect x="402" y="354" width="324" height="122" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.1"/>
 <text x="414" y="376" font-size="11.2" fill="#1d6fa5" text-anchor="start" font-weight="700">为什么下雪第一晚万籁俱寂，两天后又变吵了？</text>
 <text x="414" y="400" font-size="10.8" fill="#1e293b" text-anchor="start">• 初雪夜：5~10 cm 新雪对人耳最敏感的 500~4000 Hz 噪</text>

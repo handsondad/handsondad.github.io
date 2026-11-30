@@ -51,7 +51,7 @@
 <circle cx="198" cy="206" r="74" fill="#fef3c7" opacity="0.65"/>
 <circle cx="198" cy="206" r="48" fill="#fde68a" opacity="0.75"/>
 <circle cx="198" cy="206" r="18" fill="#c25014"/>
-<text x="198" y="210" font-size="11.0" fill="#ffffff" text-anchor="middle" font-weight="700">幼脑</text>
+<text x="198" y="210" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">幼脑</text>
 <text x="96" y="154" font-size="10.6" fill="#c25014" text-anchor="middle" font-weight="700" class="halo">★ 新奇声音</text>
 <text x="300" y="154" font-size="10.6" fill="#c25014" text-anchor="middle" font-weight="700" class="halo">★ 妈妈表情</text>
 <text x="90" y="254" font-size="10.6" fill="#c25014" text-anchor="middle" font-weight="700" class="halo">★ 地板纹理</text>
@@ -68,7 +68,7 @@
 <text x="562" y="101" font-size="11.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">成年人大脑：窄束聚焦“探照灯”（高效执行模式）</text>
 <polygon points="486,224 676,142 676,222" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.5"/>
 <circle cx="486" cy="224" r="18" fill="#1d6fa5"/>
-<text x="486" y="228" font-size="11.0" fill="#ffffff" text-anchor="middle" font-weight="700">成脑</text>
+<text x="486" y="228" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">成脑</text>
 <text x="486" y="258" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">前额叶强力屏蔽噪音</text>
 <circle cx="650" cy="182" r="9" fill="#18794e"/>
 <text x="650" y="206" font-size="10.6" fill="#18794e" text-anchor="middle" font-weight="700" class="halo">当前KPI目标</text>
@@ -81,6 +81,6 @@
 <text x="416" y="386" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">● 代价（思维定势）：被已有经验牢牢锁死（低温锁定），</text>
 <text x="428" y="405" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">遇到反直觉新规则时，有时反而输给四岁小孩！</text>
 <rect x="22" y="446" width="716" height="52" rx="10" fill="#e7f6ee" stroke="#86efac" stroke-width="1"/>
-<text x="380" y="468" font-size="11.0" fill="#18794e" text-anchor="middle" font-weight="700">发展心理学家艾莉森·高普尼克（Alison Gopnik）总结的人类演化神分工：</text>
+<text x="380" y="468" font-size="11" fill="#18794e" text-anchor="middle" font-weight="700">发展心理学家艾莉森·高普尼克（Alison Gopnik）总结的人类演化神分工：</text>
 <text x="380" y="488" font-size="10.8" fill="#0f172a" text-anchor="middle" font-weight="700">“婴儿是人类的研发部（R&amp;D，负责不设限探索新世界）；成人是生产部（Production，负责高效执行与兜底照料）。”</text>
 </svg>

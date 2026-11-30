@@ -67,7 +67,7 @@
 <rect x="410" y="114" width="318" height="166" rx="8" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.3"/>
 <circle cx="428" cy="134" r="10.5" fill="#ffffff" stroke="#6d28d9" stroke-width="1.2"/>
 <text x="428" y="138" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">1</text>
-<text x="446" y="138" font-size="12.0" fill="#6d28d9" text-anchor="start" font-weight="700">氨酰-tRNA 合成酶（20 类幕后真翻译官！）</text>
+<text x="446" y="138" font-size="12" fill="#6d28d9" text-anchor="start" font-weight="700">氨酰-tRNA 合成酶（20 类幕后真翻译官！）</text>
 <text x="422" y="162" font-size="11.5" fill="#1e293b" text-anchor="start">• 核糖体只查密码配对，不查 tRNA 背上驮的啥；</text>
 <text x="422" y="184" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">• 唯有合成酶兼备【氨基酸口袋 + tRNA 识别槽】</text>
 <text x="422" y="206" font-size="11.5" fill="#1e293b" text-anchor="start">  及【编校纠错剪刀】（装错近亲当场切，错率 ~10⁻⁴）；</text>

@@ -46,7 +46,7 @@
 <rect x="122" y="206" width="152" height="34" rx="4" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
 <line x1="198" y1="214" x2="198" y2="236" stroke="#18794e" stroke-width="3" marker-end="url(#arr-green)"/>
 <text x="198" y="172" font-size="10.6" fill="#18794e" text-anchor="middle" font-weight="700" class="halo">火焰锋面 20~40 m/s 平顺扩散</text>
-<text x="198" y="257" font-size="10.3" fill="#0f172a" text-anchor="middle" font-weight="600">上止点后 10°~15° 达峰值压力，稳推活塞下行</text>
+<text x="198" y="257" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600">上止点后 10°~15° 达峰值压力，稳推活塞下行</text>
 <text x="42" y="286" font-size="10.8" fill="#1e293b" text-anchor="start">• 火花塞在上止点前 10°~35° 点火，单一火焰波像海浪一样推进</text>
 <text x="42" y="307" font-size="10.8" fill="#1e293b" text-anchor="start">• 角落里的未燃混合气“定力够高”，耐心等火焰扫过才燃烧</text>
 <text x="42" y="328" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="700">• 缸压曲线圆润平滑，正好在曲柄力臂黄金角度发力做功</text>
@@ -61,12 +61,12 @@
 <path d="M 510,132 Q 562,176 614,132" fill="none" stroke="#c25014" stroke-width="2.4"/>
 <circle cx="506" cy="186" r="16" fill="#fecaca" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="3 2"/>
 <circle cx="618" cy="186" r="16" fill="#fecaca" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="3 2"/>
-<text x="506" y="190" font-size="9.8" fill="#dc2626" text-anchor="middle" font-weight="700">自燃!</text>
-<text x="618" y="190" font-size="9.8" fill="#dc2626" text-anchor="middle" font-weight="700">自燃!</text>
+<text x="506" y="190" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">自燃!</text>
+<text x="618" y="190" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">自燃!</text>
 <rect x="486" y="206" width="152" height="34" rx="4" fill="#cbd5e1" stroke="#dc2626" stroke-width="2"/>
-<text x="562" y="162" font-size="10.4" fill="#0f172a" text-anchor="middle" font-weight="700" class="halo">主火焰未到，角落混合气先炸了！</text>
-<text x="562" y="227" font-size="10.1" fill="#dc2626" text-anchor="middle" font-weight="700">活塞正往上顶 ← 激波 &gt;1000 m/s 迎头猛砸</text>
-<text x="562" y="257" font-size="10.3" fill="#dc2626" text-anchor="middle" font-weight="700">发出清脆铁锤敲击般“咔啦咔啦”金属敲缸声</text>
+<text x="562" y="162" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700" class="halo">主火焰未到，角落混合气先炸了！</text>
+<text x="562" y="227" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">活塞正往上顶 ← 激波 &gt;1000 m/s 迎头猛砸</text>
+<text x="562" y="257" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">发出清脆铁锤敲击般“咔啦咔啦”金属敲缸声</text>
 <text x="406" y="286" font-size="10.8" fill="#1e293b" text-anchor="start">• 主火焰膨胀把角落未燃油气挤得又热又密，低标号油撑不住自燃</text>
 <text x="406" y="307" font-size="10.8" fill="#dc2626" text-anchor="start" font-weight="700">• 速度从几十米/秒突变为超音速激波（&gt;1000 m/s），峰值缸压翻倍</text>
 <text x="406" y="328" font-size="10.8" fill="#1e293b" text-anchor="start">• 激波刮掉缸壁隔热边界层 → 铝活塞顶像被喷砂一样蚀坑甚至烧穿！</text>

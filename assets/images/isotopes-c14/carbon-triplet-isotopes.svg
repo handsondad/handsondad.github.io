@@ -150,7 +150,7 @@
 <circle cx="638.9" cy="213.8" r="4.5" fill="#1d6fa5" stroke="#ffffff" stroke-width="0.9"/>
 <circle cx="669.6" cy="218.4" r="4.5" fill="#1d6fa5" stroke="#ffffff" stroke-width="0.9"/>
 <rect x="676.0" y="166.0" width="50" height="18" rx="9.0" fill="#fef2f2" stroke="#dc2626" stroke-width="1" stroke-opacity="0.35"/>
-<text x="701.0" y="178.2" font-size="10" fill="#dc2626" text-anchor="middle" font-weight="600">β⁻衰变</text>
+<text x="701.0" y="178.2" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="600">β⁻衰变</text>
 <rect x="582" y="288" width="142" height="86" rx="8" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
 <text x="653" y="308" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="700">6 质子 + 8 中子 = 14</text>
 <text x="653" y="330" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">自然丰度：≈ 1 / 10¹²</text>

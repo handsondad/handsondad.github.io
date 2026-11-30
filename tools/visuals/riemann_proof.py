@@ -161,8 +161,8 @@ def build_timeline() -> str:
         ("10/19", "qN = Mᵏ + R 分解", TEAL, "在整数上寻找“自然自守”的替代品"),
         ("11/15", "链式 θ lift，取 m ≈ √X", PURPLE, "用迭代提升累计重数，补上整数缺失的乘法性"),
         ("11/16", "GRH 完成", RED, "四页 remark 里时间线的终点"),
-        ("11/20", "公开 4 页说明 + Lean 代码", GOLD, "14 个分卷、约 1700 万行；同时 Vakil 公布纯人工草稿"),
-        ("11/21", "Lean / Mathlib 联合声明", GREEN, "认证命题与证明均正确，四条标准全满足"),
+        ("11/20", "公开 4 页说明 + Lean 代码", GOLD, "14 分卷、1700 万行；另有人工草稿"),
+        ("11/21", "Lean / Mathlib 联合声明", GREEN, "认证命题与证明正确，四条标准全满足"),
     ]
     for i, (date, title, color, note) in enumerate(events):
         x = 44 + (i % 3) * 230

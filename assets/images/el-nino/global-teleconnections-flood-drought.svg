@@ -37,9 +37,9 @@
 <path d="M36,248.0 L724,248.0" fill="none" stroke="#475569" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="0.55"/>
 <text x="46" y="242.0" font-size="10.5" fill="#475569" text-anchor="start" class="mono">0° 赤道</text>
 <path d="M36,158 L724,158" fill="none" stroke="#cbd5e1" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"/>
-<text x="46" y="153" font-size="10" fill="#64748b" text-anchor="start" class="mono">30°N</text>
+<text x="46" y="153" font-size="10.5" fill="#64748b" text-anchor="start" class="mono">30°N</text>
 <path d="M36,322 L724,322" fill="none" stroke="#cbd5e1" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"/>
-<text x="46" y="317" font-size="10" fill="#64748b" text-anchor="start" class="mono">30°S</text>
+<text x="46" y="317" font-size="10.5" fill="#64748b" text-anchor="start" class="mono">30°S</text>
 <path d="M42,92 L176,92 L192,132 L162,178 L128,196 L95,190 L68,214 L42,206 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2"/>
 <path d="M92,232 L135,238 L148,252 L112,258 Z M156,240 L196,246 L190,260 L152,255 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2"/>
 <path d="M118,284 L196,282 L214,316 L194,352 L134,350 L110,320 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2"/>

@@ -19807,7 +19807,7 @@ def _register_milk_powder_manufacturing():
         els.append(txt(270, 111, "酪蛋白", 7.4, INK, weight="600"))
         els.append(f'<rect x="314" y="103" width="10" height="10" rx="2" fill="{TEAL}"/>')
         els.append(txt(328, 111, "乳清蛋白", 7.4, INK, weight="600"))
-        els.append(txt(34, 258, "注：电渗析+离子交换脱除 90% 矿物质灰分制成 D90 乳清粉，护住婴儿娇嫩肾脏 (PMC9689407)！", 7.4, BLUE, weight="700"))
+        els.append(txt(34, 258, "注：电渗析+离子交换脱除 90% 灰分制成 D90 乳清粉，护住婴儿肾脏！", 7.4, BLUE, weight="700"))
 
         # ---------------- Top-Right Card: sn-2 Palmitate (OPO) vs sn-1,3 Calcium Soaps ----------------
         els.append(card(398, 64, 342, 206))

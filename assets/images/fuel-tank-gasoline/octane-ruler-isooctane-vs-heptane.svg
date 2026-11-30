@@ -43,7 +43,7 @@
 <polyline points="56,156 78,144 100,156 122,144 144,156 166,144 188,156" fill="none" stroke="#dc2626" stroke-width="2.8"/><circle cx="56" cy="156" r="4.5" fill="#dc2626"/><circle cx="78" cy="144" r="4.5" fill="#dc2626"/><circle cx="100" cy="156" r="4.5" fill="#dc2626"/><circle cx="122" cy="144" r="4.5" fill="#dc2626"/><circle cx="144" cy="156" r="4.5" fill="#dc2626"/><circle cx="166" cy="144" r="4.5" fill="#dc2626"/><circle cx="188" cy="156" r="4.5" fill="#dc2626"/>
 <text x="206" y="152" font-size="10.8" fill="#1e293b" text-anchor="start">细长无支链 → 高温高压下极易</text>
 <text x="206" y="171" font-size="10.8" fill="#dc2626" text-anchor="start" font-weight="700">断裂生过氧化物，一挤就暴躁自燃！</text>
-<text x="48" y="187" font-size="10.1" fill="#64748b" text-anchor="start">（正辛烷更惨：RON = -20！碳链越直越长，汽油机越容易敲缸）</text>
+<text x="48" y="187" font-size="10.5" fill="#64748b" text-anchor="start">（正辛烷更惨：RON = -20！碳链越直越长，汽油机越容易敲缸）</text>
 <rect x="38" y="204" width="324" height="100" rx="8" fill="#e7f6ee" stroke="#18794e" stroke-width="1.1"/>
 <rect x="48.0" y="212.0" width="304" height="20" rx="10.0" fill="#dcfce7" stroke="#18794e" stroke-width="1" stroke-opacity="0.35"/>
 <text x="200.0" y="225.6" font-size="10.6" fill="#18794e" text-anchor="middle" font-weight="600">100 分学霸基准：异辛烷 2,2,4-三甲基戊烷（RON = 100）</text>
@@ -57,7 +57,7 @@
 <circle cx="132" cy="235" r="4.2" fill="#1d6fa5"/>
 <text x="182" y="255" font-size="10.8" fill="#1e293b" text-anchor="start">紧凑多支链抱团 → 自由基极难链式</text>
 <text x="182" y="274" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="700">蔓延，高压下稳如泰山，乖乖等火花！</text>
-<text x="48" y="296" font-size="10.3" fill="#0f172a" text-anchor="start" font-weight="600">定义：92 号汽油 = 抗爆定力等同于“92% 异辛烷 + 8% 正庚烷”标准液</text>
+<text x="48" y="296" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600">定义：92 号汽油 = 抗爆定力等同于“92% 异辛烷 + 8% 正庚烷”标准液</text>
 <text x="38" y="326" font-size="10.6" fill="#1e293b" text-anchor="start">• 真相：现代商品汽油并非真拿异辛烷兑正庚烷，而是由上百种 C₄~C₁₂</text>
 <text x="38" y="345" font-size="10.6" fill="#1e293b" text-anchor="start">  异构烷烃、环烷烃、芳烃及含氧抗爆剂（如乙醇 RON≈108.6）调合而成。</text>
 <rect x="392" y="66" width="344" height="292" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
@@ -69,20 +69,20 @@
 <text x="406" y="155" font-size="10.7" fill="#6d28d9" text-anchor="start" font-weight="700">• 美加抗爆指数 AKI = (RON + MON) ÷ 2 → 数字天生低 4~5 分！</text>
 <rect x="406" y="170" width="316" height="30" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1"/>
 <text x="416" y="189" font-size="11.2" fill="#475569" text-anchor="start" font-weight="700">中国 89#</text>
-<text x="486" y="189" font-size="10.4" fill="#1e293b" text-anchor="start" font-weight="600">RON ≥ 89</text>
-<text x="606" y="189" font-size="10.4" fill="#0f172a" text-anchor="start" font-weight="700">老款低压缩比机 / 农机</text>
+<text x="486" y="189" font-size="10.5" fill="#1e293b" text-anchor="start" font-weight="600">RON ≥ 89</text>
+<text x="606" y="189" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">老款低压缩比机 / 农机</text>
 <rect x="406" y="206" width="316" height="30" rx="6" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
 <text x="416" y="225" font-size="11.2" fill="#1d6fa5" text-anchor="start" font-weight="700">中国 92#</text>
-<text x="486" y="225" font-size="10.4" fill="#1e293b" text-anchor="start" font-weight="600">RON 92 / MON≈82</text>
-<text x="606" y="225" font-size="10.4" fill="#0f172a" text-anchor="start" font-weight="700">≈ 美国 Regular 87</text>
+<text x="486" y="225" font-size="10.5" fill="#1e293b" text-anchor="start" font-weight="600">RON 92 / MON≈82</text>
+<text x="606" y="225" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">≈ 美国 Regular 87</text>
 <rect x="406" y="242" width="316" height="30" rx="6" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
 <text x="416" y="261" font-size="11.2" fill="#18794e" text-anchor="start" font-weight="700">中国 95#</text>
-<text x="486" y="261" font-size="10.4" fill="#1e293b" text-anchor="start" font-weight="600">RON 95 / MON≈85</text>
-<text x="606" y="261" font-size="10.4" fill="#0f172a" text-anchor="start" font-weight="700">≈ 美国 Mid 89~90 / 欧 95</text>
+<text x="486" y="261" font-size="10.5" fill="#1e293b" text-anchor="start" font-weight="600">RON 95 / MON≈85</text>
+<text x="606" y="261" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">≈ 美国 Mid 89~90 / 欧 95</text>
 <rect x="406" y="278" width="316" height="30" rx="6" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1"/>
 <text x="416" y="297" font-size="11.2" fill="#6d28d9" text-anchor="start" font-weight="700">中国 98#</text>
-<text x="486" y="297" font-size="10.4" fill="#1e293b" text-anchor="start" font-weight="600">RON 98 / MON≈88</text>
-<text x="606" y="297" font-size="10.4" fill="#0f172a" text-anchor="start" font-weight="700">≈ 美国 Premium 93 / 欧 98</text>
+<text x="486" y="297" font-size="10.5" fill="#1e293b" text-anchor="start" font-weight="600">RON 98 / MON≈88</text>
+<text x="606" y="297" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">≈ 美国 Premium 93 / 欧 98</text>
 <text x="406" y="332" font-size="10.5" fill="#1e293b" text-anchor="start">• 超过 100 分存在吗？完全存在！德国 Aral 102、赛车汽油、</text>
 <text x="406" y="349" font-size="10.5" fill="#64748b" text-anchor="start">  航空活塞油及纯乙醇（RON 108.6）抗爆性都比纯异辛烷更强。</text>
 <rect x="24" y="372" width="712" height="130" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>

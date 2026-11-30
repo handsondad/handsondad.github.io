@@ -65,13 +65,13 @@
 <polyline points="72.0,320.9 76.9,320.5 81.7,320.0 86.6,319.5 91.5,318.9 96.4,318.4 101.2,317.7 106.1,317.1 111.0,316.4 115.9,315.6 120.7,314.8 125.6,313.9 130.5,313.0 135.3,312.0 140.2,310.9 145.1,309.8 150.0,308.6 154.8,307.3 159.7,306.0 164.6,304.5 169.5,303.0 174.3,301.3 179.2,299.6 184.1,297.8 188.9,295.8 193.8,293.7 198.7,291.6 203.6,289.2 208.4,286.8 213.3,284.2 218.2,281.4 223.1,278.5 227.9,275.5 232.8,272.2 237.7,268.8 242.5,265.2 247.4,261.4 252.3,257.4 257.2,253.2 262.0,248.7 266.9,244.1 271.8,239.2 276.7,234.0 281.5,228.6 286.4,222.8 291.3,216.9 296.1,210.6 301.0,204.0 305.9,197.0 310.8,189.8 315.6,182.2 320.5,174.2 325.4,165.8 330.3,157.1 335.1,147.9 340.0,138.4" fill="none" stroke="#1d6fa5" stroke-width="2.6"/>
 <circle cx="145.1" cy="309.8" r="4.8" fill="#1d6fa5" stroke="#fff" stroke-width="1.4"/>
 <line x1="145.1" y1="304.8" x2="145.1" y2="285.8" stroke="#1d6fa5" stroke-width="1.1" stroke-dasharray="2 2"/>
-<text x="133.1" y="281.8" font-size="11.0" fill="#1d6fa5" text-anchor="start" font-weight="700" class="halo">冬日 -5°C：仅 3.4 g/m³</text>
+<text x="133.1" y="281.8" font-size="11" fill="#1d6fa5" text-anchor="start" font-weight="700" class="halo">冬日 -5°C：仅 3.4 g/m³</text>
 <circle cx="315.6" cy="182.2" r="4.8" fill="#dc2626" stroke="#fff" stroke-width="1.4"/>
-<text x="305.6" y="188.2" font-size="11.0" fill="#dc2626" text-anchor="end" font-weight="700">夏日 +30°C：30.4 g/m³</text>
+<text x="305.6" y="188.2" font-size="11" fill="#dc2626" text-anchor="end" font-weight="700">夏日 +30°C：30.4 g/m³</text>
 <rect x="34" y="370" width="324" height="96" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.1"/>
-<text x="46" y="392" font-size="11.0" fill="#0f172a" text-anchor="start" font-weight="700">• 潜热燃料断供：水汽凝结释放潜热才是雷暴上升的汽油！</text>
-<text x="46" y="416" font-size="11.0" fill="#1e293b" text-anchor="start">• 气温每降 1°C，饱和水汽缩水约 7%；-5°C 冬空气含水</text>
-<text x="46" y="438" font-size="11.0" fill="#1d6fa5" text-anchor="start" font-weight="700">  还不到 30°C 夏空气的 1/9，云层根本烧不起冲天火炉。</text>
+<text x="46" y="392" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">• 潜热燃料断供：水汽凝结释放潜热才是雷暴上升的汽油！</text>
+<text x="46" y="416" font-size="11" fill="#1e293b" text-anchor="start">• 气温每降 1°C，饱和水汽缩水约 7%；-5°C 冬空气含水</text>
+<text x="46" y="438" font-size="11" fill="#1d6fa5" text-anchor="start" font-weight="700">  还不到 30°C 夏空气的 1/9，云层根本烧不起冲天火炉。</text>
 <rect x="388" y="68" width="352" height="412" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="400.0" y="80.0" width="292" height="22" rx="11.0" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1" stroke-opacity="0.35"/>
 <text x="546.0" y="95.0" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="600">B. 云内非感应起电相图（上升速度 × 过冷水）</text>
@@ -94,7 +94,7 @@
 <text x="444" y="256" font-size="10.5" fill="#64748b" text-anchor="end">0.2</text>
 <text x="444" y="184" font-size="10.5" fill="#64748b" text-anchor="end">1.0+</text>
 <rect x="402" y="370" width="324" height="96" rx="8" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.1"/>
-<text x="414" y="392" font-size="11.0" fill="#6d28d9" text-anchor="start" font-weight="700">• 高桥劭（Takahashi 1978）冰晶—霰粒碰撞实验证明：</text>
-<text x="414" y="416" font-size="11.0" fill="#1e293b" text-anchor="start">• 没有足够上升流速 w 持续补给过冷水滴，冰晶就不会结霜</text>
-<text x="414" y="438" font-size="11.0" fill="#0f172a" text-anchor="start" font-weight="700">  长成重霰粒；雪花撞雪花材质对称，净转移电荷 ≈ 0！</text>
+<text x="414" y="392" font-size="11" fill="#6d28d9" text-anchor="start" font-weight="700">• 高桥劭（Takahashi 1978）冰晶—霰粒碰撞实验证明：</text>
+<text x="414" y="416" font-size="11" fill="#1e293b" text-anchor="start">• 没有足够上升流速 w 持续补给过冷水滴，冰晶就不会结霜</text>
+<text x="414" y="438" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">  长成重霰粒；雪花撞雪花材质对称，净转移电荷 ≈ 0！</text>
 </svg>

@@ -49,7 +49,7 @@
 <rect x="20" y="64" width="171" height="228" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <text x="32" y="85" font-size="12.2" fill="#0f172a" text-anchor="start" font-weight="700">0–1 个月</text>
 <rect x="115.0" y="71.0" width="66" height="19" rx="9.5" fill="#f1f5f9" stroke="#475569" stroke-width="1" stroke-opacity="0.35"/>
-<text x="148.0" y="83.9" font-size="10.2" fill="#475569" text-anchor="middle" font-weight="600">约 20/400</text>
+<text x="148.0" y="83.9" font-size="10.5" fill="#475569" text-anchor="middle" font-weight="600">约 20/400</text>
 <rect x="32" y="102" width="146" height="92" rx="8" fill="#e2e8f0" stroke="#cbd5e1"/>
 <g clip-path="url(#vport-0)">
   <g filter="url(#vblur-0m)">
@@ -70,13 +70,13 @@
 </g>
 <rect x="32" y="102" width="146" height="92" rx="8" fill="none" stroke="#cbd5e1"/>
 <text x="32" y="213" font-size="11.2" fill="#475569" text-anchor="start" font-weight="700">焦距仅 20–25 cm</text>
-<text x="32" y="232" font-size="10.4" fill="#1e293b" text-anchor="start">柔和色彩糊成一片，唯独</text>
-<text x="32" y="248" font-size="10.4" fill="#1e293b" text-anchor="start">黑白高对比轮廓与人脸发际</text>
-<text x="32" y="264" font-size="10.4" fill="#64748b" text-anchor="start">最醒目（非故意不理人）</text>
+<text x="32" y="232" font-size="10.5" fill="#1e293b" text-anchor="start">柔和色彩糊成一片，唯独</text>
+<text x="32" y="248" font-size="10.5" fill="#1e293b" text-anchor="start">黑白高对比轮廓与人脸发际</text>
+<text x="32" y="264" font-size="10.5" fill="#64748b" text-anchor="start">最醒目（非故意不理人）</text>
 <rect x="203" y="64" width="171" height="228" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <text x="215" y="85" font-size="12.2" fill="#0f172a" text-anchor="start" font-weight="700">2–3 个月</text>
 <rect x="298.0" y="71.0" width="66" height="19" rx="9.5" fill="#f1f5f9" stroke="#1d6fa5" stroke-width="1" stroke-opacity="0.35"/>
-<text x="331.0" y="83.9" font-size="10.2" fill="#1d6fa5" text-anchor="middle" font-weight="600">约 20/200</text>
+<text x="331.0" y="83.9" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="600">约 20/200</text>
 <rect x="215" y="102" width="146" height="92" rx="8" fill="#eef2f6" stroke="#cbd5e1"/>
 <g clip-path="url(#vport-1)">
   <g filter="url(#vblur-2m)">
@@ -97,13 +97,13 @@
 </g>
 <rect x="215" y="102" width="146" height="92" rx="8" fill="none" stroke="#cbd5e1"/>
 <text x="215" y="213" font-size="11.2" fill="#1d6fa5" text-anchor="start" font-weight="700">双眼协同追视起步</text>
-<text x="215" y="232" font-size="10.4" fill="#1e293b" text-anchor="start">从偶发斗鸡眼过渡到两眼</text>
-<text x="215" y="248" font-size="10.4" fill="#1e293b" text-anchor="start">组队锁定爸妈眼睛与口型，</text>
-<text x="215" y="264" font-size="10.4" fill="#64748b" text-anchor="start">开始顺滑追随移动玩具</text>
+<text x="215" y="232" font-size="10.5" fill="#1e293b" text-anchor="start">从偶发斗鸡眼过渡到两眼</text>
+<text x="215" y="248" font-size="10.5" fill="#1e293b" text-anchor="start">组队锁定爸妈眼睛与口型，</text>
+<text x="215" y="264" font-size="10.5" fill="#64748b" text-anchor="start">开始顺滑追随移动玩具</text>
 <rect x="386" y="64" width="171" height="228" rx="10" fill="#ffffff" stroke="#c25014" stroke-width="1.2"/>
 <text x="398" y="85" font-size="12.2" fill="#0f172a" text-anchor="start" font-weight="700">5–8 个月</text>
 <rect x="481.0" y="71.0" width="66" height="19" rx="9.5" fill="#f1f5f9" stroke="#c25014" stroke-width="1" stroke-opacity="0.35"/>
-<text x="514.0" y="83.9" font-size="10.2" fill="#c25014" text-anchor="middle" font-weight="600">约 20/120</text>
+<text x="514.0" y="83.9" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="600">约 20/120</text>
 <rect x="398" y="102" width="146" height="92" rx="8" fill="#eaf4fb" stroke="#cbd5e1"/>
 <g clip-path="url(#vport-2)">
   <g filter="url(#vblur-6m)">
@@ -126,13 +126,13 @@
 </g>
 <rect x="398" y="102" width="146" height="92" rx="8" fill="none" stroke="#cbd5e1"/>
 <text x="398" y="213" font-size="11.2" fill="#c25014" text-anchor="start" font-weight="700">彩色视觉 + 3D 深度感</text>
-<text x="398" y="232" font-size="10.4" fill="#1e293b" text-anchor="start">约 5 月龄双眼视差合成立体</text>
-<text x="398" y="248" font-size="10.4" fill="#1e293b" text-anchor="start">景深（AOA），色彩饱和清</text>
-<text x="398" y="264" font-size="10.4" fill="#64748b" text-anchor="start">晰，支撑精准伸手与爬行</text>
+<text x="398" y="232" font-size="10.5" fill="#1e293b" text-anchor="start">约 5 月龄双眼视差合成立体</text>
+<text x="398" y="248" font-size="10.5" fill="#1e293b" text-anchor="start">景深（AOA），色彩饱和清</text>
+<text x="398" y="264" font-size="10.5" fill="#64748b" text-anchor="start">晰，支撑精准伸手与爬行</text>
 <rect x="569" y="64" width="171" height="228" rx="10" fill="#ffffff" stroke="#18794e" stroke-width="1.2"/>
 <text x="581" y="85" font-size="12.2" fill="#0f172a" text-anchor="start" font-weight="700">9–12 个月</text>
 <rect x="664.0" y="71.0" width="66" height="19" rx="9.5" fill="#f1f5f9" stroke="#18794e" stroke-width="1" stroke-opacity="0.35"/>
-<text x="697.0" y="83.9" font-size="10.2" fill="#18794e" text-anchor="middle" font-weight="600">约 20/60</text>
+<text x="697.0" y="83.9" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="600">约 20/60</text>
 <rect x="581" y="102" width="146" height="92" rx="8" fill="#e7f6ee" stroke="#cbd5e1"/>
 <g clip-path="url(#vport-3)">
   <g>
@@ -155,29 +155,29 @@
 </g>
 <rect x="581" y="102" width="146" height="92" rx="8" fill="none" stroke="#cbd5e1"/>
 <text x="581" y="213" font-size="11.2" fill="#18794e" text-anchor="start" font-weight="700">精细捏取与远近预判</text>
-<text x="581" y="232" font-size="10.4" fill="#1e293b" text-anchor="start">看清地毯碎屑与绘本细节，</text>
-<text x="581" y="248" font-size="10.4" fill="#1e293b" text-anchor="start">拇食指对捏（Pincer），</text>
-<text x="581" y="264" font-size="10.4" fill="#64748b" text-anchor="start">约 2 岁趋近成人 20/20</text>
+<text x="581" y="232" font-size="10.5" fill="#1e293b" text-anchor="start">看清地毯碎屑与绘本细节，</text>
+<text x="581" y="248" font-size="10.5" fill="#1e293b" text-anchor="start">拇食指对捏（Pincer），</text>
+<text x="581" y="264" font-size="10.5" fill="#64748b" text-anchor="start">约 2 岁趋近成人 20/20</text>
 <rect x="20" y="304" width="720" height="96" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <text x="36" y="326" font-size="12.4" fill="#0f172a" text-anchor="start" font-weight="700">⑤ 空间分辨率量化演进（以成人 20/20 标准视力 = 100% 计）与儿保就医红线</text>
 <line x1="36.0" y1="376.0" x2="452.0" y2="376.0" stroke="#cbd5e1" stroke-width="1.1"/>
 <rect x="54.0" y="373.0" width="36" height="3.0" rx="3" fill="#f1f5f9" stroke="#475569" stroke-width="1.3"/>
-<text x="72" y="369.0" font-size="9.8" fill="#475569" text-anchor="middle" font-weight="700" class="mono">5%</text>
-<text x="72" y="391" font-size="9.6" fill="#1e293b" text-anchor="middle">初生 20/400</text>
+<text x="72" y="369.0" font-size="10.5" fill="#475569" text-anchor="middle" font-weight="700" class="mono">5%</text>
+<text x="72" y="391" font-size="10.5" fill="#1e293b" text-anchor="middle">初生 20/400</text>
 <rect x="140.0" y="372.6" width="36" height="3.4" rx="3" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.3"/>
-<text x="158" y="368.6" font-size="9.8" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="mono">10%</text>
-<text x="158" y="391" font-size="9.6" fill="#1e293b" text-anchor="middle">4个月 20/200</text>
+<text x="158" y="368.6" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="mono">10%</text>
+<text x="158" y="391" font-size="10.5" fill="#1e293b" text-anchor="middle">4个月 20/200</text>
 <rect x="226.0" y="370.3" width="36" height="5.7" rx="3" fill="#fef1e8" stroke="#c25014" stroke-width="1.3"/>
-<text x="244" y="366.3" font-size="9.8" fill="#c25014" text-anchor="middle" font-weight="700" class="mono">17%</text>
-<text x="244" y="391" font-size="9.6" fill="#1e293b" text-anchor="middle">6个月 20/120</text>
+<text x="244" y="366.3" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700" class="mono">17%</text>
+<text x="244" y="391" font-size="10.5" fill="#1e293b" text-anchor="middle">6个月 20/120</text>
 <rect x="312.0" y="364.7" width="36" height="11.3" rx="3" fill="#e7f6ee" stroke="#18794e" stroke-width="1.3"/>
-<text x="330" y="360.7" font-size="9.8" fill="#18794e" text-anchor="middle" font-weight="700" class="mono">33%</text>
-<text x="330" y="391" font-size="9.6" fill="#1e293b" text-anchor="middle">1岁 20/60</text>
+<text x="330" y="360.7" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700" class="mono">33%</text>
+<text x="330" y="391" font-size="10.5" fill="#1e293b" text-anchor="middle">1岁 20/60</text>
 <rect x="398.0" y="342.0" width="36" height="34.0" rx="3" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.3"/>
-<text x="416" y="338.0" font-size="9.8" fill="#6d28d9" text-anchor="middle" font-weight="700" class="mono">100%</text>
-<text x="416" y="391" font-size="9.6" fill="#1e293b" text-anchor="middle">2岁 20/20</text>
+<text x="416" y="338.0" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="700" class="mono">100%</text>
+<text x="416" y="391" font-size="10.5" fill="#1e293b" text-anchor="middle">2岁 20/20</text>
 <rect x="484" y="318" width="242" height="70" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
 <text x="496" y="337" font-size="10.8" fill="#c25014" text-anchor="start" font-weight="700">儿保眼科及时就诊信号（AOA）：</text>
-<text x="496" y="355" font-size="10.2" fill="#1e293b" text-anchor="start">• 3–4月后仍不追视，或单/双眼恒定斜视</text>
-<text x="496" y="372" font-size="10.2" fill="#1e293b" text-anchor="start">• 瞳孔出现白色反光、畏光流泪或红肿分泌物</text>
+<text x="496" y="355" font-size="10.5" fill="#1e293b" text-anchor="start">• 3–4月后仍不追视，或单/双眼恒定斜视</text>
+<text x="496" y="372" font-size="10.5" fill="#1e293b" text-anchor="start">• 瞳孔出现白色反光、畏光流泪或红肿分泌物</text>
 </svg>

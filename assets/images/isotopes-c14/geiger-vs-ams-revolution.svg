@@ -57,8 +57,8 @@
 <text x="52" y="340" font-size="10.5" fill="#1e293b" text-anchor="start">用铯离子轰出带负电的碳离子 C⁻。</text>
 <rect x="52" y="354" width="182" height="60" rx="6" fill="#ffffff" stroke="#c25014" stroke-width="1"/>
 <text x="143" y="375" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="700">第一关秒杀：淘汰氮-14！</text>
-<text x="143" y="395" font-size="10" fill="#1e293b" text-anchor="middle">¹⁴N 虽占空气78%，但无法形成</text>
-<text x="143" y="408" font-size="10" fill="#1e293b" text-anchor="middle">稳定负离子 N⁻，当场出局！</text>
+<text x="143" y="395" font-size="10.5" fill="#1e293b" text-anchor="middle">¹⁴N 虽占空气78%，但无法形成</text>
+<text x="143" y="408" font-size="10.5" fill="#1e293b" text-anchor="middle">稳定负离子 N⁻，当场出局！</text>
 <line x1="250.0" y1="351.0" x2="272.0" y2="351.0" stroke="#c25014" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr-orange)"/>
 <rect x="276" y="274" width="210" height="154" rx="8" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.3"/>
 <circle cx="294" cy="294" r="10.5" fill="#ffffff" stroke="#6d28d9" stroke-width="1.2"/>
@@ -68,8 +68,8 @@
 <text x="288" y="340" font-size="10.5" fill="#1e293b" text-anchor="start">穿过气体/薄膜剥离器扯掉外层电子。</text>
 <rect x="288" y="354" width="186" height="60" rx="6" fill="#ffffff" stroke="#6d28d9" stroke-width="1"/>
 <text x="381" y="375" font-size="11" fill="#6d28d9" text-anchor="middle" font-weight="700">第二关秒杀：炸碎 ¹³CH / ¹²CH₂！</text>
-<text x="381" y="395" font-size="10" fill="#1e293b" text-anchor="middle">凑够质量14的冒牌分子失去成键</text>
-<text x="381" y="408" font-size="10" fill="#1e293b" text-anchor="middle">电子后瞬间解体，仅剩纯 C³⁺！</text>
+<text x="381" y="395" font-size="10.5" fill="#1e293b" text-anchor="middle">凑够质量14的冒牌分子失去成键</text>
+<text x="381" y="408" font-size="10.5" fill="#1e293b" text-anchor="middle">电子后瞬间解体，仅剩纯 C³⁺！</text>
 <line x1="490.0" y1="351.0" x2="512.0" y2="351.0" stroke="#1d6fa5" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr-blue)"/>
 <rect x="516" y="274" width="204" height="154" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.3"/>
 <circle cx="534" cy="294" r="10.5" fill="#ffffff" stroke="#1d6fa5" stroke-width="1.2"/>
@@ -77,10 +77,10 @@
 <text x="552" y="298" font-size="12" fill="#1d6fa5" text-anchor="start" font-weight="700">强磁场偏转 · 逐颗点名</text>
 <text x="528" y="322" font-size="10.5" fill="#1e293b" text-anchor="start">磁场按质量把三种碳弯成三条轨道：</text>
 <path d="M532,352 Q582,350 618,336" fill="none" stroke="#475569" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="624" y="339" font-size="10" fill="#475569" text-anchor="start">¹²C (最轻弯最急)</text>
+<text x="624" y="339" font-size="10.5" fill="#475569" text-anchor="start">¹²C (最轻弯最急)</text>
 <path d="M532,358 Q585,358 622,356" fill="none" stroke="#18794e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="628" y="360" font-size="10" fill="#18794e" text-anchor="start">¹³C (法拉第杯测)</text>
+<text x="628" y="360" font-size="10.5" fill="#18794e" text-anchor="start">¹³C (法拉第杯测)</text>
 <path d="M532,364 Q588,368 622,380" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="628" y="384" font-size="10" fill="#dc2626" text-anchor="start" font-weight="700">¹⁴C (探测器逐颗数!)</text>
+<text x="628" y="384" font-size="10.5" fill="#dc2626" text-anchor="start" font-weight="700">¹⁴C (探测器逐颗数!)</text>
 <text x="528" y="412" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">直接算出 ¹⁴C / ¹²C 精确原子个数比！</text>
 </svg>

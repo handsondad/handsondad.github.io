@@ -63,17 +63,17 @@
 <ellipse cx="139" cy="262" rx="6" ry="9" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.8"/>
 <ellipse cx="152" cy="274" rx="6" ry="9" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.8"/>
 <rect x="34" y="344" width="222" height="30" rx="5" fill="#e7f6ee" stroke="#18794e" stroke-width="1.2"/>
-<text x="42" y="357" font-size="10.1" fill="#18794e" text-anchor="start" font-weight="700">① 子房壁 (Ovary wall)</text>
-<text x="42" y="369" font-size="9.6" fill="#1e293b" text-anchor="start">→ 真果的外/中/内三层果皮</text>
+<text x="42" y="357" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">① 子房壁 (Ovary wall)</text>
+<text x="42" y="369" font-size="10.5" fill="#1e293b" text-anchor="start">→ 真果的外/中/内三层果皮</text>
 <rect x="34" y="379" width="222" height="30" rx="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="42" y="392" font-size="10.1" fill="#1d6fa5" text-anchor="start" font-weight="700">② 胎座与珠柄 (Placenta)</text>
-<text x="42" y="404" font-size="9.6" fill="#1e293b" text-anchor="start">→ 西瓜瓤、番茄胶、荔枝假种皮</text>
+<text x="42" y="392" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">② 胎座与珠柄 (Placenta)</text>
+<text x="42" y="404" font-size="10.5" fill="#1e293b" text-anchor="start">→ 西瓜瓤、番茄胶、荔枝假种皮</text>
 <rect x="34" y="414" width="222" height="30" rx="5" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.2"/>
-<text x="42" y="427" font-size="10.1" fill="#6d28d9" text-anchor="start" font-weight="700">③ 胚珠 (Ovule)</text>
-<text x="42" y="439" font-size="9.6" fill="#1e293b" text-anchor="start">→ 受精发育成种子（种皮+胚乳+胚）</text>
+<text x="42" y="427" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="700">③ 胚珠 (Ovule)</text>
+<text x="42" y="439" font-size="10.5" fill="#1e293b" text-anchor="start">→ 受精发育成种子（种皮+胚乳+胚）</text>
 <rect x="34" y="449" width="222" height="30" rx="5" fill="#fef1e8" stroke="#c25014" stroke-width="1.2"/>
-<text x="42" y="462" font-size="10.1" fill="#c25014" text-anchor="start" font-weight="700">④ 花托/花筒 (Receptacle)</text>
-<text x="42" y="474" font-size="9.6" fill="#1e293b" text-anchor="start">→ 苹果梨果肉、草莓红肉主力！</text>
+<text x="42" y="462" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">④ 花托/花筒 (Receptacle)</text>
+<text x="42" y="474" font-size="10.5" fill="#1e293b" text-anchor="start">→ 苹果梨果肉、草莓红肉主力！</text>
 <g class="fate-true">
 <rect x="292" y="68" width="448" height="200" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="308.0" y="82.0" width="198" height="22" rx="11.0" fill="#e7f6ee" stroke="#18794e" stroke-width="1" stroke-opacity="0.35"/>
@@ -83,16 +83,16 @@
 <circle cx="368" cy="174" r="52" fill="#fed7aa" stroke="#dc2626" stroke-width="2.8"/>
 <ellipse cx="368" cy="178" rx="20" ry="27" fill="#d97706" stroke="#92400e" stroke-width="2.2"/>
 <ellipse cx="368" cy="178" rx="10" ry="15" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.6"/>
-<text x="368" y="140" font-size="9.8" fill="#dc2626" text-anchor="middle" font-weight="700">外果皮(薄皮)</text>
-<text x="402" y="174" font-size="10.2" fill="#18794e" text-anchor="middle" font-weight="700">中果皮</text>
-<text x="368" y="217" font-size="9.6" fill="#92400e" text-anchor="middle" font-weight="700">木质内果皮(核壳)</text>
+<text x="368" y="140" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">外果皮(薄皮)</text>
+<text x="402" y="174" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">中果皮</text>
+<text x="368" y="217" font-size="10.5" fill="#92400e" text-anchor="middle" font-weight="700">木质内果皮(核壳)</text>
 <text x="442" y="126" font-size="10.6" fill="#1e293b" text-anchor="start">• 严格定义：花瓣、雄蕊纷纷枯萎脱落，唯独</text>
 <text x="442" y="145" font-size="10.6" fill="#18794e" text-anchor="start" font-weight="700">  绿色的【① 子房壁】膨大分化为三层果皮：</text>
-<text x="442" y="166" font-size="10.3" fill="#1e293b" text-anchor="start">  - 外果皮 (Exocarp)：最外层表皮与蜡质保护层</text>
-<text x="442" y="185" font-size="10.3" fill="#0f172a" text-anchor="start" font-weight="600">  - 中果皮 (Mesocarp)：桃子、芒果最肥厚多汁的果肉</text>
-<text x="442" y="204" font-size="10.3" fill="#1e293b" text-anchor="start">  - 内果皮 (Endocarp)：桃核坚硬外壳（不是种皮！）</text>
-<text x="442" y="226" font-size="10.4" fill="#6d28d9" text-anchor="start" font-weight="700">• 敲开硬桃核，里面那颗扁扁的“桃仁”才是【③ 种子】！</text>
-<text x="442" y="246" font-size="10.1" fill="#64748b" text-anchor="start">  （巴旦木其实就是扔掉干瘪桃肉、专吃桃仁的近亲！）</text>
+<text x="442" y="166" font-size="10.5" fill="#1e293b" text-anchor="start">  - 外果皮 (Exocarp)：最外层表皮与蜡质保护层</text>
+<text x="442" y="185" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600">  - 中果皮 (Mesocarp)：桃子、芒果最肥厚多汁的果肉</text>
+<text x="442" y="204" font-size="10.5" fill="#1e293b" text-anchor="start">  - 内果皮 (Endocarp)：桃核坚硬外壳（不是种皮！）</text>
+<text x="442" y="226" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="700">• 敲开硬桃核，里面那颗扁扁的“桃仁”才是【③ 种子】！</text>
+<text x="442" y="246" font-size="10.5" fill="#64748b" text-anchor="start">  （巴旦木其实就是扔掉干瘪桃肉、专吃桃仁的近亲！）</text>
 </g>
 <g class="fate-acc">
 <rect x="292" y="284" width="448" height="208" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
@@ -107,14 +107,14 @@
 <circle cx="374.5" cy="402.9" r="3.6" fill="#6d28d9"/>
 <circle cx="361.5" cy="402.9" r="3.6" fill="#6d28d9"/>
 <circle cx="357.5" cy="390.6" r="3.6" fill="#6d28d9"/>
-<text x="368" y="361" font-size="9.8" fill="#c25014" text-anchor="middle" font-weight="700">外圈花筒肉(&gt;70%)</text>
-<text x="368" y="428" font-size="9.5" fill="#18794e" text-anchor="middle" font-weight="700">果心线内=真子房</text>
+<text x="368" y="361" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">外圈花筒肉(&gt;70%)</text>
+<text x="368" y="428" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">果心线内=真子房</text>
 <text x="442" y="342" font-size="10.6" fill="#1e293b" text-anchor="start">• 植物界的“外包扩建工程”：子房自己不长厚肉，</text>
 <text x="442" y="361" font-size="10.6" fill="#c25014" text-anchor="start" font-weight="700">  反而发激素召集【④ 花托 / 花筒 / 花萼】疯狂充水储糖！</text>
-<text x="442" y="382" font-size="10.3" fill="#0f172a" text-anchor="start" font-weight="600">  - 苹果与梨：你啃掉的脆甜果肉是包在子房外的花筒；</text>
-<text x="442" y="401" font-size="10.3" fill="#18794e" text-anchor="start" font-weight="700">    你嫌硬吐掉的“苹果核”，恰恰才是它真正的整个果实！</text>
-<text x="442" y="420" font-size="10.3" fill="#1e293b" text-anchor="start">  - 草莓：红艳果肉全是茎尖花托；表面芝麻粒才是真果实！</text>
-<text x="442" y="439" font-size="10.3" fill="#0d9488" text-anchor="start" font-weight="700">  - 桑葚：一串花序抱团，爆汁果肉竟是变胖的“肉质花萼”！</text>
-<text x="442" y="462" font-size="10.1" fill="#64748b" text-anchor="start">• 注意：“假果”绝不是人造假水果，而是植物学标准术语！</text>
+<text x="442" y="382" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600">  - 苹果与梨：你啃掉的脆甜果肉是包在子房外的花筒；</text>
+<text x="442" y="401" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">    你嫌硬吐掉的“苹果核”，恰恰才是它真正的整个果实！</text>
+<text x="442" y="420" font-size="10.5" fill="#1e293b" text-anchor="start">  - 草莓：红艳果肉全是茎尖花托；表面芝麻粒才是真果实！</text>
+<text x="442" y="439" font-size="10.5" fill="#0d9488" text-anchor="start" font-weight="700">  - 桑葚：一串花序抱团，爆汁果肉竟是变胖的“肉质花萼”！</text>
+<text x="442" y="462" font-size="10.5" fill="#64748b" text-anchor="start">• 注意：“假果”绝不是人造假水果，而是植物学标准术语！</text>
 </g>
 </svg>

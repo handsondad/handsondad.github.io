@@ -37,7 +37,7 @@
 <rect x="20" y="66" width="232" height="40" rx="10" fill="#eaf4fb"/>
 <circle cx="40" cy="86" r="10" fill="#ffffff" stroke="#1d6fa5" stroke-width="1.2"/>
 <text x="40" y="90" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">1</text>
-<text x="56" y="90" font-size="12.0" fill="#1d6fa5" text-anchor="start" font-weight="700">薯片袋：&gt;99% 纯氮气垫</text>
+<text x="56" y="90" font-size="12" fill="#1d6fa5" text-anchor="start" font-weight="700">薯片袋：&gt;99% 纯氮气垫</text>
 <text x="32" y="128" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">配方：高纯食品级 N2 (残氧 &lt; 1%)</text>
 <text x="32" y="154" font-size="11.5" fill="#1e293b" text-anchor="start">• 化学防哈：氮三键极稳定，赶走 O2</text>
 <text x="32" y="176" font-size="11.5" fill="#1e293b" text-anchor="start">  掐断不饱和脂肪自由基氧化链；</text>
@@ -50,7 +50,7 @@
 <rect x="264" y="66" width="232" height="40" rx="10" fill="#e7f6ee"/>
 <circle cx="284" cy="86" r="10" fill="#ffffff" stroke="#18794e" stroke-width="1.2"/>
 <text x="284" y="90" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">2</text>
-<text x="300" y="90" font-size="12.0" fill="#18794e" text-anchor="start" font-weight="700">冷鲜红肉：80% O2 + 20% CO2</text>
+<text x="300" y="90" font-size="12" fill="#18794e" text-anchor="start" font-weight="700">冷鲜红肉：80% O2 + 20% CO2</text>
 <text x="276" y="128" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">反直觉高氧气调 (HiOx-MAP, 2°C)</text>
 <text x="276" y="154" font-size="11.5" fill="#1e293b" text-anchor="start">• 为何不抽真空？缺氧呈暗紫褐色；</text>
 <text x="276" y="176" font-size="11.5" fill="#1e293b" text-anchor="start">  80% 高氧锁住鲜红氧合肌红蛋白！</text>
@@ -63,7 +63,7 @@
 <rect x="508" y="66" width="232" height="40" rx="10" fill="#ffe4e6"/>
 <circle cx="528" cy="86" r="10" fill="#ffffff" stroke="#be123c" stroke-width="1.2"/>
 <text x="528" y="90" font-size="11.5" fill="#be123c" text-anchor="middle" font-weight="700">3</text>
-<text x="544" y="90" font-size="12.0" fill="#be123c" text-anchor="start" font-weight="700">冷藏生鱼：盲目真空反招剧毒</text>
+<text x="544" y="90" font-size="12" fill="#be123c" text-anchor="start" font-weight="700">冷藏生鱼：盲目真空反招剧毒</text>
 <text x="520" y="128" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">FDA 规定：透气膜 OTR ≥ 10,000</text>
 <text x="520" y="154" font-size="11.5" fill="#1e293b" text-anchor="start">• 海鲜非蛋白水解肉毒梭菌在 ≥3.3°C</text>
 <text x="520" y="176" font-size="11.5" fill="#1e293b" text-anchor="start">  冷藏室即可厌氧产剧毒且不发臭！</text>

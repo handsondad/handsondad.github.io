@@ -42,22 +42,22 @@
 <circle cx="138" cy="164" r="20" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
 <path d="M 138,184 A 20,20 0 0,0 158,164" fill="none" stroke="#c25014" stroke-width="3.2"/>
 <path d="M 118,164 A 20,20 0 0,0 138,184" fill="none" stroke="#1d6fa5" stroke-width="3.2"/>
-<text x="138" y="167" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700">左眼</text>
+<text x="138" y="167" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">左眼</text>
 <circle cx="270" cy="164" r="20" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
 <path d="M 270,184 A 20,20 0 0,0 290,164" fill="none" stroke="#c25014" stroke-width="3.2"/>
 <path d="M 250,164 A 20,20 0 0,0 270,184" fill="none" stroke="#1d6fa5" stroke-width="3.2"/>
-<text x="270" y="167" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700">右眼</text>
+<text x="270" y="167" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">右眼</text>
 <path d="M 124,180 Q 122,222 132,262" fill="none" stroke="#1d6fa5" stroke-width="2.2" marker-end="url(#arr-blue)"/>
 <path d="M 256,180 Q 204,218 142,262" fill="none" stroke="#1d6fa5" stroke-width="2.2" marker-end="url(#arr-blue)"/>
 <path d="M 152,180 Q 204,218 266,262" fill="none" stroke="#c25014" stroke-width="2.2" marker-end="url(#arr-orange)"/>
 <path d="M 284,180 Q 286,222 276,262" fill="none" stroke="#c25014" stroke-width="2.2" marker-end="url(#arr-orange)"/>
-<text x="204" y="212" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700" class="halo">视交叉</text>
+<text x="204" y="212" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700" class="halo">视交叉</text>
 <rect x="64" y="266" width="128" height="44" rx="6" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
 <text x="128" y="285" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">左半球 LGN → V1</text>
-<text x="128" y="302" font-size="9.8" fill="#1e293b" text-anchor="middle">汇总双眼“右半视野”</text>
+<text x="128" y="302" font-size="10.5" fill="#1e293b" text-anchor="middle">汇总双眼“右半视野”</text>
 <rect x="216" y="266" width="128" height="44" rx="6" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
 <text x="280" y="285" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">右半球 LGN → V1</text>
-<text x="280" y="302" font-size="9.8" fill="#1e293b" text-anchor="middle">汇总双眼“左半视野”</text>
+<text x="280" y="302" font-size="10.5" fill="#1e293b" text-anchor="middle">汇总双眼“左半视野”</text>
 <rect x="34" y="334" width="340" height="168" rx="8" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1"/>
 <text x="46" y="356" font-size="11" fill="#6d28d9" text-anchor="start" font-weight="700">休伯尔与威泽尔偶然划动玻片发现的秘密（1981 诺奖）：</text>
 <text x="46" y="377" font-size="10.5" fill="#1e293b" text-anchor="start">• 给猫看圆光点，后脑勺初级视觉皮层 (V1) 毫无反应；</text>
@@ -74,17 +74,17 @@
 <text x="428" y="152" font-size="10.5" fill="#1e293b" text-anchor="start">• 实时高速计算空间坐标、运动轨迹与手部抓握张角；</text>
 <text x="428" y="172" font-size="10.5" fill="#1e293b" text-anchor="start">• 飞盘扑面而来时，你还没看清上面印了啥字，手已经</text>
 <text x="428" y="191" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">  稳稳抓住了它——这就是顶叶动作通道的功劳！</text>
-<text x="428" y="212" font-size="10.3" fill="#64748b" text-anchor="start">• 若顶叶受损：明明认得出桌上的水杯，伸手却抓空。</text>
+<text x="428" y="212" font-size="10.5" fill="#64748b" text-anchor="start">• 若顶叶受损：明明认得出桌上的水杯，伸手却抓空。</text>
 <rect x="416" y="254" width="310" height="144" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
 <text x="428" y="276" font-size="11.2" fill="#c25014" text-anchor="start" font-weight="700">② 腹侧通路（V1 → 下颞叶皮层）：“这是什么 / 是谁”</text>
 <text x="428" y="298" font-size="10.5" fill="#1e293b" text-anchor="start">• 层层拼出轮廓、色彩、材质、文字与“梭状回面孔区”；</text>
 <text x="428" y="318" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">• 传奇患者 D.F.（Goodale &amp; Milner 1992）：腹侧受损后</text>
 <text x="428" y="337" font-size="10.5" fill="#1e293b" text-anchor="start">  完全说不出信箱投递口是横是斜，可一旦让她把信塞进</text>
 <text x="428" y="356" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600">  去，她的手腕在半空自动转到分毫不差的角度一把投进！</text>
-<text x="428" y="377" font-size="10.3" fill="#b91c1c" text-anchor="start" font-weight="700">  铁证揭示：“认出形状”与“指导动作”是两套独立系统！</text>
+<text x="428" y="377" font-size="10.5" fill="#b91c1c" text-anchor="start" font-weight="700">  铁证揭示：“认出形状”与“指导动作”是两套独立系统！</text>
 <rect x="416" y="410" width="310" height="92" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
 <text x="428" y="431" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">为什么眼底像是倒的，你看到的世界却是正的？</text>
-<text x="428" y="451" font-size="10.4" fill="#1e293b" text-anchor="start">大脑里根本没有“小人”在看屏幕！大脑把眼底下方像素直接</text>
-<text x="428" y="470" font-size="10.4" fill="#1e293b" text-anchor="start">绑定到重力“上方”与抬头动作；加上扫视抑制与色彩恒常性</text>
-<text x="428" y="489" font-size="10.4" fill="#6d28d9" text-anchor="start" font-weight="700">（蓝黑/白金裙子之争），视觉其实是大脑受控的“主动建模”！</text>
+<text x="428" y="451" font-size="10.5" fill="#1e293b" text-anchor="start">大脑里根本没有“小人”在看屏幕！大脑把眼底下方像素直接</text>
+<text x="428" y="470" font-size="10.5" fill="#1e293b" text-anchor="start">绑定到重力“上方”与抬头动作；加上扫视抑制与色彩恒常性</text>
+<text x="428" y="489" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="700">（蓝黑/白金裙子之争），视觉其实是大脑受控的“主动建模”！</text>
 </svg>

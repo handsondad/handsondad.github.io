@@ -63,7 +63,7 @@
 <line x1="134" y1="150" x2="164" y2="150" stroke="#c25014" stroke-width="1.6" marker-end="url(#arr-orange)"/>
 <rect x="168" y="126" width="64" height="48" rx="6" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
 <text x="200" y="147" font-size="10.8" fill="#1d6fa5" text-anchor="middle" font-weight="700">边缘特征</text>
-<text x="200" y="163" font-size="10.2" fill="#64748b" text-anchor="middle">共享旋钮</text>
+<text x="200" y="163" font-size="10.5" fill="#64748b" text-anchor="middle">共享旋钮</text>
 <text x="34" y="218" font-size="10.6" fill="#1e293b" text-anchor="start">• 3×3 小窗口滑遍全图找边缘轮廓</text>
 <text x="34" y="237" font-size="10.6" fill="#1e293b" text-anchor="start">• 同一套旋钮全图复用，参数量比</text>
 <text x="34" y="255" font-size="10.6" fill="#c25014" text-anchor="start" font-weight="700">  全连接骤降上百倍！</text>
@@ -99,7 +99,7 @@
 <text x="688" y="170" font-size="10.8" fill="#0f172a" text-anchor="middle" font-weight="700">它累</text>
 <path d="M688,152 Q613,100 538,150" fill="none" stroke="#c25014" stroke-width="2.4" marker-end="url(#arr-orange)"/>
 <path d="M688,152 Q658,124 628,150" fill="none" stroke="#c25014" stroke-width="1.1" stroke-dasharray="3 2"/>
-<text x="612" y="114" font-size="10.2" fill="#c25014" text-anchor="middle" font-weight="700" class="halo">注意力权重 76% 锁定“小狗”!</text>
+<text x="612" y="114" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700" class="halo">注意力权重 76% 锁定“小狗”!</text>
 <text x="522" y="218" font-size="10.6" fill="#1e293b" text-anchor="start">• 告别按字排队传话，任意两词直接</text>
 <text x="522" y="237" font-size="10.6" fill="#1e293b" text-anchor="start">  算相关性连线，一秒看懂“它”指谁</text>
 <text x="522" y="255" font-size="10.6" fill="#c25014" text-anchor="start" font-weight="700">• 整段文本同时并行计算，喂大算力！</text>

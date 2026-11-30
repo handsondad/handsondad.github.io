@@ -64,13 +64,13 @@
 <text x="64" y="247" font-size="13.2" fill="#c25014" text-anchor="start" font-weight="700">思想实验：如果不测 G，下面两颗假地球在地面产生的重力 g = 9.81 m/s² 一模一样！</text>
 <rect x="40" y="260" width="216" height="84" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="1"/>
 <circle cx="76" cy="302" r="24" fill="#fef3c7" stroke="#d97706" stroke-width="2" stroke-dasharray="4 3"/>
-<text x="76" y="306" font-size="9.5" fill="#d97706" text-anchor="middle" font-weight="700">空心轻球</text>
+<text x="76" y="306" font-size="10.5" fill="#d97706" text-anchor="middle" font-weight="700">空心轻球</text>
 <text x="180" y="283" font-size="11.8" fill="#c25014" text-anchor="middle" font-weight="700">假想 A：棉花糖轻地球</text>
 <text x="180" y="304" font-size="11" fill="#0f172a" text-anchor="middle">M⊕ 极小 × 引力常数 G 极大</text>
 <text x="180" y="324" font-size="10.5" fill="#64748b" text-anchor="middle">乘积不变 ⇒ 苹果照样 9.81 落地</text>
 <rect x="272" y="260" width="216" height="84" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"/>
 <circle cx="308" cy="302" r="24" fill="#334155" stroke="#0f172a" stroke-width="2"/>
-<text x="308" y="306" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="700">超重铅球</text>
+<text x="308" y="306" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">超重铅球</text>
 <text x="412" y="283" font-size="11.8" fill="#0f172a" text-anchor="middle" font-weight="700">假想 B：纯锇重金属地球</text>
 <text x="412" y="304" font-size="11" fill="#0f172a" text-anchor="middle">M⊕ 极大 × 引力常数 G 极小</text>
 <text x="412" y="324" font-size="10.5" fill="#64748b" text-anchor="middle">乘积不变 ⇒ 月亮轨道分毫不差</text>

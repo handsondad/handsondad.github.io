@@ -51,7 +51,7 @@
 <rect x="22" y="68" width="224" height="326" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="36" y="82" width="196" height="26" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
 <text x="134" y="100" font-size="11.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">1. 洲际射电干涉（VLBI）</text>
-<text x="134" y="124" font-size="11.0" fill="#0f172a" text-anchor="middle" font-weight="700">大白天透视日冕盯紧类星体</text>
+<text x="134" y="124" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="700">大白天透视日冕盯紧类星体</text>
 <rect x="38" y="136" width="192" height="86" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
 <text x="38" y="244" font-size="10.6" fill="#1e293b" text-anchor="start">射电波不怕蓝天散射！全球 87 台</text>
 <text x="38" y="263" font-size="10.6" fill="#1e293b" text-anchor="start">射电望远镜联网成“地球口径大眼”，</text>
@@ -63,7 +63,7 @@
 <rect x="268" y="68" width="224" height="326" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="282" y="82" width="196" height="26" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
 <text x="380" y="100" font-size="11.6" fill="#c25014" text-anchor="middle" font-weight="700">2. 卡西尼号土星飞船（2003）</text>
-<text x="380" y="124" font-size="11.0" fill="#0f172a" text-anchor="middle" font-weight="700">引力掰弯光路＋拉长飞行时间</text>
+<text x="380" y="124" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="700">引力掰弯光路＋拉长飞行时间</text>
 <rect x="284" y="136" width="192" height="86" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
 <text x="284" y="244" font-size="10.6" fill="#1e293b" text-anchor="start">飞船绕到太阳正背面（上合），双频</text>
 <text x="284" y="263" font-size="10.6" fill="#1e293b" text-anchor="start">无线电擦过日缘往返，消去日冕等离</text>
@@ -75,7 +75,7 @@
 <rect x="514" y="68" width="224" height="326" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="528" y="82" width="196" height="26" rx="8" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
 <text x="626" y="100" font-size="11.6" fill="#18794e" text-anchor="middle" font-weight="700">3. 欧空局盖亚卫星（Gaia）</text>
-<text x="626" y="124" font-size="11.0" fill="#0f172a" text-anchor="middle" font-weight="700">连木星掰弯星光都能直接拍到！</text>
+<text x="626" y="124" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="700">连木星掰弯星光都能直接拍到！</text>
 <rect x="530" y="136" width="192" height="86" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
 <text x="530" y="244" font-size="10.6" fill="#1e293b" text-anchor="start">太空无大气抖动，测角达微角秒级：</text>
 <text x="530" y="263" font-size="10.6" fill="#1e293b" text-anchor="start">不仅全天修正太阳弯曲（离太阳 90°</text>

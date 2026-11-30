@@ -35,7 +35,7 @@
 <text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">从亚历山大港水浴锅、阿拉伯王水、中国丹炉意外炸出火药，到煮 5500 升人尿炼出白磷与牛顿百万字手稿</text>
 <rect x="20" y="68" width="352" height="204" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="32.0" y="80.0" width="328" height="22" rx="11.0" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1" stroke-opacity="0.35"/>
-<text x="196.0" y="95.0" font-size="11.0" fill="#1d6fa5" text-anchor="middle" font-weight="600">① 希腊—埃及源头（公元 1~4 世纪 · 亚历山大港）</text>
+<text x="196.0" y="95.0" font-size="11" fill="#1d6fa5" text-anchor="middle" font-weight="600">① 希腊—埃及源头（公元 1~4 世纪 · 亚历山大港）</text>
 <text x="34" y="122" font-size="11.2" fill="#0f172a" text-anchor="start" font-weight="700">工匠冶金染色术 × 亚里士多德四元素互变论</text>
 <line x1="34.0" y1="132.0" x2="358.0" y2="132.0" stroke="#cbd5e1" stroke-width="1.0"/>
 <text x="34" y="154" font-size="10.6" fill="#1e293b" text-anchor="start">• 理论错觉：既然万物皆由“土气水火”按冷热干湿调配，那灰暗</text>
@@ -44,7 +44,7 @@
 <text x="34" y="220" font-size="10.6" fill="#1e293b" text-anchor="start">  颈甑蒸馏器与恒温水浴锅（Bain-marie 至今仍在厨房服役）。</text>
 <rect x="388" y="68" width="352" height="204" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="400.0" y="80.0" width="328" height="22" rx="11.0" fill="#f0fdfa" stroke="#0f766e" stroke-width="1" stroke-opacity="0.35"/>
-<text x="564.0" y="95.0" font-size="11.0" fill="#0f766e" text-anchor="middle" font-weight="600">② 阿拉伯黄金时代（8~10 世纪 · 巴格达与库法）</text>
+<text x="564.0" y="95.0" font-size="11" fill="#0f766e" text-anchor="middle" font-weight="600">② 阿拉伯黄金时代（8~10 世纪 · 巴格达与库法）</text>
 <text x="402" y="122" font-size="11.2" fill="#0f172a" text-anchor="start" font-weight="700">贾比尔“硫-汞双亲论”与唯一能吃掉黄金的“王水”</text>
 <line x1="402.0" y1="132.0" x2="726.0" y2="132.0" stroke="#cbd5e1" stroke-width="1.0"/>
 <text x="402" y="154" font-size="10.6" fill="#1e293b" text-anchor="start">• 强酸突破：贾比尔（Jabir）与拉齐系统分级矿物，高温干馏绿矾</text>
@@ -53,7 +53,7 @@
 <text x="402" y="220" font-size="10.6" fill="#1e293b" text-anchor="start">  （碱）、Alembic（蒸馏釜）清一色带着阿拉伯冠词 al- 基因。</text>
 <rect x="20" y="286" width="352" height="204" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="32.0" y="298.0" width="328" height="22" rx="11.0" fill="#fef1e8" stroke="#c25014" stroke-width="1" stroke-opacity="0.35"/>
-<text x="196.0" y="313.0" font-size="11.0" fill="#c25014" text-anchor="middle" font-weight="600">③ 中国道教外丹术（东汉~唐宋 · 葛洪与伏火硝石）</text>
+<text x="196.0" y="313.0" font-size="11" fill="#c25014" text-anchor="middle" font-weight="600">③ 中国道教外丹术（东汉~唐宋 · 葛洪与伏火硝石）</text>
 <text x="34" y="340" font-size="11.2" fill="#0f172a" text-anchor="start" font-weight="700">西方找财富黄金，东方找“食金不朽”长生仙丹</text>
 <line x1="34.0" y1="350.0" x2="358.0" y2="350.0" stroke="#cbd5e1" stroke-width="1.0"/>
 <text x="34" y="372" font-size="10.6" fill="#1e293b" text-anchor="start">• 最早可逆反应：东晋葛洪《抱朴子》精准记下“丹砂(HgS)烧之成</text>
@@ -62,7 +62,7 @@
 <text x="34" y="438" font-size="10.6" fill="#1e293b" text-anchor="start">  要略》警告“焰起烧手面及烬屋舍”——意外改写人类军事与工程史！</text>
 <rect x="388" y="286" width="352" height="204" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="400.0" y="298.0" width="328" height="22" rx="11.0" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1" stroke-opacity="0.35"/>
-<text x="564.0" y="313.0" font-size="11.0" fill="#6d28d9" text-anchor="middle" font-weight="600">④ 欧洲近代转型与终局（1669~1789 · 从尿液白磷到拉瓦锡）</text>
+<text x="564.0" y="313.0" font-size="11" fill="#6d28d9" text-anchor="middle" font-weight="600">④ 欧洲近代转型与终局（1669~1789 · 从尿液白磷到拉瓦锡）</text>
 <text x="402" y="340" font-size="11.2" fill="#0f172a" text-anchor="start" font-weight="700">牛顿百万字炼金手稿、波义耳怀疑论与天平死刑判决</text>
 <line x1="402.0" y1="350.0" x2="726.0" y2="350.0" stroke="#cbd5e1" stroke-width="1.0"/>
 <text x="402" y="372" font-size="10.6" fill="#1e293b" text-anchor="start">• 1669 荒诞奇迹：汉堡炼金师布兰德熬干 5500 升人尿找贤者之石，</text>

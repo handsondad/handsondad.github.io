@@ -72,16 +72,16 @@
 <text x="112" y="160" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">液泡保险箱</text>
 <text x="112" y="177" font-size="10.5" fill="#1e293b" text-anchor="middle">(+)-儿茶素</text>
 <text x="112" y="193" font-size="10.5" fill="#1e293b" text-anchor="middle">(-)-EGC / 绿原酸</text>
-<text x="112" y="211" font-size="10" fill="#64748b" text-anchor="middle">（无色邻二酚底物）</text>
-<text x="112" y="227" font-size="10" fill="#1d6fa5" text-anchor="middle" font-weight="600">液泡膜完好上锁</text>
+<text x="112" y="211" font-size="10.5" fill="#64748b" text-anchor="middle">（无色邻二酚底物）</text>
+<text x="112" y="227" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="600">液泡膜完好上锁</text>
 <rect x="174" y="142" width="66" height="92" rx="12" fill="#fef1e8" stroke="#c25014" stroke-width="1.5"/>
 <text x="207" y="160" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">质体车间</text>
 <text x="207" y="179" font-size="11" fill="#1e293b" text-anchor="middle" font-weight="600">PPO 酶</text>
 <circle cx="197" cy="198" r="7" fill="#fed7aa" stroke="#c25014" stroke-width="1.2"/>
 <circle cx="217" cy="198" r="7" fill="#fed7aa" stroke="#c25014" stroke-width="1.2"/>
-<text x="197" y="201.5" font-size="8.5" fill="#c25014" text-anchor="middle" font-weight="700">Cu</text>
-<text x="217" y="201.5" font-size="8.5" fill="#c25014" text-anchor="middle" font-weight="700">Cu</text>
-<text x="207" y="224" font-size="10" fill="#64748b" text-anchor="middle">双铜中心</text>
+<text x="197" y="201.5" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">Cu</text>
+<text x="217" y="201.5" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">Cu</text>
+<text x="207" y="224" font-size="10.5" fill="#64748b" text-anchor="middle">双铜中心</text>
 <g>
 <circle cx="306.0" cy="176.0" r="38.0" fill="#fdfcf7" stroke="#cbd5e1" stroke-width="2"/>
 <circle cx="306.0" cy="176.0" r="6.1" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
@@ -148,7 +148,7 @@
 <text x="58" y="440" font-size="11.5" fill="#6b4423" text-anchor="middle" font-weight="700">2</text>
 <text x="76" y="440" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">非酶聚合步（一旦生成邻苯醌，关掉酶也会继续变黑）：</text>
 <text x="56" y="462" font-size="11" fill="#6b4423" text-anchor="start" font-weight="600">邻苯醌 + 多酚 / 蛋白质氨基  ──自发聚合──▶  茶黄素类 + 类黑色素（褐黑）</text>
-<text x="56" y="481" font-size="10" fill="#64748b" text-anchor="start">注：催化还原产物是水（H2O）而非双氧水；双铜间距在氧化/还原态间由 3.3 Å 呼吸至 4.4 Å。</text>
+<text x="56" y="481" font-size="10.5" fill="#64748b" text-anchor="start">注：催化还原产物是水（H2O）而非双氧水；双铜间距在氧化/还原态间由 3.3 Å 呼吸至 4.4 Å。</text>
 <rect x="464" y="356" width="258" height="134" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1"/>
 <text x="478" y="377" font-size="12" fill="#b45309" text-anchor="start" font-weight="700">实验室实测莲藕褐变档案</text>
 <text x="478" y="399" font-size="11" fill="#1e293b" text-anchor="start" font-weight="600">• 最适巅峰：35 °C、pH 6.5</text>

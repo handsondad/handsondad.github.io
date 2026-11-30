@@ -53,13 +53,13 @@
 <text x="134" y="148" font-size="11" fill="#1d6fa5" text-anchor="middle" font-weight="700">DNA 负电磷酸骨架 (PO4⁻)</text>
 <line x1="50.0" y1="158.0" x2="218.0" y2="158.0" stroke="#1d6fa5" stroke-width="3.0" stroke-linecap="round"/>
 <circle cx="72" cy="176" r="7" fill="#ffffff" stroke="#18794e" stroke-width="1.6"/>
-<text x="72" y="180" font-size="8.8" fill="#18794e" text-anchor="middle" font-weight="700">Ca²⁺</text>
+<text x="72" y="180" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">Ca²⁺</text>
 <circle cx="114" cy="176" r="7" fill="#ffffff" stroke="#18794e" stroke-width="1.6"/>
-<text x="114" y="180" font-size="8.8" fill="#18794e" text-anchor="middle" font-weight="700">Ca²⁺</text>
+<text x="114" y="180" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">Ca²⁺</text>
 <circle cx="156" cy="176" r="7" fill="#ffffff" stroke="#18794e" stroke-width="1.6"/>
-<text x="156" y="180" font-size="8.8" fill="#18794e" text-anchor="middle" font-weight="700">Ca²⁺</text>
+<text x="156" y="180" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">Ca²⁺</text>
 <circle cx="198" cy="176" r="7" fill="#ffffff" stroke="#18794e" stroke-width="1.6"/>
-<text x="198" y="180" font-size="8.8" fill="#18794e" text-anchor="middle" font-weight="700">Ca²⁺</text>
+<text x="198" y="180" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">Ca²⁺</text>
 <rect x="42" y="190" width="184" height="22" rx="4" fill="#18794e"/>
 <text x="134" y="205" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">羟基磷灰石晶格 / 蒙脱石黏土层</text>
 <text x="30" y="242" font-size="11" fill="#1e293b" text-anchor="start">• 静电锁死：Ca²⁺ 阳离子桥把短片段</text>

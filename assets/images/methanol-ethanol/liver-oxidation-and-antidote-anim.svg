@@ -99,14 +99,14 @@
   <text x="108" y="289" font-size="10.8" fill="#64748b" text-anchor="middle">初喝仅似轻度醉酒</text>
 
   <line x1="180" y1="275" x2="226" y2="275" stroke="#c25014" stroke-width="2" marker-end="url(#arr-orange)"/>
-  <text x="203" y="266" font-size="10.2" fill="#dc2626" text-anchor="middle" font-weight="700">同一ADH</text>
+  <text x="203" y="266" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">同一ADH</text>
 
   <rect x="230" y="246" width="146" height="58" rx="8" fill="#ffffff" stroke="#fca5a5" stroke-width="1"/>
   <text x="303" y="269" font-size="11.8" fill="#dc2626" text-anchor="middle" font-weight="700">甲醛 HCHO</text>
   <text x="303" y="289" font-size="10.8" fill="#64748b" text-anchor="middle">约1–2分钟即转走</text>
 
   <line x1="380" y1="275" x2="428" y2="275" stroke="#c25014" stroke-width="2" marker-end="url(#arr-orange)"/>
-  <text x="404" y="266" font-size="10.0" fill="#dc2626" text-anchor="middle" font-weight="700">FDH/ALDH</text>
+  <text x="404" y="266" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">FDH/ALDH</text>
 
   <rect x="432" y="246" width="152" height="58" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
   <text x="508" y="269" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="700">甲酸根 HCOO⁻</text>

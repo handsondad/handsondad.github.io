@@ -38,131 +38,131 @@
 <text x="205.0" y="95.0" font-size="11.2" fill="#1d6fa5" text-anchor="middle" font-weight="600">A. 铂—金—汞—铊—铅局部核素图（深色格=天然稳定核）</text>
 <text x="78" y="145" font-size="10.5" fill="#0f172a" text-anchor="end" font-weight="700">82 铅 Pb</text>
 <rect x="86" y="122" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="100.5" y="144" font-size="9.0" fill="#94a3b8" text-anchor="middle">198</text>
+<text x="100.5" y="144" font-size="10.5" fill="#94a3b8" text-anchor="middle">198</text>
 <rect x="117" y="122" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="131.5" y="144" font-size="9.0" fill="#94a3b8" text-anchor="middle">199</text>
+<text x="131.5" y="144" font-size="10.5" fill="#94a3b8" text-anchor="middle">199</text>
 <rect x="148" y="122" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="162.5" y="144" font-size="9.0" fill="#94a3b8" text-anchor="middle">200</text>
+<text x="162.5" y="144" font-size="10.5" fill="#94a3b8" text-anchor="middle">200</text>
 <rect x="179" y="122" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="193.5" y="144" font-size="9.0" fill="#94a3b8" text-anchor="middle">201</text>
+<text x="193.5" y="144" font-size="10.5" fill="#94a3b8" text-anchor="middle">201</text>
 <rect x="210" y="122" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="224.5" y="144" font-size="9.0" fill="#94a3b8" text-anchor="middle">202</text>
+<text x="224.5" y="144" font-size="10.5" fill="#94a3b8" text-anchor="middle">202</text>
 <rect x="241" y="122" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="255.5" y="144" font-size="9.0" fill="#94a3b8" text-anchor="middle">203</text>
+<text x="255.5" y="144" font-size="10.5" fill="#94a3b8" text-anchor="middle">203</text>
 <rect x="272" y="122" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="286.5" y="144" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">204</text>
+<text x="286.5" y="144" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">204</text>
 <rect x="303" y="122" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="317.5" y="144" font-size="9.0" fill="#94a3b8" text-anchor="middle">205</text>
+<text x="317.5" y="144" font-size="10.5" fill="#94a3b8" text-anchor="middle">205</text>
 <rect x="334" y="122" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="348.5" y="144" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">206</text>
+<text x="348.5" y="144" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">206</text>
 <rect x="365" y="122" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="379.5" y="144" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">207</text>
+<text x="379.5" y="144" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">207</text>
 <rect x="396" y="122" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="410.5" y="144" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">208</text>
+<text x="410.5" y="144" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">208</text>
 <text x="78" y="185" font-size="10.5" fill="#0f172a" text-anchor="end" font-weight="700">81 铊 Tl</text>
 <rect x="86" y="162" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="100.5" y="184" font-size="9.0" fill="#94a3b8" text-anchor="middle">197</text>
+<text x="100.5" y="184" font-size="10.5" fill="#94a3b8" text-anchor="middle">197</text>
 <rect x="117" y="162" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="131.5" y="184" font-size="9.0" fill="#94a3b8" text-anchor="middle">198</text>
+<text x="131.5" y="184" font-size="10.5" fill="#94a3b8" text-anchor="middle">198</text>
 <rect x="148" y="162" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="162.5" y="184" font-size="9.0" fill="#94a3b8" text-anchor="middle">199</text>
+<text x="162.5" y="184" font-size="10.5" fill="#94a3b8" text-anchor="middle">199</text>
 <rect x="179" y="162" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="193.5" y="184" font-size="9.0" fill="#94a3b8" text-anchor="middle">200</text>
+<text x="193.5" y="184" font-size="10.5" fill="#94a3b8" text-anchor="middle">200</text>
 <rect x="210" y="162" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="224.5" y="184" font-size="9.0" fill="#94a3b8" text-anchor="middle">201</text>
+<text x="224.5" y="184" font-size="10.5" fill="#94a3b8" text-anchor="middle">201</text>
 <rect x="241" y="162" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="255.5" y="184" font-size="9.0" fill="#94a3b8" text-anchor="middle">202</text>
+<text x="255.5" y="184" font-size="10.5" fill="#94a3b8" text-anchor="middle">202</text>
 <rect x="272" y="162" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="286.5" y="184" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">203</text>
+<text x="286.5" y="184" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">203</text>
 <rect x="303" y="162" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="317.5" y="184" font-size="9.0" fill="#94a3b8" text-anchor="middle">204</text>
+<text x="317.5" y="184" font-size="10.5" fill="#94a3b8" text-anchor="middle">204</text>
 <rect x="334" y="162" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="348.5" y="184" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">205</text>
+<text x="348.5" y="184" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">205</text>
 <rect x="365" y="162" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="379.5" y="184" font-size="9.0" fill="#94a3b8" text-anchor="middle">206</text>
+<text x="379.5" y="184" font-size="10.5" fill="#94a3b8" text-anchor="middle">206</text>
 <rect x="396" y="162" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="410.5" y="184" font-size="9.0" fill="#94a3b8" text-anchor="middle">207</text>
+<text x="410.5" y="184" font-size="10.5" fill="#94a3b8" text-anchor="middle">207</text>
 <text x="78" y="225" font-size="10.5" fill="#0f172a" text-anchor="end" font-weight="700">80 汞 Hg</text>
 <rect x="86" y="202" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="100.5" y="224" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">196</text>
+<text x="100.5" y="224" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">196</text>
 <rect x="117" y="202" width="29" height="36" rx="4" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2" stroke-dasharray="2 2"/>
-<text x="131.5" y="217" font-size="9.5" fill="#0f766e" text-anchor="middle" font-weight="700">197</text>
-<text x="131.5" y="230" font-size="8.6" fill="#0f766e" text-anchor="middle" font-weight="700">64h</text>
+<text x="131.5" y="217" font-size="10.5" fill="#0f766e" text-anchor="middle" font-weight="700">197</text>
+<text x="131.5" y="230" font-size="10.5" fill="#0f766e" text-anchor="middle" font-weight="700">64h</text>
 <rect x="148" y="202" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="162.5" y="224" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">198</text>
+<text x="162.5" y="224" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">198</text>
 <rect x="179" y="202" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="193.5" y="224" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">199</text>
+<text x="193.5" y="224" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">199</text>
 <rect x="210" y="202" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="224.5" y="224" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">200</text>
+<text x="224.5" y="224" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">200</text>
 <rect x="241" y="202" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="255.5" y="224" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">201</text>
+<text x="255.5" y="224" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">201</text>
 <rect x="272" y="202" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="286.5" y="224" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">202</text>
+<text x="286.5" y="224" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">202</text>
 <rect x="303" y="202" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="317.5" y="224" font-size="9.0" fill="#94a3b8" text-anchor="middle">203</text>
+<text x="317.5" y="224" font-size="10.5" fill="#94a3b8" text-anchor="middle">203</text>
 <rect x="334" y="202" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="348.5" y="224" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">204</text>
+<text x="348.5" y="224" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">204</text>
 <rect x="365" y="202" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="379.5" y="224" font-size="9.0" fill="#94a3b8" text-anchor="middle">205</text>
+<text x="379.5" y="224" font-size="10.5" fill="#94a3b8" text-anchor="middle">205</text>
 <rect x="396" y="202" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="410.5" y="224" font-size="9.0" fill="#94a3b8" text-anchor="middle">206</text>
+<text x="410.5" y="224" font-size="10.5" fill="#94a3b8" text-anchor="middle">206</text>
 <text x="78" y="265" font-size="10.5" fill="#b45309" text-anchor="end" font-weight="700">79 金 Au</text>
 <rect x="86" y="242" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="100.5" y="264" font-size="9.0" fill="#94a3b8" text-anchor="middle">195</text>
+<text x="100.5" y="264" font-size="10.5" fill="#94a3b8" text-anchor="middle">195</text>
 <rect x="117" y="242" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="131.5" y="264" font-size="9.0" fill="#94a3b8" text-anchor="middle">196</text>
+<text x="131.5" y="264" font-size="10.5" fill="#94a3b8" text-anchor="middle">196</text>
 <rect x="148" y="242" width="29" height="36" rx="4" fill="#fde047" stroke="#b45309" stroke-width="2.0"/>
-<text x="162.5" y="257" font-size="9.8" fill="#0f172a" text-anchor="middle" font-weight="700">197</text>
-<text x="162.5" y="271" font-size="8.8" fill="#dc2626" text-anchor="middle" font-weight="700">唯一金</text>
+<text x="162.5" y="257" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">197</text>
+<text x="162.5" y="271" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">唯一金</text>
 <rect x="179" y="242" width="29" height="36" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="2 2"/>
-<text x="193.5" y="257" font-size="9.5" fill="#dc2626" text-anchor="middle" font-weight="700">198</text>
-<text x="193.5" y="270" font-size="8.6" fill="#dc2626" text-anchor="middle" font-weight="700">放射!</text>
+<text x="193.5" y="257" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">198</text>
+<text x="193.5" y="270" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">放射!</text>
 <rect x="210" y="242" width="29" height="36" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="2 2"/>
-<text x="224.5" y="257" font-size="9.5" fill="#dc2626" text-anchor="middle" font-weight="700">199</text>
-<text x="224.5" y="270" font-size="8.6" fill="#dc2626" text-anchor="middle" font-weight="700">放射!</text>
+<text x="224.5" y="257" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">199</text>
+<text x="224.5" y="270" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">放射!</text>
 <rect x="241" y="242" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="255.5" y="264" font-size="9.0" fill="#94a3b8" text-anchor="middle">200</text>
+<text x="255.5" y="264" font-size="10.5" fill="#94a3b8" text-anchor="middle">200</text>
 <rect x="272" y="242" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="286.5" y="264" font-size="9.0" fill="#94a3b8" text-anchor="middle">201</text>
+<text x="286.5" y="264" font-size="10.5" fill="#94a3b8" text-anchor="middle">201</text>
 <rect x="303" y="242" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="317.5" y="264" font-size="9.0" fill="#94a3b8" text-anchor="middle">202</text>
+<text x="317.5" y="264" font-size="10.5" fill="#94a3b8" text-anchor="middle">202</text>
 <rect x="334" y="242" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="348.5" y="264" font-size="9.0" fill="#94a3b8" text-anchor="middle">203</text>
+<text x="348.5" y="264" font-size="10.5" fill="#94a3b8" text-anchor="middle">203</text>
 <rect x="365" y="242" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="379.5" y="264" font-size="9.0" fill="#94a3b8" text-anchor="middle">204</text>
+<text x="379.5" y="264" font-size="10.5" fill="#94a3b8" text-anchor="middle">204</text>
 <rect x="396" y="242" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="410.5" y="264" font-size="9.0" fill="#94a3b8" text-anchor="middle">205</text>
+<text x="410.5" y="264" font-size="10.5" fill="#94a3b8" text-anchor="middle">205</text>
 <text x="78" y="305" font-size="10.5" fill="#0f172a" text-anchor="end" font-weight="700">78 铂 Pt</text>
 <rect x="86" y="282" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="100.5" y="304" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">194</text>
+<text x="100.5" y="304" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">194</text>
 <rect x="117" y="282" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="131.5" y="304" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">195</text>
+<text x="131.5" y="304" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">195</text>
 <rect x="148" y="282" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="162.5" y="304" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">196</text>
+<text x="162.5" y="304" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">196</text>
 <rect x="179" y="282" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="193.5" y="304" font-size="9.0" fill="#94a3b8" text-anchor="middle">197</text>
+<text x="193.5" y="304" font-size="10.5" fill="#94a3b8" text-anchor="middle">197</text>
 <rect x="210" y="282" width="29" height="36" rx="4" fill="#dbeafe" stroke="#1d6fa5" stroke-width="1.2"/>
-<text x="224.5" y="304" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="700">198</text>
+<text x="224.5" y="304" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">198</text>
 <rect x="241" y="282" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="255.5" y="304" font-size="9.0" fill="#94a3b8" text-anchor="middle">199</text>
+<text x="255.5" y="304" font-size="10.5" fill="#94a3b8" text-anchor="middle">199</text>
 <rect x="272" y="282" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="286.5" y="304" font-size="9.0" fill="#94a3b8" text-anchor="middle">200</text>
+<text x="286.5" y="304" font-size="10.5" fill="#94a3b8" text-anchor="middle">200</text>
 <rect x="303" y="282" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="317.5" y="304" font-size="9.0" fill="#94a3b8" text-anchor="middle">201</text>
+<text x="317.5" y="304" font-size="10.5" fill="#94a3b8" text-anchor="middle">201</text>
 <rect x="334" y="282" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="348.5" y="304" font-size="9.0" fill="#94a3b8" text-anchor="middle">202</text>
+<text x="348.5" y="304" font-size="10.5" fill="#94a3b8" text-anchor="middle">202</text>
 <rect x="365" y="282" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="379.5" y="304" font-size="9.0" fill="#94a3b8" text-anchor="middle">203</text>
+<text x="379.5" y="304" font-size="10.5" fill="#94a3b8" text-anchor="middle">203</text>
 <rect x="396" y="282" width="29" height="36" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="410.5" y="304" font-size="9.0" fill="#94a3b8" text-anchor="middle">204</text>
-<text x="100.5" y="336" font-size="9.5" fill="#64748b" text-anchor="middle">N=116</text>
-<text x="162.5" y="336" font-size="9.5" fill="#64748b" text-anchor="middle">N=118</text>
-<text x="224.5" y="336" font-size="9.5" fill="#64748b" text-anchor="middle">N=120</text>
-<text x="286.5" y="336" font-size="9.5" fill="#64748b" text-anchor="middle">N=122</text>
-<text x="348.5" y="336" font-size="9.5" fill="#64748b" text-anchor="middle">N=124</text>
-<text x="410.5" y="336" font-size="9.5" fill="#64748b" text-anchor="middle">N=126</text>
+<text x="410.5" y="304" font-size="10.5" fill="#94a3b8" text-anchor="middle">204</text>
+<text x="100.5" y="336" font-size="10.5" fill="#64748b" text-anchor="middle">N=116</text>
+<text x="162.5" y="336" font-size="10.5" fill="#64748b" text-anchor="middle">N=118</text>
+<text x="224.5" y="336" font-size="10.5" fill="#64748b" text-anchor="middle">N=120</text>
+<text x="286.5" y="336" font-size="10.5" fill="#64748b" text-anchor="middle">N=122</text>
+<text x="348.5" y="336" font-size="10.5" fill="#64748b" text-anchor="middle">N=124</text>
+<text x="410.5" y="336" font-size="10.5" fill="#64748b" text-anchor="middle">N=126</text>
 <rect x="34" y="352" width="396" height="130" rx="8" fill="#fef9c3" stroke="#b45309" stroke-width="1.1"/>
-<text x="46" y="374" font-size="11.0" fill="#b45309" text-anchor="start" font-weight="700">为什么黄金在核素图上这么“挑食”？（核子成对能铁律）：</text>
+<text x="46" y="374" font-size="11" fill="#b45309" text-anchor="start" font-weight="700">为什么黄金在核素图上这么“挑食”？（核子成对能铁律）：</text>
 <text x="46" y="396" font-size="10.6" fill="#1e293b" text-anchor="start">• 质子、中子为偶数时两两配对更稳：80号汞坐拥 7 种稳定同位素！</text>
 <text x="46" y="418" font-size="10.6" fill="#0f172a" text-anchor="start" font-weight="700">• 79号金质子数为奇数，全自然界 100% 只有 ¹⁹⁷Au（79p+118n）</text>
 <text x="46" y="440" font-size="10.6" fill="#1e293b" text-anchor="start">  这一种稳定核！多 1 颗中子的 ¹⁹⁸Au 半衰期仅 2.7 天，会发射强伽</text>
@@ -174,17 +174,17 @@
 <text x="482" y="136" font-size="10.8" fill="#c25014" text-anchor="start" font-weight="700">陷阱 ①：快中子轰击天然水银 (1941)</text>
 <text x="482" y="158" font-size="10.5" fill="#1e293b" text-anchor="start">哈佛 Sherr 等首次把汞变金：</text>
 <text x="482" y="178" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">¹⁹⁸Hg + n → ¹⁹⁸Au + p（及 ¹⁹⁹Au）</text>
-<text x="482" y="198" font-size="10.4" fill="#dc2626" text-anchor="start" font-weight="700">结果：全是半衰期 2.7~3.1 天的强放射</text>
-<text x="482" y="216" font-size="10.4" fill="#1e293b" text-anchor="start">性同位素，不到两周全衰变回水银！</text>
+<text x="482" y="198" font-size="10.5" fill="#dc2626" text-anchor="start" font-weight="700">结果：全是半衰期 2.7~3.1 天的强放射</text>
+<text x="482" y="216" font-size="10.5" fill="#1e293b" text-anchor="start">性同位素，不到两周全衰变回水银！</text>
 <rect x="470" y="240" width="258" height="126" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.1"/>
 <text x="482" y="262" font-size="10.6" fill="#0f766e" text-anchor="start" font-weight="700">陷阱 ②：慢中子轰 ¹⁹⁶Hg 产率仅千分之1.5</text>
-<text x="482" y="284" font-size="10.4" fill="#1e293b" text-anchor="start">唯一能变稳定 ¹⁹⁷Au 的 ¹⁹⁶Hg 在天然水</text>
-<text x="482" y="304" font-size="10.4" fill="#0f172a" text-anchor="start" font-weight="700">银里仅占 0.15%！其余 99.85% 水银白吃</text>
-<text x="482" y="324" font-size="10.4" fill="#1e293b" text-anchor="start">中子；更惨的是造出的 ¹⁹⁷Au 极爱吸中子</text>
-<text x="482" y="344" font-size="10.4" fill="#dc2626" text-anchor="start" font-weight="700">（98.7 靶恩），转眼又烧回 ¹⁹⁸Hg 水银！</text>
+<text x="482" y="284" font-size="10.5" fill="#1e293b" text-anchor="start">唯一能变稳定 ¹⁹⁷Au 的 ¹⁹⁶Hg 在天然水</text>
+<text x="482" y="304" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">银里仅占 0.15%！其余 99.85% 水银白吃</text>
+<text x="482" y="324" font-size="10.5" fill="#1e293b" text-anchor="start">中子；更惨的是造出的 ¹⁹⁷Au 极爱吸中子</text>
+<text x="482" y="344" font-size="10.5" fill="#dc2626" text-anchor="start" font-weight="700">（98.7 靶恩），转眼又烧回 ¹⁹⁸Hg 水银！</text>
 <rect x="470" y="378" width="258" height="104" rx="8" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.1"/>
 <text x="482" y="400" font-size="10.6" fill="#6d28d9" text-anchor="start" font-weight="700">陷阱 ③：拿铂金 Pt 造黄金 = 倒贴巨款！</text>
-<text x="482" y="422" font-size="10.4" fill="#1e293b" text-anchor="start">¹⁹⁶Pt + n → ¹⁹⁷Pt → ¹⁹⁷Au 虽能得真金，</text>
-<text x="482" y="442" font-size="10.4" fill="#1e293b" text-anchor="start">但原料铂本身就是贵金属，加上反应堆照</text>
-<text x="482" y="462" font-size="10.4" fill="#0f172a" text-anchor="start" font-weight="700">射与同位素分离费，每克成本高达百万美元！</text>
+<text x="482" y="422" font-size="10.5" fill="#1e293b" text-anchor="start">¹⁹⁶Pt + n → ¹⁹⁷Pt → ¹⁹⁷Au 虽能得真金，</text>
+<text x="482" y="442" font-size="10.5" fill="#1e293b" text-anchor="start">但原料铂本身就是贵金属，加上反应堆照</text>
+<text x="482" y="462" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">射与同位素分离费，每克成本高达百万美元！</text>
 </svg>

@@ -49,47 +49,47 @@
 <rect x="458" y="68" width="286" height="34" rx="8" fill="#ea580c"/>
 <text x="601" y="89" font-size="10.8" fill="#ffffff" text-anchor="middle" font-weight="700">典型咸水鱼主流配置（蓝海·高压·开阔洋）</text>
 <rect x="16" y="110" width="144" height="96" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
-<text x="88" y="152.0" font-size="11.0" fill="#dc2626" text-anchor="middle" font-weight="700">① 肌间小刺</text>
-<text x="88" y="172.0" font-size="9.8" fill="#64748b" text-anchor="middle" font-weight="600">（runx2b 基因）</text>
+<text x="88" y="152.0" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="700">① 肌间小刺</text>
+<text x="88" y="172.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="600">（runx2b 基因）</text>
 <rect x="168" y="110" width="282" height="96" rx="9" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.3"/>
-<text x="180" y="134" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="700">鲤科（鲫/草/鲢/武昌鱼）含 80–120+ 根</text>
-<text x="180" y="157" font-size="9.9" fill="#1d6fa5" text-anchor="start" font-weight="500">Y 字形骨化肌间隔肌腱，支撑低速弯体发力。</text>
-<text x="180" y="180" font-size="9.9" fill="#dc2626" text-anchor="start" font-weight="700">【例外】淡水鳜鱼、鲈鱼、黄颡鱼无肌间刺！</text>
+<text x="180" y="134" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">鲤科（鲫/草/鲢/武昌鱼）含 80–120+ 根</text>
+<text x="180" y="157" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="500">Y 字形骨化肌间隔肌腱，支撑低速弯体发力。</text>
+<text x="180" y="180" font-size="10.5" fill="#dc2626" text-anchor="start" font-weight="700">【例外】淡水鳜鱼、鲈鱼、黄颡鱼无肌间刺！</text>
 <rect x="458" y="110" width="286" height="96" rx="9" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.3"/>
-<text x="470" y="134" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="700">高等鲈形目（金枪/石斑/带鱼/大黄鱼）</text>
-<text x="470" y="157" font-size="9.9" fill="#c25014" text-anchor="start" font-weight="500">演化出紧实椎骨与大块肌节，0 根肌间小刺！</text>
-<text x="470" y="180" font-size="9.9" fill="#dc2626" text-anchor="start" font-weight="700">【例外】低等海鱼鲥鱼、沙丁鱼照样满身小刺！</text>
+<text x="470" y="134" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">高等鲈形目（金枪/石斑/带鱼/大黄鱼）</text>
+<text x="470" y="157" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="500">演化出紧实椎骨与大块肌节，0 根肌间小刺！</text>
+<text x="470" y="180" font-size="10.5" fill="#dc2626" text-anchor="start" font-weight="700">【例外】低等海鱼鲥鱼、沙丁鱼照样满身小刺！</text>
 <rect x="16" y="214" width="144" height="88" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
-<text x="88" y="252.0" font-size="11.0" fill="#6d28d9" text-anchor="middle" font-weight="700">② 视觉调谐</text>
-<text x="88" y="272.0" font-size="9.8" fill="#64748b" text-anchor="middle" font-weight="600">（Cyp27c1 酶）</text>
+<text x="88" y="252.0" font-size="11" fill="#6d28d9" text-anchor="middle" font-weight="700">② 视觉调谐</text>
+<text x="88" y="272.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="600">（Cyp27c1 酶）</text>
 <rect x="168" y="214" width="282" height="88" rx="9" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.3"/>
-<text x="180" y="238" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="700">泥沙腐殖质吸收蓝光，水下偏红褐（550–650nm）</text>
-<text x="180" y="261" font-size="9.9" fill="#1d6fa5" text-anchor="start" font-weight="500">高表达 Cyp27c1 将维 A₁ 转为维 A₂（视紫蓝质）</text>
-<text x="180" y="284" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="500">相当于自带“浑水红光/近红外夜视仪”！</text>
+<text x="180" y="238" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">泥沙腐殖质吸收蓝光，水下偏红褐（550–650nm）</text>
+<text x="180" y="261" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="500">高表达 Cyp27c1 将维 A₁ 转为维 A₂（视紫蓝质）</text>
+<text x="180" y="284" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="500">相当于自带“浑水红光/近红外夜视仪”！</text>
 <rect x="458" y="214" width="286" height="88" rx="9" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.3"/>
-<text x="470" y="238" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="700">清澈大洋蓝绿光穿透最深（470–490nm）</text>
-<text x="470" y="261" font-size="9.9" fill="#c25014" text-anchor="start" font-weight="500">视网膜使用维生素 A₁（视紫红质）匹配蓝海；</text>
-<text x="470" y="284" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="500">深海鱼演化超大瞳孔或生物发光诱饵。</text>
+<text x="470" y="238" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">清澈大洋蓝绿光穿透最深（470–490nm）</text>
+<text x="470" y="261" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="500">视网膜使用维生素 A₁（视紫红质）匹配蓝海；</text>
+<text x="470" y="284" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="500">深海鱼演化超大瞳孔或生物发光诱饵。</text>
 <rect x="16" y="310" width="144" height="88" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
-<text x="88" y="348.0" font-size="11.0" fill="#0f766e" text-anchor="middle" font-weight="700">③ 听觉与触须</text>
-<text x="88" y="368.0" font-size="9.8" fill="#64748b" text-anchor="middle" font-weight="600">（韦伯氏器）</text>
+<text x="88" y="348.0" font-size="11" fill="#0f766e" text-anchor="middle" font-weight="700">③ 听觉与触须</text>
+<text x="88" y="368.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="600">（韦伯氏器）</text>
 <rect x="168" y="310" width="282" height="88" rx="9" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.3"/>
-<text x="180" y="334" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="700">视线受阻靠耳朵！骨鳔总目（占淡水鱼 ≈70%）</text>
-<text x="180" y="357" font-size="9.9" fill="#1d6fa5" text-anchor="start" font-weight="500">长出 4 块“韦伯氏小骨”把鱼鳔连上内耳，</text>
-<text x="180" y="380" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="500">高频听力飙至 3–5 kHz；底栖鲤/鲶多味觉触须。</text>
+<text x="180" y="334" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">视线受阻靠耳朵！骨鳔总目（占淡水鱼 ≈70%）</text>
+<text x="180" y="357" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="500">长出 4 块“韦伯氏小骨”把鱼鳔连上内耳，</text>
+<text x="180" y="380" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="500">高频听力飙至 3–5 kHz；底栖鲤/鲶多味觉触须。</text>
 <rect x="458" y="310" width="286" height="88" rx="9" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.3"/>
-<text x="470" y="334" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="700">开阔海域无遮挡，依赖高精度流场侧线阵列</text>
-<text x="470" y="357" font-size="9.9" fill="#c25014" text-anchor="start" font-weight="500">感知几米外鱼群尾流，配合背青腹白“反荫蔽”</text>
-<text x="470" y="380" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="500">保护色，形成成千上万尾同步急转弯鱼球。</text>
+<text x="470" y="334" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">开阔海域无遮挡，依赖高精度流场侧线阵列</text>
+<text x="470" y="357" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="500">感知几米外鱼群尾流，配合背青腹白“反荫蔽”</text>
+<text x="470" y="380" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="500">保护色，形成成千上万尾同步急转弯鱼球。</text>
 <rect x="16" y="406" width="144" height="96" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
-<text x="88" y="448.0" font-size="11.0" fill="#1d6fa5" text-anchor="middle" font-weight="700">④ 鱼鳔与体型</text>
-<text x="88" y="468.0" font-size="9.8" fill="#64748b" text-anchor="middle" font-weight="600">（开鳔 vs 闭鳔）</text>
+<text x="88" y="448.0" font-size="11" fill="#1d6fa5" text-anchor="middle" font-weight="700">④ 鱼鳔与体型</text>
+<text x="88" y="468.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="600">（开鳔 vs 闭鳔）</text>
 <rect x="168" y="406" width="282" height="96" rx="9" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.3"/>
-<text x="180" y="430" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="700">多保留连接食道的“喉鳔管（开鳔）”：夏夜闷热</text>
-<text x="180" y="453" font-size="9.9" fill="#1d6fa5" text-anchor="start" font-weight="500">缺氧时直接浮到水面吞咽空气救急（“浮头”）！</text>
-<text x="180" y="476" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="500">体态偏侧扁（如鲫/鲂），擅长水草间原地急转。</text>
+<text x="180" y="430" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">多保留连接食道的“喉鳔管（开鳔）”：夏夜闷热</text>
+<text x="180" y="453" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="500">缺氧时直接浮到水面吞咽空气救急（“浮头”）！</text>
+<text x="180" y="476" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="500">体态偏侧扁（如鲫/鲂），擅长水草间原地急转。</text>
 <rect x="458" y="406" width="286" height="96" rx="9" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.3"/>
-<text x="470" y="430" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="700">多演化为封闭“闭鳔”（靠奇网分泌高压氧气）</text>
-<text x="470" y="453" font-size="9.9" fill="#c25014" text-anchor="start" font-weight="500">以适应几十米水深水压；高速巡游的鲨鱼、鲭鱼</text>
-<text x="470" y="476" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="500">干脆退化掉鱼鳔，配纺锤流线身+新月尾防炸鳔！</text>
+<text x="470" y="430" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">多演化为封闭“闭鳔”（靠奇网分泌高压氧气）</text>
+<text x="470" y="453" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="500">以适应几十米水深水压；高速巡游的鲨鱼、鲭鱼</text>
+<text x="470" y="476" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="500">干脆退化掉鱼鳔，配纺锤流线身+新月尾防炸鳔！</text>
 </svg>

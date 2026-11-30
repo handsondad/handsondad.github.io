@@ -47,11 +47,11 @@
 <line x1="130.0" y1="188.0" x2="139.0" y2="204.0" stroke="#0f172a" stroke-width="1.7"/>
 <circle cx="130.0" cy="174.0" r="3.2" fill="#0f172a"/>
 <line x1="110.0" y1="164.0" x2="110.0" y2="198.0" stroke="#c25014" stroke-width="2.2" marker-end="url(#arr-orange)"/>
-<text x="105.0" y="180" font-size="11.0" fill="#c25014" text-anchor="end" font-weight="700">mg</text>
-<text x="105.0" y="193" font-size="10.0" fill="#c25014" text-anchor="end" class="mono">588N</text>
+<text x="105.0" y="180" font-size="11" fill="#c25014" text-anchor="end" font-weight="700">mg</text>
+<text x="105.0" y="193" font-size="10.5" fill="#c25014" text-anchor="end" class="mono">588N</text>
 <line x1="150.0" y1="184.0" x2="150.0" y2="150.0" stroke="#1d6fa5" stroke-width="2.2" marker-end="url(#arr-blue)"/>
-<text x="155.0" y="164" font-size="11.0" fill="#1d6fa5" text-anchor="start" font-weight="700">N</text>
-<text x="155.0" y="177" font-size="10.0" fill="#1d6fa5" text-anchor="start" class="mono">588N</text>
+<text x="155.0" y="164" font-size="11" fill="#1d6fa5" text-anchor="start" font-weight="700">N</text>
+<text x="155.0" y="177" font-size="10.5" fill="#1d6fa5" text-anchor="start" class="mono">588N</text>
 <rect x="34" y="224" width="204" height="24" rx="6" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
 <text x="136" y="240" font-size="11.3" fill="#1d6fa5" text-anchor="middle" font-weight="700">秤读数：60.0 kg（正常）</text>
 <text x="136" y="263" font-size="11.2" fill="#0f172a" text-anchor="middle" font-weight="600" class="mono">N = mg = 588 N</text>
@@ -70,11 +70,11 @@
 <line x1="374.0" y1="188.0" x2="383.0" y2="204.0" stroke="#0f172a" stroke-width="1.7"/>
 <circle cx="374.0" cy="174.0" r="3.2" fill="#0f172a"/>
 <line x1="354.0" y1="164.0" x2="354.0" y2="198.0" stroke="#c25014" stroke-width="2.2" marker-end="url(#arr-orange)"/>
-<text x="349.0" y="180" font-size="11.0" fill="#c25014" text-anchor="end" font-weight="700">mg</text>
-<text x="349.0" y="193" font-size="10.0" fill="#c25014" text-anchor="end" class="mono">588N</text>
+<text x="349.0" y="180" font-size="11" fill="#c25014" text-anchor="end" font-weight="700">mg</text>
+<text x="349.0" y="193" font-size="10.5" fill="#c25014" text-anchor="end" class="mono">588N</text>
 <line x1="394.0" y1="184.0" x2="394.0" y2="167.0" stroke="#18794e" stroke-width="2.2" marker-end="url(#arr-green)"/>
-<text x="399.0" y="170" font-size="11.0" fill="#18794e" text-anchor="start" font-weight="700">N</text>
-<text x="399.0" y="183" font-size="10.0" fill="#18794e" text-anchor="start" class="mono">294N</text>
+<text x="399.0" y="170" font-size="11" fill="#18794e" text-anchor="start" font-weight="700">N</text>
+<text x="399.0" y="183" font-size="10.5" fill="#18794e" text-anchor="start" class="mono">294N</text>
 <line x1="454.0" y1="134.0" x2="454.0" y2="156.0" stroke="#18794e" stroke-width="1.8" marker-end="url(#arr-green)"/>
 <text x="454" y="127" font-size="10.8" fill="#18794e" text-anchor="middle" font-weight="700">a↓</text>
 <rect x="278" y="224" width="204" height="24" rx="6" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
@@ -96,9 +96,9 @@
 <line x1="618.0" y1="180.0" x2="627.0" y2="196.0" stroke="#0f172a" stroke-width="1.7"/>
 <circle cx="618.0" cy="166.0" r="3.2" fill="#0f172a"/>
 <line x1="598.0" y1="156.0" x2="598.0" y2="190.0" stroke="#c25014" stroke-width="2.2" marker-end="url(#arr-orange)"/>
-<text x="593.0" y="172" font-size="11.0" fill="#c25014" text-anchor="end" font-weight="700">mg</text>
-<text x="593.0" y="185" font-size="10.0" fill="#c25014" text-anchor="end" class="mono">588N</text>
-<text x="637.0" y="168" font-size="11.0" fill="#c25014" text-anchor="start" font-weight="700">N = 0</text>
+<text x="593.0" y="172" font-size="11" fill="#c25014" text-anchor="end" font-weight="700">mg</text>
+<text x="593.0" y="185" font-size="10.5" fill="#c25014" text-anchor="end" class="mono">588N</text>
+<text x="637.0" y="168" font-size="11" fill="#c25014" text-anchor="start" font-weight="700">N = 0</text>
 <circle cx="652.0" cy="146.0" r="5" fill="#ef4444"/>
 <line x1="698.0" y1="134.0" x2="698.0" y2="172.0" stroke="#c25014" stroke-width="1.8" marker-end="url(#arr-orange)"/>
 <text x="698" y="127" font-size="10.8" fill="#c25014" text-anchor="middle" font-weight="700">a↓</text>
@@ -115,12 +115,12 @@
 <circle cx="87" cy="380" r="2.2" fill="#fbfcfd"/>
 <path d="M88.00,380.00 L89.70,380.03 L91.40,380.13 L93.10,380.29 L94.80,380.52 L96.50,380.81 L98.20,381.17 L99.90,381.59 L101.60,382.08 L103.30,382.63 L105.00,383.25 L106.70,383.93 L108.40,384.68 L110.10,385.49 L111.80,386.37 L113.50,387.31 L115.20,388.32 L116.90,389.39 L118.60,390.53 L120.30,391.73 L122.00,393.00" fill="none" stroke="#1d6fa5" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="134" y="360" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">① 手捏住不动 (a = 0)：</text>
-<text x="134" y="380" font-size="11.0" fill="#1e293b" text-anchor="start">杯底托水产生水压 ρgh &gt; 0，水柱喷出</text>
+<text x="134" y="380" font-size="11" fill="#1e293b" text-anchor="start">杯底托水产生水压 ρgh &gt; 0，水柱喷出</text>
 <line x1="376.0" y1="342.0" x2="376.0" y2="390.0" stroke="#cbd5e1" stroke-width="1.0" stroke-dasharray="3 3"/>
 <path d="M416,346 L422,390 L456,390 L462,346" fill="none" stroke="#c25014" stroke-width="1.8"/>
 <path d="M418,356 L422,389 L456,389 L460,356 Z" fill="#93c5fd" fill-opacity="0.65"/>
 <circle cx="457" cy="382" r="2.2" fill="#3b82f6"/>
 <line x1="400.0" y1="350.0" x2="400.0" y2="384.0" stroke="#c25014" stroke-width="1.8" marker-end="url(#arr-orange)"/>
 <text x="476" y="360" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">② 松手自由下落 (a = g)：</text>
-<text x="476" y="380" font-size="11.0" fill="#1e293b" text-anchor="start">杯与水同速下落，水压差归零、滴水不漏！</text>
+<text x="476" y="380" font-size="11" fill="#1e293b" text-anchor="start">杯与水同速下落，水压差归零、滴水不漏！</text>
 </svg>

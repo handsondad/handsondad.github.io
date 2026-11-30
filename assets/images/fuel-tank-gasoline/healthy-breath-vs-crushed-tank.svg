@@ -41,7 +41,7 @@
 <text x="52" y="129" font-size="11.3" fill="#18794e" text-anchor="start" font-weight="700">场景 A：夏天暴晒或跑完长途 → 轻微向外“噗”一声</text>
 <text x="52" y="151" font-size="10.8" fill="#1e293b" text-anchor="start">• 原因：路面烘烤 + 回油升温令汽油挥发膨胀（微正压）</text>
 <text x="52" y="171" font-size="10.8" fill="#0f172a" text-anchor="start" font-weight="600">• 说明：正好证明你的油箱密封圈与 EVAP 管路严丝合缝！</text>
-<text x="52" y="191" font-size="10.3" fill="#64748b" text-anchor="start">  （若一点气都不存、还飘汽油味，反而可能是胶圈老化漏气）</text>
+<text x="52" y="191" font-size="10.5" fill="#64748b" text-anchor="start">  （若一点气都不存、还飘汽油味，反而可能是胶圈老化漏气）</text>
 <rect x="40" y="224" width="312" height="116" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
 <text x="52" y="245" font-size="11.3" fill="#1d6fa5" text-anchor="start" font-weight="700">场景 B：清晨冷车或刚熄火加油 → 轻微向内吸气声</text>
 <text x="52" y="267" font-size="10.8" fill="#1e293b" text-anchor="start">• 原因：夜间油气冷却收缩（NVLD）或刚完成碳罐负压脱附</text>
@@ -66,12 +66,12 @@
 <text x="40" y="393" font-size="12.3" fill="#0f172a" text-anchor="start" font-weight="700">物理算账：为什么区区半个大气压的负压，能把坚固的钢制或工程塑料（HDPE）油箱压扁？</text>
 <rect x="42" y="404" width="250" height="88" rx="8" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1"/>
 <path d="M 88,426 Q 167,444 246,426 L 252,472 Q 167,454 82,472 Z" fill="#fee2e2" stroke="#dc2626" stroke-width="2.4"/>
-<text x="167" y="453" font-size="10.4" fill="#dc2626" text-anchor="middle" font-weight="700">油箱内被抽至 51.3 kPa</text>
+<text x="167" y="453" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">油箱内被抽至 51.3 kPa</text>
 <line x1="126" y1="410" x2="126" y2="429" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr-blue)"/>
 <line x1="208" y1="410" x2="208" y2="429" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr-blue)"/>
 <line x1="126" y1="488" x2="126" y2="469" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr-blue)"/>
 <line x1="208" y1="488" x2="208" y2="469" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr-blue)"/>
-<text x="167" y="486" font-size="10.2" fill="#6d28d9" text-anchor="middle" font-weight="700">外部大气压 101.3 kPa 四面猛压</text>
+<text x="167" y="486" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="700">外部大气压 101.3 kPa 四面猛压</text>
 <text x="310" y="424" font-size="11.2" fill="#1e293b" text-anchor="start">• 压差计算：外部标准大气压 101.3 kPa，若歧管抽成 -50 kPa 负压，</text>
 <text x="320" y="446" font-size="11.2" fill="#0f172a" text-anchor="start" font-weight="700">油箱壁内外压差 ΔP = 50,000 Pa（每平方米承受 5 吨压力！）。</text>
 <text x="310" y="469" font-size="11.2" fill="#1e293b" text-anchor="start">• 以典型 60 L 扁平油箱单侧受压面积 A ≈ 0.6 m² 计算：</text>

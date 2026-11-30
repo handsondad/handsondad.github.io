@@ -82,14 +82,14 @@
 <text x="530.0" y="129.0" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="600">下井 383 米：电报同步顶底双摆钟</text>
 <rect x="408" y="168" width="312" height="132" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
 <text x="422" y="188" font-size="10.5" fill="#475569" text-anchor="start" font-weight="700">头顶 383 m 表层岩壳（ρ壳 ≈ 2.5 g/cm³）</text>
-<text x="422" y="205" font-size="10.2" fill="#64748b" text-anchor="start">球壳定理：壳内各向引力相消 → 不再向下拉你</text>
+<text x="422" y="205" font-size="10.5" fill="#64748b" text-anchor="start">球壳定理：壳内各向引力相消 → 不再向下拉你</text>
 <rect x="592" y="168" width="44" height="132" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
 <rect x="646" y="152" width="68" height="28" rx="5" fill="#eff6ff" stroke="#0284c7" stroke-width="1.5"/>
-<text x="680" y="170" font-size="10.2" fill="#1d6fa5" text-anchor="middle" font-weight="700">井口摆钟 g₀</text>
+<text x="680" y="170" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">井口摆钟 g₀</text>
 <line x1="614.0" y1="168.0" x2="614.0" y2="286.0" stroke="#c25014" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 3"/>
-<text x="584" y="238" font-size="10" fill="#c25014" text-anchor="end" font-weight="700">电报线同步</text>
+<text x="584" y="238" font-size="10.5" fill="#c25014" text-anchor="end" font-weight="700">电报线同步</text>
 <rect x="646" y="268" width="68" height="28" rx="5" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5"/>
-<text x="680" y="286" font-size="10.2" fill="#6d28d9" text-anchor="middle" font-weight="700">井底摆钟 g井</text>
+<text x="680" y="286" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="700">井底摆钟 g井</text>
 <path d="M 418,300 Q 564,274 710,300" fill="none" stroke="#dc2626" stroke-width="2.5"/>
 <text x="515" y="314" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">脚下更靠近高密度铁镍地核（ρ⊕ &gt; 1.5 ρ壳）！</text>
 <rect x="404" y="322" width="320" height="164" rx="10" fill="#f3e8ff" stroke="#d8b4fe" stroke-width="1"/>

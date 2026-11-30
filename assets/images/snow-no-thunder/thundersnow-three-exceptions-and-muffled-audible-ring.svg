@@ -67,9 +67,9 @@
 <text x="564" y="131" font-size="10.8" fill="#c25014" text-anchor="middle" font-weight="700">夏日雷声可听圈：半径 ≈ 16 km（覆盖约 800 km²）</text>
 <circle cx="564" cy="224" r="82" fill="#fef1e8" stroke="#c25014" stroke-width="1.6" stroke-dasharray="5 3"/>
 <circle cx="564" cy="224" r="20.5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="2.2"/>
-<text x="564" y="229" font-size="14.0" fill="#dc2626" text-anchor="middle">⚡</text>
+<text x="564" y="229" font-size="14" fill="#dc2626" text-anchor="middle">⚡</text>
 <text x="564" y="262" font-size="10.8" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="halo">冬雪可听圈：3~5 km</text>
-<text x="564" y="280" font-size="10.2" fill="#1e293b" text-anchor="middle" class="halo">（仅约 50 km²）</text>
+<text x="564" y="280" font-size="10.5" fill="#1e293b" text-anchor="middle" class="halo">（仅约 50 km²）</text>
 <text x="564" y="332" font-size="10.8" fill="#dc2626" text-anchor="middle" font-weight="700">覆盖面积暴跌 93.7%，隔两条街就听不见！</text>
 <rect x="402" y="362" width="324" height="114" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.1"/>
 <text x="414" y="384" font-size="11.2" fill="#0f766e" text-anchor="start" font-weight="700">为什么“雷打雪”的雷声总像闷在厚棉被里？</text>

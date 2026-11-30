@@ -45,20 +45,20 @@
 <ellipse cx="96" cy="176" rx="58" ry="44" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.4" stroke-dasharray="4 3"/>
 <text x="96" y="171" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">① 原始星云</text>
 <text x="96" y="190" font-size="10.5" fill="#1e293b" text-anchor="middle">R ≈ 1 光年</text>
-<text x="96" y="236" font-size="10.3" fill="#64748b" text-anchor="middle">湍流无法 100% 抵消</text>
-<text x="96" y="252" font-size="10.3" fill="#0f172a" text-anchor="middle" font-weight="600">残余微弱净旋转</text>
+<text x="96" y="236" font-size="10.5" fill="#64748b" text-anchor="middle">湍流无法 100% 抵消</text>
+<text x="96" y="252" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600">残余微弱净旋转</text>
 <line x1="160.0" y1="176.0" x2="188.0" y2="176.0" stroke="#1d6fa5" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-blue)"/>
 <ellipse cx="242" cy="176" rx="46" ry="15" fill="#fef1e8" stroke="#c25014" stroke-width="1.6"/>
 <circle cx="242" cy="176" r="10" fill="#c25014"/>
 <text x="242" y="145" font-size="11" fill="#c25014" text-anchor="middle" font-weight="700">② 坍缩摊成圆盘</text>
-<text x="242" y="236" font-size="10.3" fill="#64748b" text-anchor="middle">垂直方向掉向赤道面</text>
-<text x="242" y="252" font-size="10.3" fill="#0f172a" text-anchor="middle" font-weight="600">水平角动量拉住物质</text>
+<text x="242" y="236" font-size="10.5" fill="#64748b" text-anchor="middle">垂直方向掉向赤道面</text>
+<text x="242" y="252" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600">水平角动量拉住物质</text>
 <line x1="294.0" y1="176.0" x2="318.0" y2="176.0" stroke="#c25014" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-orange)"/>
 <circle cx="352" cy="176" r="24" fill="#e7f6ee" stroke="#18794e" stroke-width="1.8"/>
 <line x1="352.0" y1="142.0" x2="352.0" y2="210.0" stroke="#18794e" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 2"/>
 <text x="352" y="180" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">ω 暴增!</text>
 <text x="352" y="236" font-size="11" fill="#18794e" text-anchor="middle" font-weight="700">③ 恒星与行星</text>
-<text x="352" y="252" font-size="10.3" fill="#0f172a" text-anchor="middle" font-weight="600">继承同一转向</text>
+<text x="352" y="252" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600">继承同一转向</text>
 <rect x="28" y="274" width="356" height="174" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
 <text x="40" y="296" font-size="11.3" fill="#0f172a" text-anchor="start" font-weight="700">为什么牛顿当年感叹“第一推动”，而现代天体物理不慌？</text>
 <text x="40" y="319" font-size="10.8" fill="#1e293b" text-anchor="start">• 真实宇宙气体云受邻近超新星冲击与星系差异旋转扰动，</text>
@@ -88,6 +88,6 @@
 <text x="432" y="358" font-size="10.8" fill="#1e293b" text-anchor="start">自转速率：每秒几十圈至 716 圈!</text>
 <rect x="420" y="386" width="312" height="62" rx="8" fill="#fffbeb" stroke="#fcd34d"/>
 <text x="432" y="407" font-size="11" fill="#b45309" text-anchor="start" font-weight="700">心算验证（③→④ 恒星铁核坍缩为中子星）：</text>
-<text x="432" y="427" font-size="10.4" fill="#1e293b" text-anchor="start">半径从 1.2万km 缩至 12km（缩 1,000倍）⇒ 转动惯量 I∝R²</text>
-<text x="432" y="442" font-size="10.4" fill="#0f172a" text-anchor="start" font-weight="600">骤降 100 万倍 ⇒ 原本 10天/圈 直接飙到 每秒超 1 圈！</text>
+<text x="432" y="427" font-size="10.5" fill="#1e293b" text-anchor="start">半径从 1.2万km 缩至 12km（缩 1,000倍）⇒ 转动惯量 I∝R²</text>
+<text x="432" y="442" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600">骤降 100 万倍 ⇒ 原本 10天/圈 直接飙到 每秒超 1 圈！</text>
 </svg>

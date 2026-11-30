@@ -67,9 +67,9 @@
 <rect x="543" y="246" width="10" height="22" rx="1" fill="#94a3b8" stroke="#475569" stroke-width="1.2"/>
 <rect x="524" y="268" width="48" height="10" rx="2" fill="#64748b" stroke="#475569" stroke-width="1.4"/>
 <text x="548" y="296" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">右轨（弯道外轨）</text>
-<text x="92" y="178" font-size="12.0" fill="#0f766e" text-anchor="middle" font-weight="700">⇐ 弯心在左侧</text>
+<text x="92" y="178" font-size="12" fill="#0f766e" text-anchor="middle" font-weight="700">⇐ 弯心在左侧</text>
 <text x="92" y="200" font-size="11.5" fill="#64748b" text-anchor="middle">(列车向纸内开)</text>
-<text x="666" y="178" font-size="12.0" fill="#c25014" text-anchor="middle" font-weight="700">离心惯性外推 ⇒</text>
+<text x="666" y="178" font-size="12" fill="#c25014" text-anchor="middle" font-weight="700">离心惯性外推 ⇒</text>
 <text x="666" y="200" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="700">横移量 y_R (mm)</text>
 <g class="ws-shift-anim">
 <rect x="184" y="168" width="428" height="12" rx="4" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>

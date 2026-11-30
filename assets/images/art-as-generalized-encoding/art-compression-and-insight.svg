@@ -42,66 +42,66 @@
 <text x="55" y="105" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">1</text>
 <text x="70" y="105" font-size="11.2" fill="#1d6fa5" text-anchor="start" font-weight="700">高维原始经验</text>
 <rect x="58.0" y="117.0" width="112" height="20" rx="10.0" fill="#ffffff" stroke="#1d6fa5" stroke-width="1" stroke-opacity="0.35"/>
-<text x="114.0" y="130.6" font-size="9.6" fill="#1d6fa5" text-anchor="middle" font-weight="600">无限细节流</text>
-<text x="114" y="158" font-size="9.7" fill="#0f172a" text-anchor="middle" font-weight="600">山川光影、声响气味</text>
-<text x="114" y="178" font-size="9.7" fill="#0f172a" text-anchor="middle">身体冷暖与时间绵延</text>
-<text x="114" y="198" font-size="9.7" fill="#64748b" text-anchor="middle">（原始维度近乎无穷）</text>
+<text x="114.0" y="130.6" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="600">无限细节流</text>
+<text x="114" y="158" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600">山川光影、声响气味</text>
+<text x="114" y="178" font-size="10.5" fill="#0f172a" text-anchor="middle">身体冷暖与时间绵延</text>
+<text x="114" y="198" font-size="10.5" fill="#64748b" text-anchor="middle">（原始维度近乎无穷）</text>
 <line x1="193.0" y1="154.0" x2="210.0" y2="154.0" stroke="#1d6fa5" stroke-width="1.9" marker-end="url(#arr-purple)"/>
 <rect x="214" y="82" width="152" height="144" rx="8" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1"/>
 <circle cx="231" cy="101" r="9.5" fill="#ffffff" stroke="#6d28d9" stroke-width="1.2"/>
 <text x="231" y="105" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">2</text>
 <text x="246" y="105" font-size="11.2" fill="#6d28d9" text-anchor="start" font-weight="700">审美取舍与留白</text>
 <rect x="234.0" y="117.0" width="112" height="20" rx="10.0" fill="#ffffff" stroke="#6d28d9" stroke-width="1" stroke-opacity="0.35"/>
-<text x="290.0" y="130.6" font-size="9.6" fill="#6d28d9" text-anchor="middle" font-weight="600">关系蒸馏器</text>
-<text x="290" y="158" font-size="9.7" fill="#0f172a" text-anchor="middle" font-weight="600">主动舍弃冗余枝蔓</text>
-<text x="290" y="178" font-size="9.7" fill="#0f172a" text-anchor="middle">只抓动势、冲突转折</text>
-<text x="290" y="198" font-size="9.7" fill="#64748b" text-anchor="middle">与“计白当黑”的缺口</text>
+<text x="290.0" y="130.6" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="600">关系蒸馏器</text>
+<text x="290" y="158" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600">主动舍弃冗余枝蔓</text>
+<text x="290" y="178" font-size="10.5" fill="#0f172a" text-anchor="middle">只抓动势、冲突转折</text>
+<text x="290" y="198" font-size="10.5" fill="#64748b" text-anchor="middle">与“计白当黑”的缺口</text>
 <line x1="369.0" y1="154.0" x2="386.0" y2="154.0" stroke="#6d28d9" stroke-width="1.9" marker-end="url(#arr-orange)"/>
 <rect x="390" y="82" width="152" height="144" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
 <circle cx="407" cy="101" r="9.5" fill="#ffffff" stroke="#c25014" stroke-width="1.2"/>
 <text x="407" y="105" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">3</text>
 <text x="422" y="105" font-size="11.2" fill="#c25014" text-anchor="start" font-weight="700">低比特符号载体</text>
 <rect x="410.0" y="117.0" width="112" height="20" rx="10.0" fill="#ffffff" stroke="#c25014" stroke-width="1" stroke-opacity="0.35"/>
-<text x="466.0" y="130.6" font-size="9.6" fill="#c25014" text-anchor="middle" font-weight="600">作品编码层</text>
-<text x="466" y="158" font-size="9.7" fill="#0f172a" text-anchor="middle" font-weight="600">寥寥数笔水墨蝌蚪</text>
-<text x="466" y="178" font-size="9.7" fill="#0f172a" text-anchor="middle">二十八字绝句、和弦</text>
-<text x="466" y="198" font-size="9.7" fill="#64748b" text-anchor="middle">车座与车把拼成牛头</text>
+<text x="466.0" y="130.6" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="600">作品编码层</text>
+<text x="466" y="158" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600">寥寥数笔水墨蝌蚪</text>
+<text x="466" y="178" font-size="10.5" fill="#0f172a" text-anchor="middle">二十八字绝句、和弦</text>
+<text x="466" y="198" font-size="10.5" fill="#64748b" text-anchor="middle">车座与车把拼成牛头</text>
 <line x1="545.0" y1="154.0" x2="562.0" y2="154.0" stroke="#c25014" stroke-width="1.9" marker-end="url(#arr-green)"/>
 <rect x="566" y="82" width="152" height="144" rx="8" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
 <circle cx="583" cy="101" r="9.5" fill="#ffffff" stroke="#18794e" stroke-width="1.2"/>
 <text x="583" y="105" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">4</text>
 <text x="598" y="105" font-size="11.2" fill="#18794e" text-anchor="start" font-weight="700">观者先验解压</text>
 <rect x="586.0" y="117.0" width="112" height="20" rx="10.0" fill="#ffffff" stroke="#18794e" stroke-width="1" stroke-opacity="0.35"/>
-<text x="642.0" y="130.6" font-size="9.6" fill="#18794e" text-anchor="middle" font-weight="600">脑内高维重构</text>
-<text x="642" y="158" font-size="9.7" fill="#0f172a" text-anchor="middle" font-weight="600">调动记忆与文化先验</text>
-<text x="642" y="178" font-size="9.7" fill="#0f172a" text-anchor="middle">听见画外“十里蛙声”</text>
-<text x="642" y="198" font-size="9.7" fill="#64748b" text-anchor="middle">展开一整个精神世界</text>
-<text x="380" y="246" font-size="10.2" fill="#0f172a" text-anchor="middle" font-weight="700">贡布里希“观者的本分”：艺术家故意留出结构缺口，观者用一生经验完成最后一步高倍解码。</text>
+<text x="642.0" y="130.6" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="600">脑内高维重构</text>
+<text x="642" y="158" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600">调动记忆与文化先验</text>
+<text x="642" y="178" font-size="10.5" fill="#0f172a" text-anchor="middle">听见画外“十里蛙声”</text>
+<text x="642" y="198" font-size="10.5" fill="#64748b" text-anchor="middle">展开一整个精神世界</text>
+<text x="380" y="246" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">贡布里希“观者的本分”：艺术家故意留出结构缺口，观者用一生经验完成最后一步高倍解码。</text>
 <rect x="24" y="272" width="344" height="220" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="38.0" y="286.0" width="224" height="22" rx="11.0" fill="#ffffff" stroke="#475569" stroke-width="1" stroke-opacity="0.35"/>
-<text x="150.0" y="301.0" font-size="10.0" fill="#475569" text-anchor="middle" font-weight="600">对照 A：工程数据压缩（保真复刻）</text>
+<text x="150.0" y="301.0" font-size="10.5" fill="#475569" text-anchor="middle" font-weight="600">对照 A：工程数据压缩（保真复刻）</text>
 <text x="38" y="326" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">代表：PNG 无损预测 / JPEG 频域余弦量化</text>
-<text x="38" y="348" font-size="9.8" fill="#1e293b" text-anchor="start">• 压缩对象：统计重复像素与人眼不敏感高频分量</text>
-<text x="38" y="369" font-size="9.8" fill="#1e293b" text-anchor="start">• 解码准则：所有设备还原出的画面越一致越成功</text>
-<text x="38" y="390" font-size="9.8" fill="#1e293b" text-anchor="start">• 认知影响：只搬运像素，不要求重构观者的世界模型</text>
+<text x="38" y="348" font-size="10.5" fill="#1e293b" text-anchor="start">• 压缩对象：统计重复像素与人眼不敏感高频分量</text>
+<text x="38" y="369" font-size="10.5" fill="#1e293b" text-anchor="start">• 解码准则：所有设备还原出的画面越一致越成功</text>
+<text x="38" y="390" font-size="10.5" fill="#1e293b" text-anchor="start">• 认知影响：只搬运像素，不要求重构观者的世界模型</text>
 <rect x="38" y="406" width="316" height="72" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
-<text x="196" y="430" font-size="10.0" fill="#1d6fa5" text-anchor="middle" font-weight="700">原图 X (24 MB)  →  码流 (1.2 MB)  →  还原图 X̂</text>
-<text x="196" y="452" font-size="9.6" fill="#0f172a" text-anchor="middle" font-weight="600">优化目标：像素重构误差 d(X, X̂) → 0</text>
-<text x="196" y="470" font-size="9.2" fill="#64748b" text-anchor="middle">（忠实存档，不追求“言外之意”）</text>
+<text x="196" y="430" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">原图 X (24 MB)  →  码流 (1.2 MB)  →  还原图 X̂</text>
+<text x="196" y="452" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600">优化目标：像素重构误差 d(X, X̂) → 0</text>
+<text x="196" y="470" font-size="10.5" fill="#64748b" text-anchor="middle">（忠实存档，不追求“言外之意”）</text>
 <rect x="382" y="272" width="354" height="220" rx="10" fill="#f3e8ff" stroke="#c4b5fd" stroke-width="1"/>
 <rect x="396.0" y="286.0" width="234" height="22" rx="11.0" fill="#ffffff" stroke="#6d28d9" stroke-width="1" stroke-opacity="0.35"/>
-<text x="513.0" y="301.0" font-size="10.0" fill="#6d28d9" text-anchor="middle" font-weight="600">对照 B：艺术压缩与“顿悟压缩跃迁”</text>
+<text x="513.0" y="301.0" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="600">对照 B：艺术压缩与“顿悟压缩跃迁”</text>
 <rect x="396" y="316" width="326" height="98" rx="7" fill="#ffffff" stroke="#6d28d9" stroke-width="1"/>
 <line x1="434.0" y1="396.0" x2="706.0" y2="396.0" stroke="#475569" stroke-width="1.3"/>
 <line x1="434.0" y1="396.0" x2="434.0" y2="330.0" stroke="#475569" stroke-width="1.3"/>
-<text x="428" y="340" font-size="8.8" fill="#475569" text-anchor="end">描述</text>
-<text x="428" y="352" font-size="8.8" fill="#475569" text-anchor="end">长度</text>
+<text x="428" y="340" font-size="10.5" fill="#475569" text-anchor="end">描述</text>
+<text x="428" y="352" font-size="10.5" fill="#475569" text-anchor="end">长度</text>
 <polyline points="442,346 546,346 566,374 696,374" fill="none" stroke="#6d28d9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="578.0" y1="347.0" x2="578.0" y2="371.0" stroke="#18794e" stroke-width="1.8" marker-end="url(#arr-green)"/>
-<text x="494" y="341" font-size="9.0" fill="#c25014" text-anchor="middle" font-weight="700">顿悟前 L_前（线索零散）</text>
-<text x="642" y="357" font-size="9.8" fill="#18794e" text-anchor="middle" font-weight="700">ΔL = L_前 − L_后 &gt; 0</text>
-<text x="642" y="389" font-size="9.0" fill="#6d28d9" text-anchor="middle" font-weight="700">顿悟后 L_后（一通百通）</text>
-<text x="396" y="434" font-size="9.6" fill="#0f172a" text-anchor="start" font-weight="600">• 齐白石不画蛙只画溪中蝌蚪；毕加索用旧车座配车把秒变公牛头</text>
-<text x="396" y="455" font-size="9.6" fill="#1e293b" text-anchor="start">• 当零散细节突然被一个新结构统摄，主观描述长度瞬间坍缩 ΔL &gt; 0</text>
-<text x="396" y="476" font-size="9.6" fill="#6d28d9" text-anchor="start" font-weight="700">• 这股“认知压缩率跃升”释放的惊喜与快感，就是审美里的顿悟（Aha!）</text>
+<text x="494" y="341" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">顿悟前 L_前（线索零散）</text>
+<text x="642" y="357" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">ΔL = L_前 − L_后 &gt; 0</text>
+<text x="642" y="389" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="700">顿悟后 L_后（一通百通）</text>
+<text x="396" y="434" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600">• 齐白石不画蛙只画溪中蝌蚪；毕加索用旧车座配车把秒变公牛头</text>
+<text x="396" y="455" font-size="10.5" fill="#1e293b" text-anchor="start">• 当零散细节突然被一个新结构统摄，主观描述长度瞬间坍缩 ΔL &gt; 0</text>
+<text x="396" y="476" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="700">• 这股“认知压缩率跃升”释放的惊喜与快感，就是审美里的顿悟（Aha!）</text>
 </svg>

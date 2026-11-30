@@ -44,7 +44,7 @@
 <text x="106" y="232" font-size="11.5" fill="#475569" text-anchor="start" font-weight="700">R±b₀</text>
 <text x="238" y="152" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">外轨 S_外 = (R+b₀)θ</text>
 <text x="238" y="176" font-size="11.5" fill="#0f766e" text-anchor="start" font-weight="700">内轨 S_内 = (R-b₀)θ</text>
-<text x="238" y="204" font-size="12.0" fill="#dc2626" text-anchor="start" font-weight="700">路程差 ΔS = 2b₀θ</text>
+<text x="238" y="204" font-size="12" fill="#dc2626" text-anchor="start" font-weight="700">路程差 ΔS = 2b₀θ</text>
 <text x="238" y="226" font-size="11.5" fill="#1e293b" text-anchor="start">（与弯道半径 R 无关！）</text>
 <text x="238" y="252" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="600">标准轨距拐 90° 弯：</text>
 <text x="238" y="274" font-size="11.8" fill="#dc2626" text-anchor="start" font-weight="700">外轮必多走 2.36 米！</text>
