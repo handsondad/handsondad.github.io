@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">山泉参与的水循环路径图</title>
+<desc id="desc">主图从海湖蒸发经大气输送形成云在山顶降水部分水入渗进入地下径流最后在山谷出露成泉底部两张卡片说明高处补给靠雨雪低处出露靠水头差土壤水停留天到季节深部地下水可能数年甚至更久。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="509" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">山泉的水不是从山里长出来的：它先被大气送到高处</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">蒸发、输送、降水、入渗、地下径流、出露——这是一条闭合的水循环。</text>
+<rect x="24" y="74" width="712" height="300" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<path d="M50 316 L190 200 L290 316 Z" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.4"/>
+<path d="M250 316 L390 160 L520 316 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="1.4"/>
+<path d="M480 316 L610 210 L730 316 Z" fill="#fef1e8" stroke="#c25014" stroke-width="1.4"/>
+<ellipse cx="360" cy="118" rx="74" ry="28" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="360" y="124" font-size="10.5" fill="#475569" text-anchor="middle">云（大气输送）</text>
+<text x="110" y="286" font-size="10.5" fill="#1d6fa5" text-anchor="middle">海 / 湖</text>
+<text x="385" y="286" font-size="10.5" fill="#18794e" text-anchor="middle">山顶降水</text>
+<text x="610" y="286" font-size="10.5" fill="#c25014" text-anchor="middle">山谷泉</text>
+<line x1="150.0" y1="250.0" x2="290.0" y2="142.0" stroke="#1d6fa5" stroke-width="2" stroke-linecap="round"/>
+<text x="150" y="186" font-size="10.5" fill="#1d6fa5" text-anchor="start">蒸发</text>
+<line x1="430.0" y1="144.0" x2="500.0" y2="240.0" stroke="#18794e" stroke-width="2" stroke-linecap="round"/>
+<text x="452" y="180" font-size="10.5" fill="#18794e" text-anchor="start">降水</text>
+<line x1="408.0" y1="280.0" x2="560.0" y2="280.0" stroke="#6d28d9" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="472" y="264" font-size="10.5" fill="#6d28d9" text-anchor="middle">入渗 → 地下径流</text>
+<circle cx="600" cy="280" r="6" fill="#c25014"/>
+<text x="600" y="252" font-size="10.5" fill="#c25014" text-anchor="middle">出露成泉</text>
+<text x="42" y="348" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">关键：水通过大气环流到达高处，再在重力与水头差作用下回到低处。</text>
+<rect x="24" y="392" width="340" height="100" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="406" width="312" height="32" rx="7" fill="#eaf4fb"/>
+<text x="194.0" y="429" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">山里没有“自动抽水机”</text>
+<text x="44" y="466" font-size="10.5" fill="#1e293b" text-anchor="start">高处补给靠雨雪</text>
+<text x="44" y="500" font-size="10.5" fill="#1e293b" text-anchor="start">低处出露靠水头差</text>
+<rect x="396" y="392" width="340" height="100" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="410" y="406" width="312" height="32" rx="7" fill="#e7f6ee"/>
+<text x="566.0" y="429" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">时间尺度差别很大</text>
+<text x="416" y="466" font-size="10.5" fill="#1e293b" text-anchor="start">土壤水：天到季节</text>
+<text x="416" y="500" font-size="10.5" fill="#1e293b" text-anchor="start">深部地下水：数年甚至更久</text>
+</svg>

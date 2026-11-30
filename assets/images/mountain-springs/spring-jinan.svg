@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">济南泉域从南部补给到市区出露的地质剖面图</title>
+<desc id="desc">剖面图显示济南南部山区降水入渗进入石灰岩裂隙与岩溶通道地下水自南向北径流在北部遇阻水岩体后沿断裂上升形成泉群底部说明补给区是南部泰山北麓石灰岩出露区在北部受岩体与地层阻挡沿裂隙上升并注明依据山东省地矿局科普。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="509" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">把镜头拉到济南：山高、石灰岩、阻水岩体，凑出一座泉城</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">案例展示地形、岩性和构造如何一起决定水从哪里冒出来。</text>
+<rect x="24" y="74" width="712" height="326" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<path d="M40 300 L250 150 L470 300 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="1.4"/>
+<path d="M470 300 L600 210 L730 300 Z" fill="#fef1e8" stroke="#c25014" stroke-width="1.4"/>
+<path d="M70 296 C180 250 300 250 410 292 C500 322 580 300 700 282" fill="none" stroke="#1d6fa5" stroke-width="2.4"/>
+<text x="150" y="210" font-size="10.5" fill="#1d6fa5" text-anchor="start">南部山区：降水入渗</text>
+<line x1="150.0" y1="226.0" x2="176.0" y2="252.0" stroke="#1d6fa5" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="210.0" y1="244.0" x2="236.0" y2="270.0" stroke="#1d6fa5" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="270.0" y1="258.0" x2="296.0" y2="284.0" stroke="#1d6fa5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="360" y="274" font-size="10.5" fill="#b7791f" text-anchor="start">石灰岩裂隙 / 岩溶通道</text>
+<line x1="300.0" y1="270.0" x2="560.0" y2="276.0" stroke="#6d28d9" stroke-width="2.4" stroke-linecap="round"/>
+<text x="430" y="250" font-size="10.5" fill="#6d28d9" text-anchor="middle">自南向北径流</text>
+<rect x="565" y="252" width="54" height="56" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.4"/>
+<text x="592" y="284" font-size="10.5" fill="#475569" text-anchor="middle">阻水</text>
+<line x1="600.0" y1="274.0" x2="660.0" y2="176.0" stroke="#b42318" stroke-width="3" stroke-linecap="round"/>
+<circle cx="660" cy="170" r="8" fill="#b42318"/>
+<text x="660" y="148" font-size="10.5" fill="#b42318" text-anchor="middle">泉群出露</text>
+<text x="42" y="378" font-size="10.5" fill="#64748b" text-anchor="start">据山东省地矿局科普：南部补给、南高北低单斜构造、北部阻水与断裂共同控制济南泉群。</text>
+<rect x="24" y="424" width="340" height="70" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="438" width="312" height="32" rx="7" fill="#e7f6ee"/>
+<text x="194.0" y="461" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">补给区</text>
+<text x="44" y="498" font-size="10.5" fill="#1e293b" text-anchor="start">南部泰山北麓石灰岩接受降水</text>
+<rect x="396" y="424" width="340" height="70" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="410" y="438" width="312" height="32" rx="7" fill="#fee9e7"/>
+<text x="566.0" y="461" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">出露区</text>
+<text x="416" y="498" font-size="10.5" fill="#1e293b" text-anchor="start">北部遇岩体与地层阻挡，沿裂隙上升</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">水力坡度驱动地下水从补给区流向泉口图</title>
+<desc id="desc">剖面图显示高山补给区为高水头泉与河谷为低水头蓝色地下水面连接两者紫色箭头标注水力坡度等于水头差除以距离底部卡片说明水头由位置高度与压力水头组成地下水从高水头流向低水头达西定律定性为流量正比于渗透系数坡度断面砂砾溶洞快黏土完整岩石慢。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="509" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">水为什么往山下走：它不是追低处，而是从高水头流向低水头</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">水头包含位置高度与压力两部分；两者的差，驱动地下水在孔隙中渗流。</text>
+<rect x="24" y="74" width="712" height="316" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<path d="M50 300 L220 150 L380 300 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="1.4"/>
+<path d="M380 300 L550 180 L730 300 Z" fill="#fef1e8" stroke="#c25014" stroke-width="1.4"/>
+<path d="M80 300 C200 250 300 260 410 292 C520 324 630 320 720 306" fill="none" stroke="#1d6fa5" stroke-width="2.4"/>
+<circle cx="180" cy="204" r="8" fill="#1d6fa5"/>
+<text x="180" y="178" font-size="10.5" fill="#1d6fa5" text-anchor="middle">高水头（补给区）</text>
+<circle cx="560" cy="288" r="8" fill="#c25014"/>
+<text x="560" y="262" font-size="10.5" fill="#c25014" text-anchor="middle">低水头（泉 / 河谷）</text>
+<line x1="210.0" y1="224.0" x2="520.0" y2="280.0" stroke="#6d28d9" stroke-width="2.4" stroke-linecap="round"/>
+<text x="350" y="238" font-size="10.5" fill="#6d28d9" text-anchor="middle">水力坡度 = 水头差 ÷ 距离</text>
+<text x="52" y="344" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">水头 = 位置高度 + 压力水头；地下水总是从高水头流向低水头。</text>
+<text x="52" y="372" font-size="10.5" fill="#64748b" text-anchor="start">渗流路径可很长、很慢，但方向由水头差决定。</text>
+<rect x="24" y="410" width="340" height="84" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="424" width="312" height="32" rx="7" fill="#eaf4fb"/>
+<text x="194.0" y="447" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">达西定律（定性看）</text>
+<text x="44" y="484" font-size="10.5" fill="#1e293b" text-anchor="start">流量 ∝ 渗透系数 × 坡度 × 断面</text>
+<rect x="396" y="410" width="340" height="84" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="410" y="424" width="312" height="32" rx="7" fill="#e7f6ee"/>
+<text x="566.0" y="447" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">为什么有快有慢</text>
+<text x="416" y="484" font-size="10.5" fill="#1e293b" text-anchor="start">砂砾和溶洞快，黏土和完整岩石慢</text>
+</svg>
