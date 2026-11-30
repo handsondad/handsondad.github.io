@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">双能 X 射线安检的物质分类原理图</title>
+<desc id="desc">左侧低能与高能X光穿过行李衰减差异进入中间行李方框标注I等于I0乘e的负μt右侧得到有效原子序数估算并把有机物无机物和金属用不同颜色显示底部三张卡片说明单能主要看厚度密度双能用高低能比值估算Zeff把有机物从金属中分出但食品塑料也是有机物必须结合形状与复检。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="509" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">双能 X 光：不是“看得更清楚”，而是能猜出材料类别</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">高能和低能两种 X 射线穿过行李，衰减比例不同，就能估算有效原子序数。</text>
+<rect x="24" y="74" width="712" height="300" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="50" y="116" width="126" height="76" rx="10" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="113" y="150" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">低能 X 光</text>
+<text x="113" y="176" font-size="10.5" fill="#1e293b" text-anchor="middle">更敏感于原子序数</text>
+<rect x="50" y="244" width="126" height="76" rx="10" fill="#fef1e8" stroke="#c25014"/>
+<text x="113" y="278" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">高能 X 光</text>
+<text x="113" y="304" font-size="10.5" fill="#1e293b" text-anchor="middle">穿透能力更强</text>
+<line x1="176.0" y1="154.0" x2="300.0" y2="202.0" stroke="#1d6fa5" stroke-width="2" stroke-linecap="round"/>
+<line x1="176.0" y1="282.0" x2="300.0" y2="234.0" stroke="#c25014" stroke-width="2" stroke-linecap="round"/>
+<rect x="300" y="150" width="160" height="136" rx="10" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="380" y="184" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="700">行李 / 物质</text>
+<text x="380" y="222" font-size="11" fill="#6d28d9" text-anchor="middle">I = I₀ e^(−μt)</text>
+<text x="380" y="258" font-size="10.5" fill="#1e293b" text-anchor="middle">测两种衰减的比值</text>
+<line x1="460.0" y1="218.0" x2="550.0" y2="218.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<rect x="550" y="150" width="150" height="136" rx="10" fill="#e7f6ee" stroke="#18794e"/>
+<text x="625" y="184" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">Zeff 估算</text>
+<text x="625" y="222" font-size="10.5" fill="#1e293b" text-anchor="middle">有机物 / 无机物</text>
+<text x="625" y="258" font-size="10.5" fill="#1e293b" text-anchor="middle">金属用不同颜色</text>
+<text x="50" y="346" font-size="10.5" fill="#64748b" text-anchor="start">注意：颜色是算法分类结果，只表示“像哪类材料”，不是化学鉴定。</text>
+<rect x="24" y="392" width="224" height="100" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="406" width="196" height="32" rx="7" fill="#eaf4fb"/>
+<text x="136.0" y="429" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">单能 X 光</text>
+<text x="44" y="466" font-size="10.5" fill="#1e293b" text-anchor="start">主要看厚度与密度</text>
+<text x="44" y="500" font-size="10.5" fill="#1e293b" text-anchor="start">金属清晰，有机物难分</text>
+<rect x="268" y="392" width="224" height="100" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="282" y="406" width="196" height="32" rx="7" fill="#e7f6ee"/>
+<text x="380.0" y="429" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">双能 X 光</text>
+<text x="288" y="466" font-size="10.5" fill="#1e293b" text-anchor="start">用高低能比值估算 Zeff</text>
+<text x="288" y="500" font-size="10.5" fill="#1e293b" text-anchor="start">把有机物从金属中分出</text>
+<rect x="512" y="392" width="224" height="100" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="526" y="406" width="196" height="32" rx="7" fill="#fef1e8"/>
+<text x="624.0" y="429" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">仍然有限</text>
+<text x="532" y="466" font-size="10.5" fill="#1e293b" text-anchor="start">食品塑料也是有机物</text>
+<text x="532" y="500" font-size="10.5" fill="#1e293b" text-anchor="start">必须结合形状与复检</text>
+</svg>
