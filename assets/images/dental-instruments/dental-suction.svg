@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">三用枪、强吸与唾液吸管工作原理图</title>
+<desc id="desc">左卡片示意三用枪两个按键水与气单按水冲洗单按气吹干吹开碎屑同时按产生水雾说明它只负责送出不负责吸回右卡片上下对比强吸HVE大口径大流量靠近工作尖吸走水雾与碎屑以及唾液吸管小口径小流量主要吸唾液与少量积水底部强调超声洁牙产生水雾时优先强吸吸口尽量靠近工作尖减少雾滴扩散。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="509" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">一个喷，一个吸：三用枪、强吸和唾液吸管不是一回事</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">三用枪负责水、气、水雾；强吸负责大流量带走水和气溶胶；唾液吸管只做低流量引流。</text>
+<rect x="24" y="74" width="340" height="420" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="102" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">三用枪：两个按键，三种输出</text>
+<rect x="150" y="126" width="76" height="210" rx="22" fill="#f1f5f9" stroke="#475569" stroke-width="1.4"/>
+<rect x="158" y="146" width="60" height="28" rx="10" fill="#1d6fa5" opacity="0.85"/>
+<rect x="158" y="184" width="60" height="28" rx="10" fill="#c25014" opacity="0.85"/>
+<line x1="226.0" y1="210.0" x2="312.0" y2="210.0" stroke="#475569" stroke-width="10" stroke-linecap="round"/>
+<text x="188" y="166" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">水</text>
+<text x="188" y="204" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">气</text>
+<text x="40" y="368" font-size="10.5" fill="#1d6fa5" text-anchor="start">单按水：冲洗术野</text>
+<text x="40" y="398" font-size="10.5" fill="#c25014" text-anchor="start">单按气：吹干、吹开碎屑</text>
+<text x="40" y="428" font-size="10.5" fill="#6d28d9" text-anchor="start">同时按：水雾，边冲边吹</text>
+<text x="40" y="466" font-size="10.5" fill="#64748b" text-anchor="start">它只负责“送出去”，不负责吸回来。</text>
+<rect x="396" y="74" width="340" height="420" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="412" y="102" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">两种吸引器：口径决定用途</text>
+<rect x="412" y="124" width="308" height="126" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
+<line x1="436.0" y1="178.0" x2="592.0" y2="178.0" stroke="#1d6fa5" stroke-width="18" stroke-linecap="round"/>
+<line x1="600.0" y1="178.0" x2="692.0" y2="178.0" stroke="#1d6fa5" stroke-width="6" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<text x="426" y="146" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">强吸 HVE</text>
+<text x="426" y="224" font-size="10.5" fill="#1e293b" text-anchor="start">大口径 · 大流量 · 靠近工作尖吸走水雾与碎屑</text>
+<rect x="412" y="266" width="308" height="126" rx="8" fill="#fef1e8" stroke="#c25014"/>
+<line x1="436.0" y1="320.0" x2="592.0" y2="320.0" stroke="#c25014" stroke-width="7" stroke-linecap="round"/>
+<line x1="600.0" y1="320.0" x2="692.0" y2="320.0" stroke="#c25014" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-orange)"/>
+<text x="426" y="288" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">唾液吸管</text>
+<text x="426" y="366" font-size="10.5" fill="#1e293b" text-anchor="start">小口径 · 小流量 · 主要吸唾液与少量积水</text>
+<text x="412" y="420" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">超声洁牙产生水雾时，优先使用强吸。</text>
+<text x="412" y="452" font-size="10.5" fill="#475569" text-anchor="start">吸口尽量靠近工作尖，减少雾滴扩散。</text>
+</svg>

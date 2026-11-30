@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">手用洁治器、刮治器与牙周袋示意图</title>
+<desc id="desc">左图绘制牙龈牙根牙周袋和牙石示意用虚线标出探诊深度健康不超过3毫米深袋超过3毫米并画出刮治器进入袋内刮除龈下牙石及根面平整右图三行卡片比较镰形洁治器主要刮龈上牙石通用刮治器两侧刃工作Gracey刮治器只有一侧工作刃并按牙位分区底部列出编号1/2到13/14对应的前牙前磨牙后牙颊舌面及近远中面。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="509" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">手用器械靠“形状”工作：刮龈上、刮龈下、顺着根面走</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">洁治器、刮治器和 Gracey 刮治器的差别，主要在刃口角度和工作面选择。</text>
+<rect x="24" y="74" width="340" height="420" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="102" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">牙周袋里发生了什么</text>
+<path d="M50 150 C130 122 210 122 300 150 L300 316 L50 316 Z" fill="#e7a6a2" opacity="0.5"/>
+<path d="M116 150 L250 150 L238 330 L128 330 Z" fill="#e7d7b8" stroke="#b89c73" stroke-width="1.2"/>
+<path d="M116 150 C150 188 176 182 190 150 C210 186 230 182 250 150" fill="none" stroke="#8a5a2b" stroke-width="7" stroke-linecap="round"/>
+<path d="M190 150 C190 194 188 236 184 274" fill="none" stroke="#b42318" stroke-width="2.4" stroke-dasharray="5 4"/>
+<text x="204" y="220" font-size="10.5" fill="#b42318" text-anchor="start">探诊深度</text>
+<text x="204" y="248" font-size="10.5" fill="#1e293b" text-anchor="start">健康 ≤ 3 mm</text>
+<text x="204" y="276" font-size="10.5" fill="#b42318" text-anchor="start">深袋 &gt; 3 mm</text>
+<line x1="330.0" y1="126.0" x2="224.0" y2="270.0" stroke="#475569" stroke-width="7" stroke-linecap="round"/>
+<line x1="224.0" y1="270.0" x2="204.0" y2="286.0" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+<text x="310" y="132" font-size="10.5" fill="#475569" text-anchor="middle">刮治器进入袋内</text>
+<text x="40" y="350" font-size="10.5" fill="#1e293b" text-anchor="start">洁治：去掉牙龈边缘与龈上牙石</text>
+<text x="40" y="382" font-size="10.5" fill="#1e293b" text-anchor="start">刮治：进入袋内去除龈下牙石</text>
+<text x="40" y="414" font-size="10.5" fill="#1e293b" text-anchor="start">根面平整：刮除病变牙骨质，让根面光滑</text>
+<text x="40" y="456" font-size="10.5" fill="#64748b" text-anchor="start">示意比例经过放大，非真实牙周袋尺寸</text>
+<rect x="396" y="74" width="340" height="420" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="412" y="92" width="308" height="98" rx="8" fill="#f3e8ff" stroke="#6d28d9"/>
+<text x="428" y="120" font-size="11.5" fill="#6d28d9" text-anchor="start" font-weight="700">镰形洁治器</text>
+<text x="428" y="150" font-size="10.5" fill="#1e293b" text-anchor="start">尖头、三角形截面，主要刮龈上牙石</text>
+<line x1="430.0" y1="174.0" x2="700.0" y2="174.0" stroke="#6d28d9" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<rect x="412" y="204" width="308" height="98" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="428" y="232" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">通用刮治器</text>
+<text x="428" y="262" font-size="10.5" fill="#1e293b" text-anchor="start">圆钝工作端，两侧刃都能工作</text>
+<line x1="430.0" y1="286.0" x2="700.0" y2="286.0" stroke="#1d6fa5" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<rect x="412" y="316" width="308" height="98" rx="8" fill="#e7f6ee" stroke="#18794e"/>
+<text x="428" y="344" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">Gracey 刮治器</text>
+<text x="428" y="374" font-size="10.5" fill="#1e293b" text-anchor="start">刃口偏斜，只有一侧工作刃，按牙位分区</text>
+<line x1="430.0" y1="398.0" x2="700.0" y2="398.0" stroke="#18794e" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="412" y="436" font-size="10.5" fill="#1e293b" text-anchor="start">分区举例：1/2、3/4 前牙；5/6 前牙前磨牙；</text>
+<text x="412" y="462" font-size="10.5" fill="#1e293b" text-anchor="start">7/8 后牙颊舌面；11/12、13/14 后牙近远中面。</text>
+</svg>

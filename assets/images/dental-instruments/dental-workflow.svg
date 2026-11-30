@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">牙周基础治疗从探诊到复查的流程图</title>
+<desc id="desc">六张卡片按顺序列出探诊记录每颗牙六个位点记录探诊深度探诊出血附着丧失必要时拍片龈上洁治先清牙龈缘外牙石并做口腔卫生指导龈下刮治分区段进入牙周袋超声加手用刮治器根面平整冲洗吹干水雾冲走碎屑强吸保持视野必要时局部用药抛光与指导橡皮杯或喷砂牙线牙缝刷示范戒烟控糖再评估4到12周查袋深与出血5毫米以上且出血考虑进一步治疗底部指出目标不是洗白牙齿而是控制炎症缩小牙周袋并长期维护。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">牙周治疗不是“洗个牙”：从探诊到复查是一条完整路径</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">中华医学会临床路径把基础治疗列成 2–9 次门诊流程，治疗后 4–12 周再评估。</text>
+<rect x="24" y="74" width="224" height="202" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="88" width="196" height="32" rx="7" fill="#eaf4fb"/>
+<text x="136.0" y="111" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">① 探诊记录</text>
+<text x="48" y="152" font-size="10.5" fill="#1e293b" text-anchor="start">每颗牙 6 个位点</text>
+<text x="48" y="186" font-size="10.5" fill="#1e293b" text-anchor="start">记录 PD、BOP、附着丧失</text>
+<text x="48" y="220" font-size="10.5" fill="#1e293b" text-anchor="start">必要时拍 X 线片</text>
+<rect x="268" y="74" width="224" height="202" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="282" y="88" width="196" height="32" rx="7" fill="#e7f6ee"/>
+<text x="380.0" y="111" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">② 龈上洁治</text>
+<text x="292" y="152" font-size="10.5" fill="#1e293b" text-anchor="start">先清牙龈缘外的牙石</text>
+<text x="292" y="186" font-size="10.5" fill="#1e293b" text-anchor="start">口腔卫生指导</text>
+<text x="292" y="220" font-size="10.5" fill="#1e293b" text-anchor="start">控制菌斑滞留因素</text>
+<rect x="512" y="74" width="224" height="202" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="526" y="88" width="196" height="32" rx="7" fill="#f3e8ff"/>
+<text x="624.0" y="111" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">③ 龈下刮治</text>
+<text x="536" y="152" font-size="10.5" fill="#1e293b" text-anchor="start">分区段进入牙周袋</text>
+<text x="536" y="186" font-size="10.5" fill="#1e293b" text-anchor="start">超声 + 手用刮治器</text>
+<text x="536" y="220" font-size="10.5" fill="#1e293b" text-anchor="start">根面平整</text>
+<rect x="24" y="300" width="224" height="202" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="314" width="196" height="32" rx="7" fill="#fef1e8"/>
+<text x="136.0" y="337" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">④ 冲洗吹干</text>
+<text x="48" y="378" font-size="10.5" fill="#1e293b" text-anchor="start">水/雾冲走碎屑</text>
+<text x="48" y="412" font-size="10.5" fill="#1e293b" text-anchor="start">强吸保持视野</text>
+<text x="48" y="446" font-size="10.5" fill="#1e293b" text-anchor="start">必要时局部用药</text>
+<rect x="268" y="300" width="224" height="202" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="282" y="314" width="196" height="32" rx="7" fill="#fdf3dc"/>
+<text x="380.0" y="337" font-size="11.5" fill="#b7791f" text-anchor="middle" font-weight="700">⑤ 抛光与指导</text>
+<text x="292" y="378" font-size="10.5" fill="#1e293b" text-anchor="start">橡皮杯或喷砂</text>
+<text x="292" y="412" font-size="10.5" fill="#1e293b" text-anchor="start">牙线/牙缝刷示范</text>
+<text x="292" y="446" font-size="10.5" fill="#1e293b" text-anchor="start">戒烟与控糖等建议</text>
+<rect x="512" y="300" width="224" height="202" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="526" y="314" width="196" height="32" rx="7" fill="#fee9e7"/>
+<text x="624.0" y="337" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">⑥ 再评估</text>
+<text x="536" y="378" font-size="10.5" fill="#1e293b" text-anchor="start">4–12 周查袋深与出血</text>
+<text x="536" y="412" font-size="10.5" fill="#1e293b" text-anchor="start">≥5 mm 且 BOP 阳性</text>
+<text x="536" y="446" font-size="10.5" fill="#1e293b" text-anchor="start">考虑进一步治疗或手术</text>
+<rect x="24" y="522" width="712" height="52" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="548" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">目标不是“洗白牙齿”，而是控制炎症、缩小牙周袋、长期维持。</text>
+<text x="430" y="548" font-size="10.5" fill="#475569" text-anchor="start">多数患者需要长期维护复查。</text>
+</svg>

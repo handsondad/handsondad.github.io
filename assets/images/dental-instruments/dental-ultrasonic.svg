@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">磁致伸缩与压电超声洁牙机工作原理图</title>
+<desc id="desc">左卡片示意磁致伸缩洁牙机镍铁合金片在磁场中伸缩带动工作尖做椭圆或8字形运动常见25千或30千赫兹各面均为有效工作面产热较多依赖连续水冷却右卡片示意压电洁牙机陶瓷晶体通电变形带动工作尖线性往复常见30到45千赫兹主要两侧面工作产热较少但仍需水冷却两卡片都提示轻力接触牙石避免重压。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="509" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">超声洁牙不是“电动小铲子”：每秒几万次振动 + 水，才是关键</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">工作尖先直接接触并击碎牙石；水流冷却、冲刷，并在尖端周围产生空化与声流。</text>
+<rect x="24" y="74" width="340" height="420" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="40.0" y="90.0" width="308" height="24" rx="12.0" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1" stroke-opacity="0.35"/>
+<text x="194.0" y="106.3" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="600">磁致伸缩：金属片在磁场里伸缩</text>
+<rect x="48" y="132" width="132" height="94" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
+<rect x="62" y="144" width="104" height="6" rx="3" fill="#1d6fa5" opacity="0.75"/>
+<rect x="62" y="160" width="104" height="6" rx="3" fill="#1d6fa5" opacity="0.75"/>
+<rect x="62" y="176" width="104" height="6" rx="3" fill="#1d6fa5" opacity="0.75"/>
+<rect x="62" y="192" width="104" height="6" rx="3" fill="#1d6fa5" opacity="0.75"/>
+<rect x="62" y="208" width="104" height="6" rx="3" fill="#1d6fa5" opacity="0.75"/>
+<text x="114" y="242" font-size="10.5" fill="#1d6fa5" text-anchor="middle">镍铁合金片 / 铁磁杆</text>
+<line x1="180.0" y1="178.0" x2="250.0" y2="178.0" stroke="#1d6fa5" stroke-width="2" stroke-linecap="round"/>
+<path d="M250 178 C270 166 292 166 312 178 C292 190 270 190 250 178 Z" fill="none" stroke="#1d6fa5" stroke-width="2"/>
+<text x="280" y="212" font-size="10.5" fill="#1d6fa5" text-anchor="middle">椭圆 / 8 字形</text>
+<text x="40" y="268" font-size="10.5" fill="#1e293b" text-anchor="start">• 工作尖各面都能工作</text>
+<text x="40" y="300" font-size="10.5" fill="#1e293b" text-anchor="start">• 常见约 25k / 30k</text>
+<text x="40" y="332" font-size="10.5" fill="#1e293b" text-anchor="start">• 产热较多，更依赖连续水</text>
+<text x="40" y="372" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">有效工作面</text>
+<text x="40" y="400" font-size="10.5" fill="#1d6fa5" text-anchor="start">侧面、正面、背面都参与击碎牙石</text>
+<text x="40" y="454" font-size="10.5" fill="#64748b" text-anchor="start">图：振动轨迹为教学示意，非真实比例</text>
+<rect x="396" y="74" width="340" height="420" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="412.0" y="90.0" width="308" height="24" rx="12.0" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1" stroke-opacity="0.35"/>
+<text x="566.0" y="106.3" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="600">压电：陶瓷晶体通电后变形</text>
+<rect x="420" y="132" width="132" height="94" rx="8" fill="#f3e8ff" stroke="#6d28d9"/>
+<rect x="440" y="154" width="24" height="50" rx="4" fill="#6d28d9" opacity="0.75"/>
+<rect x="478" y="154" width="24" height="50" rx="4" fill="#6d28d9" opacity="0.75"/>
+<rect x="516" y="154" width="24" height="50" rx="4" fill="#6d28d9" opacity="0.75"/>
+<text x="486" y="242" font-size="10.5" fill="#6d28d9" text-anchor="middle">压电陶瓷晶体</text>
+<line x1="552.0" y1="178.0" x2="620.0" y2="178.0" stroke="#6d28d9" stroke-width="2" stroke-linecap="round"/>
+<line x1="620.0" y1="162.0" x2="620.0" y2="194.0" stroke="#6d28d9" stroke-width="2" stroke-linecap="round"/>
+<text x="620" y="212" font-size="10.5" fill="#6d28d9" text-anchor="middle">线性往复</text>
+<text x="412" y="268" font-size="10.5" fill="#1e293b" text-anchor="start">• 主要是两侧面工作</text>
+<text x="412" y="300" font-size="10.5" fill="#1e293b" text-anchor="start">• 常见约 30–45 kHz</text>
+<text x="412" y="332" font-size="10.5" fill="#1e293b" text-anchor="start">• 产热较少，仍需水冷却冲洗</text>
+<text x="412" y="372" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">握持更稳定</text>
+<text x="412" y="400" font-size="10.5" fill="#6d28d9" text-anchor="start">侧向贴合牙面，龈下控制更精细</text>
+<text x="412" y="454" font-size="10.5" fill="#64748b" text-anchor="start">机型差异会影响手感，但都需要轻力</text>
+</svg>
