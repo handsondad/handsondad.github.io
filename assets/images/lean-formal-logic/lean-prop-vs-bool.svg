@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">Lean 中 Bool、Prop 与证明项的三层关系图</title>
+<desc id="desc">三张卡片分别说明Bool是true和false两个构造子编译后保留一位信息可求值Prop是Sort0代表命题的证明类型证明会被擦除t冒号p是证明项由内核检查策略只负责生成无sorry才算完整底部强调Bool回答程序里的位Prop回答数学陈述的证据纯逻辑等价但工程用途不同。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="509" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">先分三层：Bool 是两个值，Prop 是命题类型，证明项是证据</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">问“是不是布尔逻辑”，先要问你说的是运行时数据，还是证明系统。</text>
+<rect x="24" y="74" width="224" height="286" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="88" width="196" height="32" rx="7" fill="#eaf4fb"/>
+<text x="136.0" y="111" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">Bool : Type</text>
+<text x="44" y="148" font-size="10.5" fill="#1e293b" text-anchor="start">true / false 两个构造子</text>
+<text x="44" y="182" font-size="10.5" fill="#1e293b" text-anchor="start">编译后保留一位信息</text>
+<text x="44" y="216" font-size="10.5" fill="#1e293b" text-anchor="start">#eval 能算出结果</text>
+<text x="44" y="250" font-size="10.5" fill="#1e293b" text-anchor="start">适合程序分支与状态</text>
+<rect x="268" y="74" width="224" height="286" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="282" y="88" width="196" height="32" rx="7" fill="#f3e8ff"/>
+<text x="380.0" y="111" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">Prop : Sort 0</text>
+<text x="288" y="148" font-size="10.5" fill="#1e293b" text-anchor="start">如 2+2=4、∀ n, n+0=n</text>
+<text x="288" y="182" font-size="10.5" fill="#1e293b" text-anchor="start">代表“该命题的证明类型”</text>
+<text x="288" y="216" font-size="10.5" fill="#1e293b" text-anchor="start">证明在编译时被擦除</text>
+<text x="288" y="250" font-size="10.5" fill="#1e293b" text-anchor="start">适合数学陈述与推理</text>
+<rect x="512" y="74" width="224" height="286" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="526" y="88" width="196" height="32" rx="7" fill="#e7f6ee"/>
+<text x="624.0" y="111" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">t : p 证明项</text>
+<text x="532" y="148" font-size="10.5" fill="#1e293b" text-anchor="start">给出一个正确类型的项</text>
+<text x="532" y="182" font-size="10.5" fill="#1e293b" text-anchor="start">内核检查它是否成立</text>
+<text x="532" y="216" font-size="10.5" fill="#1e293b" text-anchor="start"> tactics 只负责生成它</text>
+<text x="532" y="250" font-size="10.5" fill="#1e293b" text-anchor="start">无 sorry 才是完整证明</text>
+<rect x="24" y="384" width="712" height="102" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="412" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">关键区别</text>
+<text x="40" y="442" font-size="10.5" fill="#1e293b" text-anchor="start">Bool 回答“程序里这个位是什么”；Prop 回答“这个数学陈述有什么证据”。</text>
+<text x="40" y="468" font-size="10.5" fill="#475569" text-anchor="start">官方手册说：纯逻辑上二者等价，但工程上必须分开——一个能算，一个会被擦除。</text>
+</svg>

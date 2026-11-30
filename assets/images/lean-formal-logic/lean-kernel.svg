@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">Lean 策略生成证明项并由内核检查的流程图</title>
+<desc id="desc">三步卡片依次是写目标p是类型目标是造p的项策略intro exact simp逐步生成部分证明项proof term由lambda应用和构造函数组成独立可检查流程向下进入内核检查类型对上定理成立对不上报错底部强调策略出bug最坏是报错证明项错了内核不会放行。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="509" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">形式化证明的可靠性来自内核检查，不来自“我觉得对”</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">策略、自动化和简化器都在帮你造证明项；真正拍板的是很小的类型检查内核。</text>
+<rect x="24" y="74" width="224" height="220" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="88" width="196" height="32" rx="7" fill="#eaf4fb"/>
+<text x="136.0" y="111" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">① 写目标</text>
+<text x="44" y="148" font-size="10.5" fill="#1e293b" text-anchor="start">theorem t : p := by</text>
+<text x="44" y="182" font-size="10.5" fill="#1e293b" text-anchor="start">p 是类型</text>
+<text x="44" y="216" font-size="10.5" fill="#1e293b" text-anchor="start">目标 = 造一个 p 的项</text>
+<rect x="268" y="74" width="224" height="220" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="282" y="88" width="196" height="32" rx="7" fill="#e7f6ee"/>
+<text x="380.0" y="111" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">② tactics 展开</text>
+<text x="288" y="148" font-size="10.5" fill="#1e293b" text-anchor="start">intro / exact / simp</text>
+<text x="288" y="182" font-size="10.5" fill="#1e293b" text-anchor="start">每步生成部分证明项</text>
+<text x="288" y="216" font-size="10.5" fill="#1e293b" text-anchor="start">子目标逐个关闭</text>
+<rect x="512" y="74" width="224" height="220" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="526" y="88" width="196" height="32" rx="7" fill="#f3e8ff"/>
+<text x="624.0" y="111" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">③ proof term</text>
+<text x="532" y="148" font-size="10.5" fill="#1e293b" text-anchor="start">λ、App、构造函数</text>
+<text x="532" y="182" font-size="10.5" fill="#1e293b" text-anchor="start">独立可检查的证据</text>
+<text x="532" y="216" font-size="10.5" fill="#1e293b" text-anchor="start">不依赖策略是否聪明</text>
+<line x1="248.0" y1="184.0" x2="268.0" y2="184.0" stroke="#475569" stroke-width="2" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<line x1="492.0" y1="184.0" x2="512.0" y2="184.0" stroke="#475569" stroke-width="2" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="180" y="330" width="400" height="92" rx="10" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="380" y="362" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="700">④ 内核检查 proof term : p</text>
+<text x="380" y="394" font-size="10.5" fill="#1e293b" text-anchor="middle">类型对上 → 定理成立；对不上 → 编译报错</text>
+<line x1="380.0" y1="294.0" x2="380.0" y2="330.0" stroke="#475569" stroke-width="2" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="24" y="450" width="712" height="44" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="478" font-size="10.5" fill="#475569" text-anchor="start">策略出 bug 最坏是报错；证明项错了，内核不会放行。</text>
+</svg>

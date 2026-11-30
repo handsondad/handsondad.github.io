@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">Decidable 连接 Prop 与 Bool 的桥接图</title>
+<desc id="desc">主流程从Prop数学命题经Decidable可判定证据到Bool的true或false标注decide函数签名与by decide示例底部两张卡片对比可计算判定适合自然数相等比较等具体命题以及经典回退open Classical后所有命题可判定但实例来自choice与排中律常需noncomputable。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="509" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">Decidable 是 Prop 通往 Bool 的桥，但不是免费桥</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">只有能算出结果的命题，才应该让程序在运行时分支。</text>
+<rect x="24" y="74" width="712" height="240" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="52" y="124" width="170" height="86" rx="10" fill="#f3e8ff" stroke="#6d28d9"/>
+<text x="137" y="158" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">p : Prop</text>
+<text x="137" y="188" font-size="10.5" fill="#1e293b" text-anchor="middle">数学命题</text>
+<line x1="222.0" y1="168.0" x2="320.0" y2="168.0" stroke="#475569" stroke-width="2" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="320" y="124" width="170" height="86" rx="10" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="405" y="158" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">Decidable p</text>
+<text x="405" y="188" font-size="10.5" fill="#1e293b" text-anchor="middle">可判定证据</text>
+<line x1="490.0" y1="168.0" x2="588.0" y2="168.0" stroke="#475569" stroke-width="2" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="588" y="124" width="120" height="86" rx="10" fill="#e7f6ee" stroke="#18794e"/>
+<text x="648" y="158" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">Bool</text>
+<text x="648" y="188" font-size="10.5" fill="#1e293b" text-anchor="middle">true / false</text>
+<text x="52" y="246" font-size="10.5" fill="#0f172a" text-anchor="start">decide : (p : Prop) → [Decidable p] → Bool</text>
+<text x="52" y="278" font-size="10.5" fill="#1d6fa5" text-anchor="start">例：example : 2 + 2 = 4 := by decide</text>
+<rect x="24" y="338" width="340" height="146" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="352" width="312" height="32" rx="7" fill="#e7f6ee"/>
+<text x="194.0" y="375" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">可计算判定</text>
+<text x="44" y="412" font-size="10.5" fill="#1e293b" text-anchor="start">Nat 相等、大小比较可算</text>
+<text x="44" y="446" font-size="10.5" fill="#1e293b" text-anchor="start">#eval (decide ...) 得到 true/false</text>
+<text x="44" y="480" font-size="10.5" fill="#1e293b" text-anchor="start">适合具体、有限的计算命题</text>
+<rect x="396" y="338" width="340" height="146" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="410" y="352" width="312" height="32" rx="7" fill="#fef1e8"/>
+<text x="566.0" y="375" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">经典回退</text>
+<text x="416" y="412" font-size="10.5" fill="#1e293b" text-anchor="start">open Classical 后所有命题可判定</text>
+<text x="416" y="446" font-size="10.5" fill="#1e293b" text-anchor="start">实例来自 choice 与排中律</text>
+<text x="416" y="480" font-size="10.5" fill="#1e293b" text-anchor="start">这类定义常要标 noncomputable</text>
+</svg>
