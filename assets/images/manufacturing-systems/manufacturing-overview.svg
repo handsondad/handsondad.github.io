@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="550" viewBox="0 0 760 550" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">制造业七大系统以 ERP 为核心枢纽的全景图</title>
+<desc id="desc">上方三张卡片是PLM产品生命周期CRM客户关系和SRM供应商关系分别代表研发设计客户销售和供应商协同中间蓝色框是ERP企业资源计划作为核心账本与计划枢纽下方三张卡片是MES制造执行WMS仓库管理和QMS质量管理分别管车间执行仓储作业和质量检验箭头说明上游三类协同汇入ERP再由ERP向下游三类执行发出计划与数据。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="549" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">制造业七大系统全景：ERP 是中枢，不是万能</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">上游三类协同：研发 PLM、客户 CRM、供应商 SRM；下游三类执行：生产 MES、仓储 WMS、质量 QMS。</text>
+<rect x="24" y="74" width="224" height="86" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="136.0" y="100" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">PLM 产品生命周期</text>
+<text x="136.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">研发设计的数据之家</text>
+<text x="136" y="178" font-size="10.5" fill="#64748b" text-anchor="middle">E-BOM · ECN · 替代认证</text>
+<line x1="136.0" y1="160.0" x2="380.0" y2="262.0" stroke="#1d6fa5" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="268" y="74" width="224" height="86" rx="8" fill="#f3e8ff" stroke="#6d28d9"/>
+<text x="380.0" y="100" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">CRM 客户关系</text>
+<text x="380.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">客户与销售前端</text>
+<text x="380" y="178" font-size="10.5" fill="#64748b" text-anchor="middle">商机 · 合同 · 客户主数据</text>
+<line x1="380.0" y1="160.0" x2="380.0" y2="262.0" stroke="#6d28d9" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="512" y="74" width="224" height="86" rx="8" fill="#e7f6ee" stroke="#18794e"/>
+<text x="624.0" y="100" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">SRM 供应商关系</text>
+<text x="624.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">对供应商的协同窗口</text>
+<text x="624" y="178" font-size="10.5" fill="#64748b" text-anchor="middle">询价 · 供货计划 · 承诺日</text>
+<line x1="624.0" y1="160.0" x2="380.0" y2="262.0" stroke="#18794e" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="268" y="262" width="224" height="80" rx="10" fill="#1d6fa5" stroke="#1d6fa5"/>
+<text x="380" y="292" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700">ERP 企业资源计划</text>
+<text x="380" y="322" font-size="10.5" fill="#ffffff" text-anchor="middle">核心账本与计划枢纽（SAP）</text>
+<line x1="380.0" y1="342.0" x2="136.0" y2="418.0" stroke="#c25014" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="24" y="418" width="224" height="86" rx="8" fill="#fef1e8" stroke="#c25014"/>
+<text x="136.0" y="444" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">MES 制造执行</text>
+<text x="136.0" y="469" font-size="10.5" fill="#1e293b" text-anchor="middle">车间执行现场</text>
+<text x="136" y="522" font-size="10.5" fill="#64748b" text-anchor="middle">工单 · 报工 · 在制工单</text>
+<line x1="380.0" y1="342.0" x2="380.0" y2="418.0" stroke="#b7791f" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="268" y="418" width="224" height="86" rx="8" fill="#fdf3dc" stroke="#b7791f"/>
+<text x="380.0" y="444" font-size="11.5" fill="#b7791f" text-anchor="middle" font-weight="700">WMS 仓库管理</text>
+<text x="380.0" y="469" font-size="10.5" fill="#1e293b" text-anchor="middle">仓储作业与库位</text>
+<text x="380" y="522" font-size="10.5" fill="#64748b" text-anchor="middle">收发存 · 盘点 · 批次</text>
+<line x1="380.0" y1="342.0" x2="624.0" y2="418.0" stroke="#b42318" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="512" y="418" width="224" height="86" rx="8" fill="#fee9e7" stroke="#b42318"/>
+<text x="624.0" y="444" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">QMS 质量管理</text>
+<text x="624.0" y="469" font-size="10.5" fill="#1e293b" text-anchor="middle">质量检验与追溯</text>
+<text x="624" y="522" font-size="10.5" fill="#64748b" text-anchor="middle">来料 · 制程 · 成品检验</text>
+</svg>

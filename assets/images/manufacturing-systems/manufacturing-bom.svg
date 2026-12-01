@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="550" viewBox="0 0 760 550" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">PLM 的 E-BOM 与 ECN 如何进入 ERP 和 MRP 的流程图</title>
+<desc id="desc">流程从PLM的设计数据与变更E-BOM图纸ECN经箭头进入ERP的制造BOM与计划M-BOM MRP成本再到MRP算缺口输出采购生产建议底部两卡说明PLM管图纸3D模型E-BOM版本ECN工程变更与替代料认证ERP/MRP管制造BOM工艺路线库存与在途安全库存按提前期倒排需求并生成采购生产建议。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="549" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">BOM 与 ECN：为什么产品数据必须先在 PLM 里说清楚</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">设计 BOM 回答产品应该怎样设计；制造 BOM 回答产品怎样被采购、生产和核算。</text>
+<rect x="24" y="74" width="712" height="280" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="50" y="112" width="180" height="92" rx="8" fill="#f3e8ff" stroke="#6d28d9"/>
+<text x="140.0" y="138" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">PLM</text>
+<text x="140.0" y="163" font-size="10.5" fill="#1e293b" text-anchor="middle">设计数据与变更</text>
+<text x="140" y="220" font-size="10.5" fill="#64748b" text-anchor="middle">E-BOM · 图纸 · ECN</text>
+<line x1="230.0" y1="158.0" x2="320.0" y2="158.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<rect x="320" y="112" width="180" height="92" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="410.0" y="138" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">ERP</text>
+<text x="410.0" y="163" font-size="10.5" fill="#1e293b" text-anchor="middle">制造 BOM 与计划</text>
+<text x="410" y="220" font-size="10.5" fill="#64748b" text-anchor="middle">M-BOM · MRP · 成本</text>
+<line x1="500.0" y1="158.0" x2="590.0" y2="158.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<rect x="590" y="112" width="120" height="92" rx="8" fill="#e7f6ee" stroke="#18794e"/>
+<text x="650.0" y="138" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">MRP</text>
+<text x="650.0" y="163" font-size="10.5" fill="#1e293b" text-anchor="middle">算缺口</text>
+<text x="650" y="220" font-size="10.5" fill="#64748b" text-anchor="middle">采购/生产建议</text>
+<text x="50" y="258" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">同一个料号、版本、替代关系必须在链路中一致，否则采购和生产会用错版本。</text>
+<text x="50" y="300" font-size="10.5" fill="#64748b" text-anchor="start">示意：E-BOM 经工程变更受控后，转成 ERP 的制造 BOM，再由 MRP 展开需求。</text>
+<rect x="24" y="374" width="340" height="156" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="388" width="312" height="32" rx="7" fill="#f3e8ff"/>
+<text x="194.0" y="411" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">PLM 管什么</text>
+<text x="44" y="448" font-size="10.5" fill="#1e293b" text-anchor="start">图纸与 3D 模型</text>
+<text x="44" y="478" font-size="10.5" fill="#1e293b" text-anchor="start">E-BOM 与版本</text>
+<text x="44" y="508" font-size="10.5" fill="#1e293b" text-anchor="start">ECN 工程变更</text>
+<text x="44" y="538" font-size="10.5" fill="#1e293b" text-anchor="start">替代料认证</text>
+<rect x="396" y="374" width="340" height="156" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="410" y="388" width="312" height="32" rx="7" fill="#eaf4fb"/>
+<text x="566.0" y="411" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">ERP/MRP 管什么</text>
+<text x="416" y="448" font-size="10.5" fill="#1e293b" text-anchor="start">制造 BOM 与工艺路线</text>
+<text x="416" y="478" font-size="10.5" fill="#1e293b" text-anchor="start">库存、在途与安全库存</text>
+<text x="416" y="508" font-size="10.5" fill="#1e293b" text-anchor="start">按提前期倒排需求</text>
+<text x="416" y="538" font-size="10.5" fill="#1e293b" text-anchor="start">生成采购与生产建议</text>
+</svg>

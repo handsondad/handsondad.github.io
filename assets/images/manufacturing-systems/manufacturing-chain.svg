@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="550" viewBox="0 0 760 550" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">制造业七系统从研发到财务闭环的业务链图</title>
+<desc id="desc">上排四节点依次是PLM定义产品结构与E-BOM ECNCRM客户商机与合同ERP/MRP查库存算缺口出采购生产建议SRM询价交期与供应商协同下排三节点依次是MES工单报工在制WMS收发存库位批次上架拣货QMS来料制程成品追溯整改底部说明WMS回写ERP库存账ERP核算成本收入毛利与财务凭证QMS留痕CRM售后MRP引擎挂在ERP外围从链上取数输出建议。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="549" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">把七套系统串成一条链：从客户到产品，再到钱和质量</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">ERP 不替代任何专业系统；它从链上取数、算计划，再把结果送回执行端。</text>
+<rect x="24" y="90" width="128" height="86" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="88.0" y="116" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">① 研发 PLM</text>
+<text x="88.0" y="141" font-size="10.5" fill="#1e293b" text-anchor="middle">定义产品结构</text>
+<text x="88" y="196" font-size="10.5" fill="#64748b" text-anchor="middle">E-BOM / ECN</text>
+<rect x="170" y="90" width="128" height="86" rx="8" fill="#e7f6ee" stroke="#18794e"/>
+<text x="234.0" y="116" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">② 销售 CRM</text>
+<text x="234.0" y="141" font-size="10.5" fill="#1e293b" text-anchor="middle">客户与商机</text>
+<text x="234" y="196" font-size="10.5" fill="#64748b" text-anchor="middle">合同转订单</text>
+<rect x="316" y="90" width="128" height="86" rx="8" fill="#f3e8ff" stroke="#6d28d9"/>
+<text x="380.0" y="116" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">③ 计划 ERP/MRP</text>
+<text x="380.0" y="141" font-size="10.5" fill="#1e293b" text-anchor="middle">查库存算缺口</text>
+<text x="380" y="196" font-size="10.5" fill="#64748b" text-anchor="middle">出采购与生产建议</text>
+<rect x="462" y="90" width="128" height="86" rx="8" fill="#fef1e8" stroke="#c25014"/>
+<text x="526.0" y="116" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">④ 采购 SRM</text>
+<text x="526.0" y="141" font-size="10.5" fill="#1e293b" text-anchor="middle">询价与交期</text>
+<text x="526" y="196" font-size="10.5" fill="#64748b" text-anchor="middle">供应商协同</text>
+<line x1="152.0" y1="133.0" x2="170.0" y2="133.0" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="298.0" y1="133.0" x2="316.0" y2="133.0" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="444.0" y1="133.0" x2="462.0" y2="133.0" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="24" y="250" width="224" height="86" rx="8" fill="#fdf3dc" stroke="#b7791f"/>
+<text x="136.0" y="276" font-size="11.5" fill="#b7791f" text-anchor="middle" font-weight="700">⑤ 生产 MES</text>
+<text x="136.0" y="301" font-size="10.5" fill="#1e293b" text-anchor="middle">工单与报工</text>
+<text x="136" y="356" font-size="10.5" fill="#64748b" text-anchor="middle">在制工单跟踪</text>
+<rect x="268" y="250" width="224" height="86" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="380.0" y="276" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">⑥ 仓储 WMS</text>
+<text x="380.0" y="301" font-size="10.5" fill="#1e293b" text-anchor="middle">收发存与库位</text>
+<text x="380" y="356" font-size="10.5" fill="#64748b" text-anchor="middle">批次上架拣货</text>
+<rect x="512" y="250" width="224" height="86" rx="8" fill="#fee9e7" stroke="#b42318"/>
+<text x="624.0" y="276" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">⑦ 质量 QMS</text>
+<text x="624.0" y="301" font-size="10.5" fill="#1e293b" text-anchor="middle">来料制程成品</text>
+<text x="624" y="356" font-size="10.5" fill="#64748b" text-anchor="middle">追溯与整改</text>
+<line x1="526.0" y1="196.0" x2="136.0" y2="250.0" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="136.0" y1="336.0" x2="268.0" y2="300.0" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="492.0" y1="300.0" x2="624.0" y2="300.0" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="24" y="388" width="712" height="148" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="418" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">ERP 的闭环：订单与成本回到中枢</text>
+<text x="42" y="454" font-size="10.5" fill="#1e293b" text-anchor="start">WMS 回写出入库 → ERP 更新库存账 → 核算成本、收入与毛利 → 生成财务凭证。</text>
+<text x="42" y="490" font-size="10.5" fill="#1e293b" text-anchor="start">QMS 把检验与不合格处理留痕；CRM 在交付后继续做售后与客户经营。</text>
+<text x="42" y="518" font-size="10.5" fill="#6d28d9" text-anchor="start">新的 MRP 引擎就挂在 ERP 外围：从链上取数，算完给出采购与生产建议。</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="530" viewBox="0 0 760 530" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">ISA-95 五层模型中七大系统的位置图</title>
+<desc id="desc">五条横向层级从上到下是L4业务计划与物流对应ERP CRM SRM PLM时间尺度月周天L3制造运行管理对应MES WMS QMS EAM时间尺度天小时分钟L2监控与本地控制SCADA HMI质量站L1基本控制PLC DCS CNC以及L0物理过程传感器执行器产线说明层级代表时间尺度与责任边界。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="529" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">用 ISA-95 定位：ERP 在 L4，MES/WMS/QMS 在 L3</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">层级不是高低贵贱，而是时间尺度和责任边界：从月/周计划，到分钟级执行。</text>
+<rect x="24" y="74" width="712" height="76" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="86" width="170" height="52" rx="8" fill="#eaf4fb"/>
+<text x="123" y="118" font-size="11" fill="#1d6fa5" text-anchor="middle" font-weight="700">L4 业务计划与物流</text>
+<text x="230" y="108" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">ERP · CRM · SRM · PLM</text>
+<text x="230" y="132" font-size="10.5" fill="#64748b" text-anchor="start">月 / 周 / 天：订单、采购、财务、主计划</text>
+<rect x="24" y="164" width="712" height="76" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="176" width="170" height="52" rx="8" fill="#e7f6ee"/>
+<text x="123" y="208" font-size="11" fill="#18794e" text-anchor="middle" font-weight="700">L3 制造运行管理</text>
+<text x="230" y="198" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">MES · WMS · QMS · EAM</text>
+<text x="230" y="222" font-size="10.5" fill="#64748b" text-anchor="start">天 / 小时 / 分钟：工单、仓储、质量、维护</text>
+<rect x="24" y="254" width="712" height="76" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="266" width="170" height="52" rx="8" fill="#fef1e8"/>
+<text x="123" y="298" font-size="11" fill="#c25014" text-anchor="middle" font-weight="700">L2 监控与本地控制</text>
+<text x="230" y="288" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">SCADA · HMI · 质量站</text>
+<text x="230" y="312" font-size="10.5" fill="#64748b" text-anchor="start">分钟 / 秒：设备状态与局部控制</text>
+<rect x="24" y="344" width="712" height="76" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="356" width="170" height="52" rx="8" fill="#fdf3dc"/>
+<text x="123" y="388" font-size="11" fill="#b7791f" text-anchor="middle" font-weight="700">L1 基本控制</text>
+<text x="230" y="378" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">PLC · DCS · CNC</text>
+<text x="230" y="402" font-size="10.5" fill="#64748b" text-anchor="start">秒 / 毫秒：设备动作与传感</text>
+<rect x="24" y="434" width="712" height="76" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="446" width="170" height="52" rx="8" fill="#fee9e7"/>
+<text x="123" y="478" font-size="11" fill="#b42318" text-anchor="middle" font-weight="700">L0 物理过程</text>
+<text x="230" y="468" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">传感器 · 执行器 · 产线</text>
+<text x="230" y="492" font-size="10.5" fill="#64748b" text-anchor="start">实时：真实的生产动作</text>
+</svg>

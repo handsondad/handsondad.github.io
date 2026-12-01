@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="592" viewBox="0 0 760 592" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">锦浪项目七大系统状态核对表</title>
+<desc id="desc">七行核对表按PLM ERP CRM SRM MES WMS QMS列出定位与项目材料状态PLM材料未提及疑似缺席或很薄ERP是SAP本期不改造CRM材料没提销售系统名SRM数据源已确认改造不在SOW MES数据源已确认WMS仓储部有访谈S07系统名未确认QMS材料未提替代认证环节可能相关底部结论新MRP是ERP外围计算引擎取数边界必须先确认。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="591" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">项目对话里的核对表：七套系统各自到哪儿了？</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">按你提供的材料口径整理；蓝色代表材料涉及，灰色代表未提及或未确认。</text>
+<rect x="24" y="74" width="712" height="54" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="85" width="70" height="32" rx="7" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="73" y="107" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">PLM</text>
+<text x="122" y="108" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">研发数据的家</text>
+<text x="330" y="108" font-size="10.5" fill="#64748b" text-anchor="start">材料未提及，疑似缺席或很薄</text>
+<rect x="24" y="138" width="712" height="54" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="149" width="70" height="32" rx="7" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="73" y="171" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">ERP</text>
+<text x="122" y="172" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">核心账本与计划枢纽</text>
+<text x="330" y="172" font-size="10.5" fill="#64748b" text-anchor="start">SAP 就是它，本期不改造</text>
+<rect x="24" y="202" width="712" height="54" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="213" width="70" height="32" rx="7" fill="#f1f5f9" stroke="#475569"/>
+<text x="73" y="235" font-size="11.5" fill="#475569" text-anchor="middle" font-weight="700">CRM</text>
+<text x="122" y="236" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">客户与销售前端</text>
+<text x="330" y="236" font-size="10.5" fill="#64748b" text-anchor="start">材料没提销售系统名</text>
+<rect x="24" y="266" width="712" height="54" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="277" width="70" height="32" rx="7" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="73" y="299" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">SRM</text>
+<text x="122" y="300" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">供应商协同窗口</text>
+<text x="330" y="300" font-size="10.5" fill="#64748b" text-anchor="start">数据源已确认，改造不在 SOW</text>
+<rect x="24" y="330" width="712" height="54" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="341" width="70" height="32" rx="7" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="73" y="363" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">MES</text>
+<text x="122" y="364" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">车间执行系统</text>
+<text x="330" y="364" font-size="10.5" fill="#64748b" text-anchor="start">数据源已确认</text>
+<rect x="24" y="394" width="712" height="54" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="405" width="70" height="32" rx="7" fill="#f1f5f9" stroke="#475569"/>
+<text x="73" y="427" font-size="11.5" fill="#475569" text-anchor="middle" font-weight="700">WMS</text>
+<text x="122" y="428" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">仓储作业系统</text>
+<text x="330" y="428" font-size="10.5" fill="#64748b" text-anchor="start">仓储部有访谈 S07，系统名未确认</text>
+<rect x="24" y="458" width="712" height="54" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="469" width="70" height="32" rx="7" fill="#f1f5f9" stroke="#475569"/>
+<text x="73" y="491" font-size="11.5" fill="#475569" text-anchor="middle" font-weight="700">QMS</text>
+<text x="122" y="492" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">质量检验与追溯</text>
+<text x="330" y="492" font-size="10.5" fill="#64748b" text-anchor="start">材料未提，替代认证环节可能相关</text>
+<rect x="24" y="534" width="712" height="42" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="562" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">结论：新 MRP 是 ERP 外围的计算引擎，取数边界必须先确认。</text>
+</svg>
