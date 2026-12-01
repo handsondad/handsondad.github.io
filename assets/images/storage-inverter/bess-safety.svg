@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="516" viewBox="0 0 760 516" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">储能逆变器与BMS消防并网保护的安全边界分层图</title>
+<desc id="desc">五层从上到下分别是电芯与BMS管单体电压温度SOC SOH均衡和允许功率直流侧管熔断器接触器绝缘监测和拉弧检测PCS本体管限流过压过温防孤岛穿越和无功支撑系统与消防管热管理探测联动隔离和运维联锁并网侧管计量继保通信调度和电能质量底部强调BMS的允许功率是硬边界。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="515" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">安全边界：逆变器不能越过 BMS 说的话</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">储能系统不是一块电池加一台逆变器，而是多层保护叠起来的工程系统。</text>
+<rect x="24" y="76" width="712" height="62" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<circle cx="54" cy="107" r="13" fill="#18794e"/>
+<text x="54" y="111" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="80" y="103" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">电芯与 BMS</text>
+<text x="80" y="125" font-size="10.5" fill="#1e293b" text-anchor="start">单体电压 · 温度 · SOC/SOH · 均衡 · 允许充放电功率</text>
+<rect x="24" y="148" width="712" height="62" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<circle cx="54" cy="179" r="13" fill="#1d6fa5"/>
+<text x="54" y="183" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="80" y="175" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">直流侧</text>
+<text x="80" y="197" font-size="10.5" fill="#1e293b" text-anchor="start">熔断器 · 接触器 · 绝缘监测 · 直流拉弧检测</text>
+<rect x="24" y="220" width="712" height="62" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<circle cx="54" cy="251" r="13" fill="#c25014"/>
+<text x="54" y="255" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="80" y="247" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">PCS 本体</text>
+<text x="80" y="269" font-size="10.5" fill="#1e293b" text-anchor="start">限流 · 过压过温 · 防孤岛 · 穿越 · 无功支撑</text>
+<rect x="24" y="292" width="712" height="62" rx="10" fill="#fdf3dc" stroke="#b7791f" stroke-width="1"/>
+<circle cx="54" cy="323" r="13" fill="#b7791f"/>
+<text x="54" y="327" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="80" y="319" font-size="11.5" fill="#b7791f" text-anchor="start" font-weight="700">系统与消防</text>
+<text x="80" y="341" font-size="10.5" fill="#1e293b" text-anchor="start">热管理 · 探测 · 联动 · 分区隔离 · 运维联锁</text>
+<rect x="24" y="364" width="712" height="62" rx="10" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1"/>
+<circle cx="54" cy="395" r="13" fill="#6d28d9"/>
+<text x="54" y="399" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<text x="80" y="391" font-size="11.5" fill="#6d28d9" text-anchor="start" font-weight="700">并网侧</text>
+<text x="80" y="413" font-size="10.5" fill="#1e293b" text-anchor="start">计量 · 继电保护 · 通信 · 调度指令 · 电能质量</text>
+<rect x="24" y="442" width="712" height="52" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="474" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">底线：BMS 说不能充，逆变器就必须停；BMS 说不能放，EMS 也不能硬放。</text>
+</svg>

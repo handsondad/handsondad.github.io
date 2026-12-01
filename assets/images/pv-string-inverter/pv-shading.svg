@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="502" viewBox="0 0 760 502" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">光伏组串遮蔽失配与多路MPPT改善示意图</title>
+<desc id="desc">上排六块组件串联第三块被遮挡并画出旁路二极管绕行路径说明串联组串电流受最弱环节限制下方左卡是单路MPPT带两串时好串迁就差串右卡是两路MPPT各带一串时互不牵制底部说明组件级优化器和微型逆变器优化更细但设备更多成本更高。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="501" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">遮蔽与失配：一串里最弱的那块，为什么容易拖住整串</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">串联组串里电流相同；被遮挡组件电流下降，旁路二极管导通后电流绕开它。</text>
+<rect x="24" y="76" width="86" height="70" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="67" y="104" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">组件 1</text>
+<text x="67" y="128" font-size="10.5" fill="#64748b" text-anchor="middle">正常</text>
+<line x1="110.0" y1="111.0" x2="148.0" y2="111.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="124" y="76" width="86" height="70" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="167" y="104" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">组件 2</text>
+<text x="167" y="128" font-size="10.5" fill="#64748b" text-anchor="middle">正常</text>
+<line x1="210.0" y1="111.0" x2="248.0" y2="111.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="224" y="76" width="86" height="70" rx="8" fill="#fee9e7" stroke="#b42318"/>
+<text x="267" y="104" font-size="10.5" fill="#b42318" text-anchor="middle" font-weight="700">组件 3</text>
+<text x="267" y="128" font-size="10.5" fill="#64748b" text-anchor="middle">遮挡</text>
+<line x1="310.0" y1="111.0" x2="348.0" y2="111.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="324" y="76" width="86" height="70" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="367" y="104" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">组件 4</text>
+<text x="367" y="128" font-size="10.5" fill="#64748b" text-anchor="middle">正常</text>
+<line x1="410.0" y1="111.0" x2="448.0" y2="111.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="424" y="76" width="86" height="70" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="467" y="104" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">组件 5</text>
+<text x="467" y="128" font-size="10.5" fill="#64748b" text-anchor="middle">正常</text>
+<line x1="510.0" y1="111.0" x2="548.0" y2="111.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="524" y="76" width="86" height="70" rx="8" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="567" y="104" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">组件 6</text>
+<text x="567" y="128" font-size="10.5" fill="#64748b" text-anchor="middle">正常</text>
+<path d="M304 158 Q267 178 230 158" fill="none" stroke="#b42318" stroke-width="1.6"/>
+<text x="267" y="188" font-size="10.5" fill="#b42318" text-anchor="middle">旁路二极管导通</text>
+<text x="24" y="210" font-size="10.5" fill="#1e293b" text-anchor="start">示意：10 块串联，1 块被遮；整串电流会被最弱环节限制。</text>
+<rect x="24" y="238" width="340" height="216" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="268" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">单路 MPPT 带两串</text>
+<text x="42" y="302" font-size="10.5" fill="#1e293b" text-anchor="start">两串不同朝向或不同光照，却共用一个工作电压。</text>
+<text x="42" y="338" font-size="10.5" fill="#b42318" text-anchor="start">好串被迫迁就差串，发电量被拉低。</text>
+<text x="42" y="382" font-size="10.5" fill="#64748b" text-anchor="start">适合：朝向一致、遮蔽少、组串参数接近。</text>
+<text x="42" y="426" font-size="10.5" fill="#475569" text-anchor="start" font-weight="700">关键词：串间失配</text>
+<rect x="396" y="238" width="340" height="216" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="414" y="268" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">两路 MPPT 各带一串</text>
+<text x="414" y="302" font-size="10.5" fill="#1e293b" text-anchor="start">每串自己找最大功率点，互不牵制。</text>
+<text x="414" y="338" font-size="10.5" fill="#18794e" text-anchor="start">被遮那一串下降，另一串仍可满发。</text>
+<text x="414" y="382" font-size="10.5" fill="#64748b" text-anchor="start">适合：多朝向、局部遮挡、屋顶形状复杂。</text>
+<text x="414" y="426" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">关键词：优化粒度</text>
+<text x="24" y="482" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">更细一层还有组件级优化器和微型逆变器：损失更小，但设备更多、成本更高。</text>
+</svg>

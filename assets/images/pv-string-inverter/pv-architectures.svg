@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="556" viewBox="0 0 760 556" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">集中式组串式多路MPPT与微型逆变器架构对比图</title>
+<desc id="desc">四张卡片分别比较集中式逆变器组串式逆变器多路MPPT组串式逆变器和微型逆变器每张卡给出优化位置优点代价以及优化粒度从阵列到组串再到组件的趋势。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="555" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">四种架构：差别不在会不会逆变，而在把优化放在哪一层</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">优化粒度越细，遮蔽和失配损失越小，但设备数量、成本和维护点通常也越多。</text>
+<rect x="24" y="76" width="340" height="204" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="90" width="312" height="30" rx="7" fill="#eaf4fb"/>
+<text x="194" y="111" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">集中式逆变器</text>
+<text x="44" y="144" font-size="10.5" fill="#1e293b" text-anchor="start">许多组串并到一台大逆变器</text>
+<text x="44" y="184" font-size="10.5" fill="#18794e" text-anchor="start">优点：成本低、功率大</text>
+<text x="44" y="218" font-size="10.5" fill="#b42318" text-anchor="start">代价：串间失配会被平均摊开</text>
+<text x="44" y="256" font-size="10.5" fill="#64748b" text-anchor="start">优化粒度：阵列 → 组串 → 组件</text>
+<rect x="396" y="76" width="340" height="204" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="410" y="90" width="312" height="30" rx="7" fill="#fef1e8"/>
+<text x="566" y="111" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">组串式逆变器</text>
+<text x="416" y="144" font-size="10.5" fill="#1e293b" text-anchor="start">一个或几个组串接一台逆变器</text>
+<text x="416" y="184" font-size="10.5" fill="#18794e" text-anchor="start">优点：安装灵活、故障影响小</text>
+<text x="416" y="218" font-size="10.5" fill="#b42318" text-anchor="start">代价：遮蔽仍会拖累同一串</text>
+<text x="416" y="256" font-size="10.5" fill="#64748b" text-anchor="start">优化粒度：阵列 → 组串 → 组件</text>
+<rect x="24" y="300" width="340" height="204" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="314" width="312" height="30" rx="7" fill="#e7f6ee"/>
+<text x="194" y="335" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">多路 MPPT 组串式</text>
+<text x="44" y="368" font-size="10.5" fill="#1e293b" text-anchor="start">一台逆变器内有多路独立 MPPT</text>
+<text x="44" y="408" font-size="10.5" fill="#18794e" text-anchor="start">优点：不同朝向可分开接</text>
+<text x="44" y="442" font-size="10.5" fill="#b42318" text-anchor="start">代价：兼顾成本与细粒度优化</text>
+<text x="44" y="480" font-size="10.5" fill="#64748b" text-anchor="start">优化粒度：阵列 → 组串 → 组件</text>
+<rect x="396" y="300" width="340" height="204" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="410" y="314" width="312" height="30" rx="7" fill="#f3e8ff"/>
+<text x="566" y="335" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">微型逆变器</text>
+<text x="416" y="368" font-size="10.5" fill="#1e293b" text-anchor="start">每块组件配一台小逆变器</text>
+<text x="416" y="408" font-size="10.5" fill="#18794e" text-anchor="start">优点：组件级优化、安全性高</text>
+<text x="416" y="442" font-size="10.5" fill="#b42318" text-anchor="start">代价：单瓦成本和维护点更多</text>
+<text x="416" y="480" font-size="10.5" fill="#64748b" text-anchor="start">优化粒度：阵列 → 组串 → 组件</text>
+<text x="24" y="538" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">本系列第一讲聚焦组串式；它处在成本、可靠性和优化粒度之间最常用的位置。</text>
+</svg>

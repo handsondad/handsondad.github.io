@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="498" viewBox="0 0 760 498" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">储能逆变器充电与放电的双向功率流图</title>
+<desc id="desc">左侧蓝色卡片是充电路径交流经功率桥整流再经DCDC降压限流最后受BMS电压温度SOC约束进入电池右侧橙色卡片是放电路径电池经DCDC升压再逆变成受控交流最后并网或供本地负载底部说明功率正负号是约定关键是EMS计量表和逆变器符号一致。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="497" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">同一套功率器件，为什么能充电也能放电</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">功率器件让电流可以双向流动；改变控制目标和调制方式，就改变能量方向。</text>
+<rect x="24" y="76" width="336" height="288" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">充电：交流 → 直流 → 电池</text>
+<circle cx="54" cy="138" r="12" fill="#1d6fa5"/>
+<text x="54" y="142" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="78" y="138" font-size="11" fill="#1d6fa5" text-anchor="start" font-weight="700">① 整流</text>
+<text x="78" y="162" font-size="10.5" fill="#1e293b" text-anchor="start">电网交流经功率桥变成直流</text>
+<circle cx="54" cy="206" r="12" fill="#1d6fa5"/>
+<text x="54" y="210" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="78" y="206" font-size="11" fill="#1d6fa5" text-anchor="start" font-weight="700">② 降压 / 限流</text>
+<text x="78" y="230" font-size="10.5" fill="#1e293b" text-anchor="start">DC/DC 把母线电压降到电池可接受范围</text>
+<circle cx="54" cy="274" r="12" fill="#1d6fa5"/>
+<text x="54" y="278" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="78" y="274" font-size="11" fill="#1d6fa5" text-anchor="start" font-weight="700">③ BMS 允许</text>
+<text x="78" y="298" font-size="10.5" fill="#1e293b" text-anchor="start">电压、温度、SOC 决定能不能继续充</text>
+<text x="42" y="348" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">能量方向：电网 → 电池</text>
+<rect x="400" y="76" width="336" height="288" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="418" y="106" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">放电：电池 → 直流 → 交流</text>
+<circle cx="430" cy="138" r="12" fill="#c25014"/>
+<text x="430" y="142" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="454" y="138" font-size="11" fill="#c25014" text-anchor="start" font-weight="700">① 升压</text>
+<text x="454" y="162" font-size="10.5" fill="#1e293b" text-anchor="start">电池电压经 DC/DC 抬到直流母线</text>
+<circle cx="430" cy="206" r="12" fill="#c25014"/>
+<text x="430" y="210" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="454" y="206" font-size="11" fill="#c25014" text-anchor="start" font-weight="700">② 逆变</text>
+<text x="454" y="230" font-size="10.5" fill="#1e293b" text-anchor="start">功率桥把直流切成受控交流</text>
+<circle cx="430" cy="274" r="12" fill="#c25014"/>
+<text x="430" y="278" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="454" y="274" font-size="11" fill="#c25014" text-anchor="start" font-weight="700">③ 并网 / 供负载</text>
+<text x="454" y="298" font-size="10.5" fill="#1e293b" text-anchor="start">跟电网同步，或离网自己建压建频</text>
+<text x="418" y="348" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">能量方向：电池 → 电网 / 负载</text>
+<rect x="24" y="388" width="712" height="88" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="418" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">功率正负号只是约定</text>
+<text x="42" y="450" font-size="10.5" fill="#1e293b" text-anchor="start">常见约定是：向电网送电为正、从电网取电为负；真正重要的是 EMS、计量表和逆变器三方的符号必须一致。</text>
+</svg>

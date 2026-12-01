@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="426" viewBox="0 0 760 426" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">储能逆变器六种常见工作模式对比图</title>
+<desc id="desc">六张卡片依次是自发自用光伏富余时充晚上放削峰填谷低谷充高峰放需量控制负载冲高时放电压峰值调频按频率或调度信号快速充放备用保留SOC以及离网备电电网断开后建压建频每张卡给出目标并说明由EMS与策略下发。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="425" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">储能逆变器到底听谁指挥：六种常见工作模式</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">同一台硬件，因为目标不同，充放电时机完全不同。</text>
+<rect x="24" y="76" width="224" height="150" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="90" width="196" height="30" rx="7" fill="#eaf4fb"/>
+<text x="136" y="111" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">自发自用</text>
+<text x="44" y="146" font-size="10.5" fill="#1e293b" text-anchor="start">何时充放：光伏富余时充，晚上或阴天放</text>
+<text x="44" y="182" font-size="10.5" fill="#1d6fa5" text-anchor="start">目标：提高自用率</text>
+<text x="44" y="210" font-size="10.5" fill="#64748b" text-anchor="start">由 EMS 与策略下发</text>
+<rect x="264" y="76" width="224" height="150" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="278" y="90" width="196" height="30" rx="7" fill="#e7f6ee"/>
+<text x="376" y="111" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">削峰填谷</text>
+<text x="284" y="146" font-size="10.5" fill="#1e293b" text-anchor="start">何时充放：低谷充，高峰放</text>
+<text x="284" y="182" font-size="10.5" fill="#18794e" text-anchor="start">目标：搬移电量、降电费</text>
+<text x="284" y="210" font-size="10.5" fill="#64748b" text-anchor="start">由 EMS 与策略下发</text>
+<rect x="504" y="76" width="224" height="150" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="518" y="90" width="196" height="30" rx="7" fill="#f3e8ff"/>
+<text x="616" y="111" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">需量控制</text>
+<text x="524" y="146" font-size="10.5" fill="#1e293b" text-anchor="start">何时充放：负载快要冲高时放电压峰值</text>
+<text x="524" y="182" font-size="10.5" fill="#6d28d9" text-anchor="start">目标：控制最大需量</text>
+<text x="524" y="210" font-size="10.5" fill="#64748b" text-anchor="start">由 EMS 与策略下发</text>
+<rect x="24" y="242" width="224" height="150" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="256" width="196" height="30" rx="7" fill="#fef1e8"/>
+<text x="136" y="277" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">调频</text>
+<text x="44" y="312" font-size="10.5" fill="#1e293b" text-anchor="start">何时充放：按频率或调度信号快速充放</text>
+<text x="44" y="348" font-size="10.5" fill="#c25014" text-anchor="start">目标：平衡瞬时供需</text>
+<text x="44" y="376" font-size="10.5" fill="#64748b" text-anchor="start">由 EMS 与策略下发</text>
+<rect x="264" y="242" width="224" height="150" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="278" y="256" width="196" height="30" rx="7" fill="#fdf3dc"/>
+<text x="376" y="277" font-size="11.5" fill="#b7791f" text-anchor="middle" font-weight="700">备用</text>
+<text x="284" y="312" font-size="10.5" fill="#1e293b" text-anchor="start">何时充放：平时保留一部分 SOC</text>
+<text x="284" y="348" font-size="10.5" fill="#b7791f" text-anchor="start">目标：停电时有电可用</text>
+<text x="284" y="376" font-size="10.5" fill="#64748b" text-anchor="start">由 EMS 与策略下发</text>
+<rect x="504" y="242" width="224" height="150" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="518" y="256" width="196" height="30" rx="7" fill="#fee9e7"/>
+<text x="616" y="277" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">离网备电</text>
+<text x="524" y="312" font-size="10.5" fill="#1e293b" text-anchor="start">何时充放：电网断开后自己建压建频</text>
+<text x="524" y="348" font-size="10.5" fill="#b42318" text-anchor="start">目标：带关键负载</text>
+<text x="524" y="376" font-size="10.5" fill="#64748b" text-anchor="start">由 EMS 与策略下发</text>
+</svg>

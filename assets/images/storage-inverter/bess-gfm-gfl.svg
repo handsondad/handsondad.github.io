@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="490" viewBox="0 0 760 490" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">储能逆变器跟网型与构网型控制差异图</title>
+<desc id="desc">左卡是跟网型GFL依靠PLL跟随电网电压频率相位扰动后先保持电流相量约数十周期后才改变右卡是构网型GFM维持内部电压相量几乎立即响应外部变化并调节有功无功底部说明电池直流缓冲使储能适合构网场景但并非所有储能都必须构网。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="489" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">跟网型与构网型：是跟着电网走，还是自己建立电压</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">储能逆变器既能做跟网型电流源，也能做构网型电压源；差别在扰动瞬间如何响应。</text>
+<rect x="24" y="76" width="344" height="274" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">跟网型 GFL：跟随电网</text>
+<text x="42" y="140" font-size="10.5" fill="#1e293b" text-anchor="start">电网电压 / 频率 / 相位 → PLL → 电流环 → 注入有功无功</text>
+<text x="42" y="180" font-size="11" fill="#1d6fa5" text-anchor="start" font-weight="700">扰动后的表现</text>
+<text x="42" y="212" font-size="10.5" fill="#1e293b" text-anchor="start">在正常运行范围内，输出电流相量的幅值和角度先保持不变；</text>
+<text x="42" y="244" font-size="10.5" fill="#1e293b" text-anchor="start">约数十个周期后才改变，严格控制注入网络的有功和无功。</text>
+<text x="42" y="300" font-size="10.5" fill="#64748b" text-anchor="start">关键依赖：稳定、可信的电网参考</text>
+<rect x="392" y="76" width="344" height="274" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">构网型 GFM：自己建立电压</text>
+<text x="410" y="140" font-size="10.5" fill="#1e293b" text-anchor="start">内部电压相量 → 下垂 / 虚拟惯量 → 电压源 → 同步支撑</text>
+<text x="410" y="180" font-size="11" fill="#18794e" text-anchor="start" font-weight="700">扰动后的表现</text>
+<text x="410" y="212" font-size="10.5" fill="#1e293b" text-anchor="start">在次暂态到暂态时间尺度维持恒定或近似恒定的内部电压相量；</text>
+<text x="410" y="244" font-size="10.5" fill="#1e293b" text-anchor="start">几乎立即响应外部变化，调节有功无功来支撑电网。</text>
+<text x="410" y="300" font-size="10.5" fill="#64748b" text-anchor="start">关键能力：弱电网、孤岛与黑启动场景</text>
+<rect x="24" y="374" width="712" height="96" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="404" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">为什么储能特别适合谈构网？</text>
+<text x="42" y="436" font-size="10.5" fill="#1e293b" text-anchor="start">电池提供直流能量缓冲，逆变器可以在没有强电网参考时先建压建频，再带动负载与其他电源逐步并网。</text>
+<text x="42" y="462" font-size="10.5" fill="#64748b" text-anchor="start">这并不意味着所有储能都必须构网：要看电网要求、设备能力和商业模式。</text>
+</svg>

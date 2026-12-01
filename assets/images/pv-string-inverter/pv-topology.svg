@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="452" viewBox="0 0 760 452" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">两级式组串光伏逆变器拓扑与PWM滤波示意图</title>
+<desc id="desc">流程依次是组串直流Boost电感升压直流母线电容稳压逆变桥PWM高频开关LCL滤波下方两条波形上方橙色是高频PWM脉冲下方蓝色是滤波后与电网同频同相的正弦电流右侧说明改进拓扑目标是降损耗降漏电流和改善波形。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="451" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">两级式拓扑：先升压稳母线，再把直流切成交流</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">前级 Boost 解决电压范围和 MPPT，后级逆变桥解决波形、相位和并网电流。</text>
+<rect x="24" y="76" width="100" height="86" rx="9" fill="#fef1e8" stroke="#c25014"/>
+<text x="74.0" y="102" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">组串直流</text>
+<text x="74.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">宽范围 DC</text>
+<text x="74.0" y="180" font-size="10.5" fill="#64748b" text-anchor="middle">随光照温度变化</text>
+<rect x="186" y="76" width="100" height="86" rx="9" fill="#e7f6ee" stroke="#18794e"/>
+<text x="236.0" y="102" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">Boost 电感</text>
+<text x="236.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">储能升压</text>
+<text x="236.0" y="180" font-size="10.5" fill="#64748b" text-anchor="middle">二极管单向导流</text>
+<rect x="348" y="76" width="100" height="86" rx="9" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="398.0" y="102" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">直流母线</text>
+<text x="398.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">电容稳压</text>
+<text x="398.0" y="180" font-size="10.5" fill="#64748b" text-anchor="middle">隔离前后级扰动</text>
+<rect x="510" y="76" width="100" height="86" rx="9" fill="#f3e8ff" stroke="#6d28d9"/>
+<text x="560.0" y="102" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">逆变桥</text>
+<text x="560.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">PWM 高频开关</text>
+<text x="560.0" y="180" font-size="10.5" fill="#64748b" text-anchor="middle">桥臂交替导通</text>
+<rect x="646" y="76" width="90" height="86" rx="9" fill="#fef1e8" stroke="#c25014"/>
+<text x="691.0" y="102" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">LCL 滤波</text>
+<text x="691.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">平滑电流</text>
+<text x="691.0" y="180" font-size="10.5" fill="#64748b" text-anchor="middle">抑制开关纹波</text>
+<line x1="124.0" y1="119.0" x2="186.0" y2="119.0" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="286.0" y1="119.0" x2="348.0" y2="119.0" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="448.0" y1="119.0" x2="510.0" y2="119.0" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="610.0" y1="119.0" x2="646.0" y2="119.0" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="24" y="210" width="712" height="218" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="238" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">从开关脉冲到正弦电流</text>
+<polyline points="42.0,284.0 50.0,284.0 58.0,284.0 66.0,250.0 74.0,250.0 82.0,250.0 90.0,284.0 98.0,284.0 106.0,284.0 114.0,250.0 122.0,250.0 130.0,250.0 138.0,284.0 146.0,284.0 154.0,284.0 162.0,250.0 170.0,250.0 178.0,250.0 186.0,284.0 194.0,284.0 202.0,284.0 210.0,250.0 218.0,250.0 226.0,250.0 234.0,284.0 242.0,284.0 250.0,284.0 258.0,250.0 266.0,250.0 274.0,250.0 282.0,284.0 290.0,284.0 298.0,284.0 306.0,250.0 314.0,250.0 322.0,250.0 330.0,284.0 338.0,284.0 346.0,284.0 354.0,250.0 362.0,250.0 370.0,250.0 378.0,284.0 386.0,284.0 394.0,284.0 402.0,250.0 410.0,250.0 418.0,250.0 426.0,284.0 434.0,284.0 442.0,284.0 450.0,250.0 458.0,250.0 466.0,250.0 474.0,284.0 482.0,284.0 490.0,284.0 498.0,250.0 506.0,250.0 514.0,250.0 522.0,284.0 530.0,284.0 538.0,284.0 546.0,250.0 554.0,250.0 562.0,250.0 570.0,284.0 578.0,284.0 586.0,284.0 594.0,250.0 602.0,250.0 610.0,250.0 618.0,284.0 626.0,284.0 634.0,284.0 642.0,250.0 650.0,250.0 658.0,250.0 666.0,284.0 674.0,284.0 682.0,284.0" fill="none" stroke="#c25014" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<text x="42" y="306" font-size="10.5" fill="#c25014" text-anchor="start">高频 PWM 脉冲</text>
+<polyline points="42.0,398.0 46.2,396.8 50.4,395.6 54.6,394.5 58.8,393.3 63.0,392.1 67.2,391.0 71.4,389.9 75.6,388.7 79.8,387.6 84.0,386.5 88.2,385.4 92.4,384.4 96.6,383.3 100.8,382.3 105.0,381.3 109.2,380.4 113.4,379.4 117.6,378.5 121.8,377.6 126.0,376.8 130.2,376.0 134.4,375.2 138.6,374.4 142.8,373.7 147.0,373.1 151.2,372.4 155.4,371.8 159.6,371.3 163.8,370.8 168.0,370.3 172.2,369.9 176.4,369.5 180.6,369.1 184.8,368.8 189.0,368.6 193.2,368.4 197.4,368.2 201.6,368.1 205.8,368.0 210.0,368.0 214.2,368.0 218.4,368.1 222.6,368.2 226.8,368.4 231.0,368.6 235.2,368.8 239.4,369.1 243.6,369.5 247.8,369.9 252.0,370.3 256.2,370.8 260.4,371.3 264.6,371.8 268.8,372.4 273.0,373.1 277.2,373.7 281.4,374.4 285.6,375.2 289.8,376.0 294.0,376.8 298.2,377.6 302.4,378.5 306.6,379.4 310.8,380.4 315.0,381.3 319.2,382.3 323.4,383.3 327.6,384.4 331.8,385.4 336.0,386.5 340.2,387.6 344.4,388.7 348.6,389.9 352.8,391.0 357.0,392.1 361.2,393.3 365.4,394.5 369.6,395.6 373.8,396.8 378.0,398.0 382.2,399.2 386.4,400.4 390.6,401.5 394.8,402.7 399.0,403.9 403.2,405.0 407.4,406.1 411.6,407.3 415.8,408.4 420.0,409.5 424.2,410.6 428.4,411.6 432.6,412.7 436.8,413.7 441.0,414.7 445.2,415.6 449.4,416.6 453.6,417.5 457.8,418.4 462.0,419.2 466.2,420.0 470.4,420.8 474.6,421.6 478.8,422.3 483.0,422.9 487.2,423.6 491.4,424.2 495.6,424.7 499.8,425.2 504.0,425.7 508.2,426.1 512.4,426.5 516.6,426.9 520.8,427.2 525.0,427.4 529.2,427.6 533.4,427.8 537.6,427.9 541.8,428.0 546.0,428.0 550.2,428.0 554.4,427.9 558.6,427.8 562.8,427.6 567.0,427.4 571.2,427.2 575.4,426.9 579.6,426.5 583.8,426.1 588.0,425.7 592.2,425.2 596.4,424.7 600.6,424.2 604.8,423.6 609.0,422.9 613.2,422.3 617.4,421.6 621.6,420.8 625.8,420.0 630.0,419.2 634.2,418.4 638.4,417.5 642.6,416.6 646.8,415.6 651.0,414.7 655.2,413.7 659.4,412.7 663.6,411.6 667.8,410.6 672.0,409.5 676.2,408.4 680.4,407.3 684.6,406.1 688.8,405.0 693.0,403.9 697.2,402.7 701.4,401.5 705.6,400.4 709.8,399.2 714.0,398.0" fill="none" stroke="#1d6fa5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<text x="42" y="420" font-size="10.5" fill="#1d6fa5" text-anchor="start">滤波后的并网电流：与电网电压同频同相</text>
+<text x="390" y="304" font-size="10.5" fill="#1e293b" text-anchor="start">开关器件每秒动作数千到数万次；电感电容把粗糙脉冲整形成平滑交流。</text>
+<text x="390" y="338" font-size="10.5" fill="#1e293b" text-anchor="start">非隔离拓扑效率更高、体积更小，但漏电流与绝缘监测要求更严格。</text>
+<text x="390" y="372" font-size="10.5" fill="#64748b" text-anchor="start">HERIC、H6、多电平等拓扑：降损耗、降漏电流、改善波形。</text>
+</svg>
