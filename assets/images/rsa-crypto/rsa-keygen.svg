@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="518" viewBox="0 0 760 518" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">RSA密钥生成六步与玩具数值图</title>
+<desc id="desc">六张卡片依次是选素数p等于61q等于53算模数n等于3233算欧拉函数3120选公钥指数17且互素求私钥指数2753以及拆分公钥n逗号e和私钥n逗号d逗号p逗号q底部用17乘2753等于15乘3120加1验证互逆关系。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="517" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">RSA 密钥生成：先藏两个大素数，再算出一对互逆指数</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">玩具示例：p = 61，q = 53；真实系统里的 p、q 是随机生成的大素数。</text>
+<rect x="24" y="76" width="224" height="180" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="90" width="196" height="30" rx="7" fill="#eaf4fb"/>
+<text x="136" y="111" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">① 选素数</text>
+<text x="44" y="154" font-size="11.5" fill="#0f172a" text-anchor="start">p = 61</text>
+<text x="44" y="188" font-size="11.5" fill="#0f172a" text-anchor="start">q = 53</text>
+<text x="44" y="230" font-size="10.5" fill="#64748b" text-anchor="start">相乘得到 n</text>
+<rect x="268" y="76" width="224" height="180" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="282" y="90" width="196" height="30" rx="7" fill="#e7f6ee"/>
+<text x="380" y="111" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">② 算模数</text>
+<text x="288" y="154" font-size="11.5" fill="#0f172a" text-anchor="start">n = p × q</text>
+<text x="288" y="188" font-size="11.5" fill="#0f172a" text-anchor="start">= 3233</text>
+<text x="288" y="230" font-size="10.5" fill="#64748b" text-anchor="start">n 会公开</text>
+<rect x="512" y="76" width="224" height="180" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="526" y="90" width="196" height="30" rx="7" fill="#f3e8ff"/>
+<text x="624" y="111" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">③ 算欧拉函数</text>
+<text x="532" y="154" font-size="11.5" fill="#0f172a" text-anchor="start">φ(n) = (p−1)(q−1)</text>
+<text x="532" y="188" font-size="11.5" fill="#0f172a" text-anchor="start">= 3120</text>
+<text x="532" y="230" font-size="10.5" fill="#64748b" text-anchor="start">φ(n) 要保密</text>
+<rect x="24" y="282" width="224" height="180" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="296" width="196" height="30" rx="7" fill="#fef1e8"/>
+<text x="136" y="317" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">④ 选公钥指数</text>
+<text x="44" y="360" font-size="11.5" fill="#0f172a" text-anchor="start">e = 17</text>
+<text x="44" y="394" font-size="11.5" fill="#0f172a" text-anchor="start">gcd(e, φ) = 1</text>
+<text x="44" y="436" font-size="10.5" fill="#64748b" text-anchor="start">常用 e = 65537</text>
+<rect x="268" y="282" width="224" height="180" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="282" y="296" width="196" height="30" rx="7" fill="#fdf3dc"/>
+<text x="380" y="317" font-size="11.5" fill="#b7791f" text-anchor="middle" font-weight="700">⑤ 求私钥指数</text>
+<text x="288" y="360" font-size="11.5" fill="#0f172a" text-anchor="start">e·d ≡ 1 mod φ</text>
+<text x="288" y="394" font-size="11.5" fill="#0f172a" text-anchor="start">d = 2753</text>
+<text x="288" y="436" font-size="10.5" fill="#64748b" text-anchor="start">扩展欧几里得</text>
+<rect x="512" y="282" width="224" height="180" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="526" y="296" width="196" height="30" rx="7" fill="#fee9e7"/>
+<text x="624" y="317" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">⑥ 分钥匙</text>
+<text x="532" y="360" font-size="11.5" fill="#0f172a" text-anchor="start">公钥 (n, e)</text>
+<text x="532" y="394" font-size="11.5" fill="#0f172a" text-anchor="start">私钥 (n, d, p, q)</text>
+<text x="532" y="436" font-size="10.5" fill="#64748b" text-anchor="start">私钥绝不外传</text>
+<text x="24" y="498" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">校验：17 × 2753 = 46801 = 15 × 3120 + 1，所以 d 确实是 e 模 φ(n) 的逆元。</text>
+</svg>

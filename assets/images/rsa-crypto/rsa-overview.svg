@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">RSA两把钥匙与整数分解困难的全景图</title>
+<desc id="desc">左侧蓝色公钥包含n和e可公开用于加密和验签右侧橙色私钥包含d或p和q必须保密用于解密和签名中间给出加密c等于m的e次方模n和解密m等于c的d次方模n底部两卡说明n公开但pq难拆且整数分解是安全根基。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="459" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">RSA：把大数分解的困难，做成两把钥匙</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">公钥可以公开，用来加密和验签；私钥自己藏好，用来解密和签名。</text>
+<rect x="24" y="76" width="218" height="104" rx="9" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="133.0" y="102" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">公钥 (n, e)</text>
+<text x="133.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">公开：加密 · 验签</text>
+<text x="133" y="214" font-size="10.5" fill="#1d6fa5" text-anchor="middle">n = 3233，e = 17（玩具值）</text>
+<rect x="518" y="76" width="218" height="104" rx="9" fill="#fef1e8" stroke="#c25014"/>
+<text x="627.0" y="102" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">私钥 (n, d) 或 (p, q)</text>
+<text x="627.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">保密：解密 · 签名</text>
+<text x="627" y="214" font-size="10.5" fill="#c25014" text-anchor="middle">d = 2753，p = 61，q = 53</text>
+<rect x="242" y="90" width="276" height="76" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="380" y="120" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">加密：c = mᵉ mod n</text>
+<text x="380" y="150" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">解密：m = cᵈ mod n</text>
+<line x1="242.0" y1="128.0" x2="218.0" y2="128.0" stroke="#1d6fa5" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="518.0" y1="128.0" x2="518.0" y2="128.0" stroke="#c25014" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="24" y="250" width="344" height="154" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="264" width="316" height="30" rx="7" fill="#eaf4fb"/>
+<text x="196.0" y="285" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">公开的部分</text>
+<text x="44" y="316" font-size="10.5" fill="#1e293b" text-anchor="start">模数 n = p × q 公开</text>
+<text x="44" y="343" font-size="10.5" fill="#1e293b" text-anchor="start">公钥指数 e 公开</text>
+<text x="44" y="370" font-size="10.5" fill="#1e293b" text-anchor="start">任何人都能把消息加密给你</text>
+<text x="44" y="397" font-size="10.5" fill="#1e293b" text-anchor="start">任何人都能验证你的签名</text>
+<rect x="392" y="250" width="344" height="154" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="406" y="264" width="316" height="30" rx="7" fill="#fef1e8"/>
+<text x="564.0" y="285" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">保密的部分</text>
+<text x="412" y="316" font-size="10.5" fill="#1e293b" text-anchor="start">p、q 是大素数，不能泄露</text>
+<text x="412" y="343" font-size="10.5" fill="#1e293b" text-anchor="start">私钥指数 d 由 p、q 推出</text>
+<text x="412" y="370" font-size="10.5" fill="#1e293b" text-anchor="start">知道 n 想拆出 p、q 很难</text>
+<text x="412" y="397" font-size="10.5" fill="#1e293b" text-anchor="start">这就是整数分解难题</text>
+<text x="24" y="432" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">一句话：n 是锁，p 和 q 是钥匙坯；把 n 公开很难反推出钥匙坯。</text>
+</svg>

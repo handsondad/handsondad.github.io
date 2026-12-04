@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">RSA模幂解密原理与快速平方链图</title>
+<desc id="desc">左侧说明e乘d模欧拉函数等于1因此ed等于1加k倍欧拉函数由欧拉定理推出m的ed次方模n仍等于m右侧用玩具数值展示17次方快速模幂平方链1为65平方为992再平方1232再平方1547再平方789最后乘65得到2790底部说明真实实现用中国剩余定理加速私钥运算。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="519" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">为什么 cᵈ 会还原成 m：模幂与欧拉定理</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">核心是 e 与 d 模 φ(n) 互逆；实现上再用重复平方把大指数拆成小块。</text>
+<rect x="24" y="76" width="344" height="338" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">解密为什么成立</text>
+<text x="42" y="142" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">e·d ≡ 1 mod φ(n)</text>
+<text x="42" y="176" font-size="10.5" fill="#1e293b" text-anchor="start">所以 ed = 1 + kφ(n)</text>
+<text x="42" y="214" font-size="10.5" fill="#1e293b" text-anchor="start">若 m 与 n 互素，欧拉定理给出：</text>
+<text x="42" y="250" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">m^φ(n) ≡ 1 mod n</text>
+<text x="42" y="288" font-size="10.5" fill="#1e293b" text-anchor="start">因此：</text>
+<text x="42" y="324" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">m^(ed) = m^(1+kφ) ≡ m mod n</text>
+<text x="42" y="368" font-size="10.5" fill="#64748b" text-anchor="start">这就是 cᵈ = (mᵉ)ᵈ 能还原明文的原因。</text>
+<rect x="392" y="76" width="344" height="338" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">快速模幂：17 = 16 + 1</text>
+<rect x="410" y="120" width="44" height="28" rx="6" fill="#e7f6ee" stroke="#18794e"/>
+<text x="432" y="138" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">2^1</text>
+<text x="470" y="138" font-size="10.5" fill="#1e293b" text-anchor="start">结果 65</text>
+<line x1="432.0" y1="148.0" x2="432.0" y2="164.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="410" y="164" width="44" height="28" rx="6" fill="#e7f6ee" stroke="#18794e"/>
+<text x="432" y="182" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">2^2</text>
+<text x="470" y="182" font-size="10.5" fill="#1e293b" text-anchor="start">结果 992</text>
+<line x1="432.0" y1="192.0" x2="432.0" y2="208.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="410" y="208" width="44" height="28" rx="6" fill="#e7f6ee" stroke="#18794e"/>
+<text x="432" y="226" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">2^4</text>
+<text x="470" y="226" font-size="10.5" fill="#1e293b" text-anchor="start">结果 1232</text>
+<line x1="432.0" y1="236.0" x2="432.0" y2="252.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="410" y="252" width="44" height="28" rx="6" fill="#e7f6ee" stroke="#18794e"/>
+<text x="432" y="270" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">2^8</text>
+<text x="470" y="270" font-size="10.5" fill="#1e293b" text-anchor="start">结果 1547</text>
+<line x1="432.0" y1="280.0" x2="432.0" y2="296.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="410" y="296" width="44" height="28" rx="6" fill="#e7f6ee" stroke="#18794e"/>
+<text x="432" y="314" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">2^16</text>
+<text x="470" y="314" font-size="10.5" fill="#1e293b" text-anchor="start">结果 789</text>
+<line x1="432.0" y1="324.0" x2="432.0" y2="340.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="410" y="340" width="44" height="28" rx="6" fill="#e7f6ee" stroke="#18794e"/>
+<text x="432" y="358" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">17</text>
+<text x="470" y="358" font-size="10.5" fill="#1e293b" text-anchor="start">结果 2790</text>
+<text x="410" y="396" font-size="10.5" fill="#64748b" text-anchor="start">17 次方只要平方 4 次 + 乘 1 次。</text>
+<rect x="24" y="438" width="712" height="60" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="474" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">真实实现还会用中国剩余定理（CRT）：分别模 p、模 q 计算，再合并，私钥运算可快数倍。</text>
+</svg>

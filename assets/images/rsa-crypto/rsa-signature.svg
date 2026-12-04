@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="530" viewBox="0 0 760 530" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">RSASSA-PSS签名与验签流程示意图</title>
+<desc id="desc">左侧七步是用私钥签名先算消息摘要生成随机salt构造M撇和H再掩码DB形成EM最后s等于EM的d次方模n右侧七步是用公钥验签把s的e次方还原EM检查0xbc结尾重算H撇并比较以及检查PS和0x01结构底部说明PSS用salt和结构校验避免裸RSA签名问题RFC8017要求新应用使用PSS旧v15仅为兼容。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="529" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">RSA 签名：不是把消息用私钥“加密”一下</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">真正做法是先把消息摘要编码成 EM，再用私钥做模幂；验证方用公钥反推并核对编码结构。</text>
+<rect x="24" y="76" width="344" height="318" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">签名：用私钥 d</text>
+<text x="42" y="142" font-size="10.5" fill="#1e293b" text-anchor="start">① 算消息摘要 mHash = Hash(M)</text>
+<text x="42" y="176" font-size="10.5" fill="#1e293b" text-anchor="start">② 生成随机 salt</text>
+<text x="42" y="210" font-size="10.5" fill="#1e293b" text-anchor="start">③ 构造 M′ = 8 个 0x00 | mHash | salt</text>
+<text x="42" y="244" font-size="10.5" fill="#1e293b" text-anchor="start">④ H = Hash(M′)，DB = PS | 0x01 | salt</text>
+<text x="42" y="278" font-size="10.5" fill="#1e293b" text-anchor="start">⑤ maskedDB = DB xor MGF(H)</text>
+<text x="42" y="312" font-size="10.5" fill="#1e293b" text-anchor="start">⑥ EM = maskedDB | H | 0xbc</text>
+<text x="42" y="346" font-size="10.5" fill="#1e293b" text-anchor="start">⑦ s = EMᵈ mod n</text>
+<rect x="392" y="76" width="344" height="318" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">验签：用公钥 e</text>
+<text x="410" y="142" font-size="10.5" fill="#1e293b" text-anchor="start">① 检查签名 s 长度与范围</text>
+<text x="410" y="176" font-size="10.5" fill="#1e293b" text-anchor="start">② EM′ = sᵉ mod n</text>
+<text x="410" y="210" font-size="10.5" fill="#1e293b" text-anchor="start">③ 最右字节必须是 0xbc</text>
+<text x="410" y="244" font-size="10.5" fill="#1e293b" text-anchor="start">④ 解出 H 与 maskedDB</text>
+<text x="410" y="278" font-size="10.5" fill="#1e293b" text-anchor="start">⑤ 由 M′ 重算 H′，比较 H′ = H</text>
+<text x="410" y="312" font-size="10.5" fill="#1e293b" text-anchor="start">⑥ 检查 PS 全零、0x01 分隔正确</text>
+<text x="410" y="346" font-size="10.5" fill="#1e293b" text-anchor="start">⑦ 通过：消息未被改且签名有效</text>
+<rect x="24" y="418" width="712" height="92" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="448" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">为什么还要编码？</text>
+<text x="42" y="480" font-size="10.5" fill="#1e293b" text-anchor="start">裸 RSA 签名没有随机性、缺少结构化检查，容易遭受编码和重放层面的攻击。PSS 用 salt 和结构校验把签名变成概率方案。</text>
+<text x="42" y="502" font-size="10.5" fill="#64748b" text-anchor="start">RFC 8017 要求新应用使用 RSASSA-PSS；RSASSA-PKCS1-v1_5 是确定性旧方案，只为兼容保留。</text>
+</svg>
