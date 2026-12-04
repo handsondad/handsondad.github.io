@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="518" viewBox="0 0 760 518" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">J2引起的升交点进动与近地点进动公式图</title>
+<desc id="desc">左侧卡片给出升交点进动公式并说明顺行轨道节点西退逆行轨道节点东进极轨一阶为零以ISS为例约每天负4.95度右侧卡片给出近地点进动公式并说明临界倾角63.435度和116.565度处近地点冻结底部解释赤道鼓包产生绕地轴力矩拖着轨道角动量缓慢转动。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="517" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">卫星被 J2 慢慢拧动：升交点退，近地点进</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">一阶长期项告诉我们两件事：轨道平面绕地轴转，椭圆长轴在轨道面内转。</text>
+<rect x="24" y="76" width="344" height="330" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">升交点进动 Ω̇</text>
+<text x="42" y="148" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">Ω̇ = −(3/2)nJ₂(Rₑ/p)² cos i</text>
+<text x="42" y="188" font-size="10.5" fill="#1e293b" text-anchor="start">p = a(1 − e²)，n = √(GM/a³)</text>
+<text x="42" y="230" font-size="10.5" fill="#b42318" text-anchor="start">i &lt; 90°：Ω̇ &lt; 0，节点向西退</text>
+<text x="42" y="266" font-size="10.5" fill="#18794e" text-anchor="start">i &gt; 90°：Ω̇ &gt; 0，节点向东进</text>
+<text x="42" y="302" font-size="10.5" fill="#64748b" text-anchor="start">i = 90°：cos i = 0，一阶为零</text>
+<text x="42" y="350" font-size="10.5" fill="#1e293b" text-anchor="start">ISS 高度约 420 km、i = 51.6°：</text>
+<text x="42" y="380" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">节点约 −4.95° / 天。</text>
+<rect x="392" y="76" width="344" height="330" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">近地点进动 ω̇</text>
+<text x="410" y="148" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">ω̇ = (3/4)nJ₂(Rₑ/p)²(5cos²i − 1)</text>
+<text x="410" y="188" font-size="10.5" fill="#1e293b" text-anchor="start">括号里的 5cos²i − 1 决定方向</text>
+<text x="410" y="230" font-size="10.5" fill="#18794e" text-anchor="start">i &lt; 63.4°：ω̇ &gt; 0，近地点前进</text>
+<text x="410" y="266" font-size="10.5" fill="#b42318" text-anchor="start">63.4° &lt; i &lt; 116.6°：ω̇ &lt; 0</text>
+<text x="410" y="302" font-size="10.5" fill="#18794e" text-anchor="start">i &gt; 116.6°：ω̇ &gt; 0</text>
+<text x="410" y="350" font-size="10.5" fill="#1e293b" text-anchor="start">临界倾角：cos²i = 1/5</text>
+<text x="410" y="380" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">i ≈ 63.435° 或 116.565° 时冻结。</text>
+<rect x="24" y="430" width="712" height="68" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="460" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">为什么节点会退？</text>
+<text x="42" y="488" font-size="10.5" fill="#1e293b" text-anchor="start">赤道鼓包让轨道面受到一个绕地轴的力矩；轨道角动量方向被慢慢拖着走，这就是节点进动。</text>
+</svg>

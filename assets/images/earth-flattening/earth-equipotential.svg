@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="434" viewBox="0 0 760 434" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">地球自转离心势与等位面形成扁球示意图</title>
+<desc id="desc">左侧画出扁球地球赤道处离心力向外最大极地离心力近似为零引力指向地心两者合成的有效重力仍需垂直于海面右侧两卡给出有效势等于引力势加离心势以及海面为等位面的平衡条件说明赤道抬升极区相对更低形成旋转椭球。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="433" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">液体表面为什么必须鼓起来：等势面的条件</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">在随地球一起转动的坐标系里，表面感受到的是引力加离心势；静止海面必须处处与有效重力垂直。</text>
+<ellipse cx="230" cy="220" rx="150" ry="98" fill="#e8f2ff" stroke="3"/>
+<line x1="230.0" y1="122.0" x2="230.0" y2="318.0" stroke="#b42318" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="80.0" y1="220.0" x2="380.0" y2="220.0" stroke="#1d6fa5" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="230" cy="220" r="5" fill="#475569"/>
+<text x="230" y="236" font-size="10.5" fill="#64748b" text-anchor="middle">地心</text>
+<line x1="230.0" y1="122.0" x2="230.0" y2="82.0" stroke="#b42318" stroke-width="2" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<text x="242" y="100" font-size="10.5" fill="#b42318" text-anchor="start">极地：离心势≈0</text>
+<line x1="380.0" y1="220.0" x2="430.0" y2="220.0" stroke="#c25014" stroke-width="2" stroke-linecap="round" marker-end="url(#arr-orange)"/>
+<text x="330" y="206" font-size="10.5" fill="#c25014" text-anchor="start">赤道：离心力最大</text>
+<line x1="380.0" y1="220.0" x2="340.0" y2="220.0" stroke="#1d6fa5" stroke-width="2" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<text x="320" y="244" font-size="10.5" fill="#1d6fa5" text-anchor="start">引力</text>
+<text x="230" y="344" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">合成后的有效重力仍要垂直于表面</text>
+<rect x="434" y="76" width="302" height="152" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="452" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">有效势：两件事相加</text>
+<text x="452" y="142" font-size="11" fill="#0f172a" text-anchor="start">引力势：−GM / r</text>
+<text x="452" y="178" font-size="11" fill="#0f172a" text-anchor="start">离心势：−½ ω² r² sin²θ</text>
+<text x="452" y="212" font-size="10.5" fill="#64748b" text-anchor="start">θ 从自转轴量起，赤道 θ = 90°</text>
+<rect x="434" y="250" width="302" height="150" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="452" y="280" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">平衡条件</text>
+<text x="452" y="316" font-size="10.5" fill="#1e293b" text-anchor="start">海面是等位面：沿面走一圈势不变。</text>
+<text x="452" y="348" font-size="10.5" fill="#1e293b" text-anchor="start">赤道被离心势抬高，极区相对更低，</text>
+<text x="452" y="376" font-size="10.5" fill="#18794e" text-anchor="start">于是地球成为两极稍扁的旋转椭球。</text>
+<text x="24" y="404" font-size="10.5" fill="#64748b" text-anchor="start">注意：这里说的是几何形状，不是大气或云的形状；固体地球长期受力也会蠕变接近流体静力平衡。</text>
+</svg>

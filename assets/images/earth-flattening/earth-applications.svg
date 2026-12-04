@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="518" viewBox="0 0 760 518" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">太阳同步轨道与临界倾角轨道应用示意图</title>
+<desc id="desc">左侧说明太阳同步轨道让节点进动等于地球绕太阳平均角速度0.9856度每天因此倾角略大于90度700公里约98.19度并举Envisat800公里98度为例右侧说明临界倾角令近地点进动为零63.4度让高椭圆轨道远地点长期停留高纬区即Molniya类轨道底部总结太阳同步是借力临界倾角是消力。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="517" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">把缺点变成功能：太阳同步轨道与冻结近地点</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">同一个 J2 进动，既能让遥感卫星每天固定地方时过境，也能让高椭圆轨道的近地点不再乱转。</text>
+<rect x="24" y="76" width="344" height="330" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">太阳同步轨道</text>
+<text x="42" y="146" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">目标：Ω̇ ≈ +0.9856° / 天</text>
+<text x="42" y="180" font-size="10.5" fill="#1e293b" text-anchor="start">这是地球绕太阳的平均角速度：</text>
+<text x="42" y="214" font-size="10.5" fill="#1e293b" text-anchor="start">360° / 365.2422 天。</text>
+<text x="42" y="254" font-size="10.5" fill="#1e293b" text-anchor="start">因为目标是正的 Ω̇，需要 cos i &lt; 0，</text>
+<text x="42" y="288" font-size="10.5" fill="#18794e" text-anchor="start">所以轨道倾角略大于 90°，属于逆行轨道。</text>
+<text x="42" y="330" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">700 km 高度算得 i ≈ 98.19°。</text>
+<text x="42" y="374" font-size="10.5" fill="#64748b" text-anchor="start">Envisat：800 km、98°、太阳同步。</text>
+<rect x="392" y="76" width="344" height="330" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">临界倾角轨道</text>
+<text x="410" y="146" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">目标：ω̇ = 0</text>
+<text x="410" y="180" font-size="10.5" fill="#1e293b" text-anchor="start">令 5cos²i − 1 = 0，得到 63.4°。</text>
+<text x="410" y="222" font-size="10.5" fill="#1e293b" text-anchor="start">高椭圆轨道把远地点放在北半球上空，</text>
+<text x="410" y="256" font-size="10.5" fill="#1e293b" text-anchor="start">近地点方向被冻结，长期停留在高纬区。</text>
+<text x="410" y="300" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">这就是 Molniya 类轨道常用的巧劲。</text>
+<text x="410" y="344" font-size="10.5" fill="#64748b" text-anchor="start">不是抵抗 J2，而是把 J2 调到零。</text>
+<text x="410" y="380" font-size="10.5" fill="#64748b" text-anchor="start">代价：轨道设计高度依赖摄动模型。</text>
+<rect x="24" y="430" width="712" height="68" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="460" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">同一个物理，两种用法</text>
+<text x="42" y="488" font-size="10.5" fill="#1e293b" text-anchor="start">太阳同步“借力”让节点跟太阳走；临界倾角“消力”让近地点停住。卫星轨道设计，很多时候就是在和扁地球共舞。</text>
+</svg>

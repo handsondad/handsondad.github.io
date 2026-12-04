@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="542" viewBox="0 0 760 542" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">地球扁率克莱罗关系推导与数值验算图</title>
+<desc id="desc">四张卡片依次给出表面形状r等于a乘1减f乘cos平方theta外部势能含J2项和离心势代入表面展开后cos平方theta系数为f减二分之三J2减二分之一m以及等位面要求系数为零得到f等于二分之三J2加二分之一m底部代入地球数值得到f约0.0033546与观测0.0033529高度一致。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="541" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">把扁率算出来：从势能展开到 f = 3/2 J2 + 1/2 m</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">只保留一阶小量：扁率 f、动力形状因子 J2、自转参数 m 都很小，展开后厚度项必须互相抵消。</text>
+<rect x="24" y="76" width="344" height="154" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="44" y="104" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">① 表面形状</text>
+<text x="44" y="146" font-size="10.5" fill="#0f172a" text-anchor="start">r(θ) = a[1 − f cos²θ]</text>
+<text x="44" y="192" font-size="10.5" fill="#64748b" text-anchor="start">θ = 0 是极，θ = 90° 是赤道</text>
+<rect x="392" y="76" width="344" height="154" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="412" y="104" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">② 外部势能</text>
+<text x="412" y="146" font-size="10.5" fill="#0f172a" text-anchor="start">U = −GM/r[1 − J₂(a/r)²P₂] − ½ω²r²sin²θ</text>
+<text x="412" y="192" font-size="10.5" fill="#64748b" text-anchor="start">P₂ = (3cos²θ − 1)/2</text>
+<rect x="24" y="254" width="344" height="154" rx="10" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1"/>
+<text x="44" y="282" font-size="11.5" fill="#6d28d9" text-anchor="start" font-weight="700">③ 代入表面并展开</text>
+<text x="44" y="324" font-size="10.5" fill="#0f172a" text-anchor="start">U ≈ GM/a[1 + (f − 3J₂/2 − m/2)cos²θ] + 常数</text>
+<text x="44" y="370" font-size="10.5" fill="#64748b" text-anchor="start">m = ω²a³ / GM</text>
+<rect x="392" y="254" width="344" height="154" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="412" y="282" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">④ 等位面要求</text>
+<text x="412" y="324" font-size="10.5" fill="#0f172a" text-anchor="start">cos²θ 的系数必须为 0</text>
+<text x="412" y="370" font-size="10.5" fill="#64748b" text-anchor="start">所以 f = 3J₂/2 + m/2</text>
+<rect x="24" y="438" width="712" height="84" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="468" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">代进地球数值</text>
+<text x="42" y="500" font-size="10.5" fill="#1e293b" text-anchor="start">m = 0.003461，J₂ = 0.00108263  →  f = 0.0033546，1/f ≈ 298.09；观测 f = 0.0033529，1/f ≈ 298.25。</text>
+<text x="42" y="520" font-size="10.5" fill="#18794e" text-anchor="start">相差不到万分之一——这就是克莱罗定理把形状、质量和自转绑在一起的威力。</text>
+</svg>
