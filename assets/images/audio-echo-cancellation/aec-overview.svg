@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="532" viewBox="0 0 760 532" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">交互音响声学回声产生与消除的全景示意图</title>
+<desc id="desc">远端声音经扬声器进入房间被反射和混响后回到麦克风形成回声图中用红色虚线标出这条路径中间强调麦克风确实收到了自己的声音算法用播放信号作参考建模声学路径并减掉预测回声底部对比没有AEC时的回声误唤醒和半双工与有AEC时的全双工抗误唤醒和播放音乐时仍可听清人声。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="531" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">交互音响为什么“听不到自己”：它听到了，只是又把自己减掉了</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">智能音箱、会议音箱和车载免提都在一边放音一边收音；真正让它们不晕头的技术叫声学回声消除。</text>
+<rect x="24" y="76" width="150" height="80" rx="9" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="99.0" y="102" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">远端 / 云端</text>
+<text x="99.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">要说给用户听的话</text>
+<rect x="214" y="76" width="150" height="80" rx="9" fill="#fef1e8" stroke="#c25014"/>
+<text x="289.0" y="102" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">扬声器</text>
+<text x="289.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">把电信号变成声音</text>
+<rect x="404" y="76" width="150" height="80" rx="9" fill="#fdf3dc" stroke="#b7791f"/>
+<text x="479.0" y="102" font-size="11.5" fill="#b7791f" text-anchor="middle" font-weight="700">房间 / 车体</text>
+<text x="479.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">反射、混响、绕射</text>
+<rect x="594" y="76" width="142" height="80" rx="9" fill="#fee9e7" stroke="#b42318"/>
+<text x="665.0" y="102" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">麦克风</text>
+<text x="665.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">收到近端声 + 自己的回声</text>
+<line x1="174.0" y1="116.0" x2="214.0" y2="116.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="364.0" y1="116.0" x2="404.0" y2="116.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="554.0" y1="116.0" x2="594.0" y2="116.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<path d="M665 156 Q665 196 380 196 Q95 196 95 156" fill="none" stroke="#b42318" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="380" y="210" font-size="10.5" fill="#b42318" text-anchor="middle">回声路径：声音绕回麦克风</text>
+<rect x="24" y="238" width="712" height="142" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="268" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">关键误会</text>
+<text x="42" y="304" font-size="10.5" fill="#1e293b" text-anchor="start">麦克风当然收到了扬声器播放的声音；否则算法连“要减掉什么”都不知道。</text>
+<text x="42" y="340" font-size="10.5" fill="#1e293b" text-anchor="start">系统把播放信号作为参考，建模它从扬声器到麦克风的声学路径，再从麦克风信号里减去这份预测回声。</text>
+<text x="42" y="370" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">留下来的，才是用户真正说的话。</text>
+<rect x="24" y="404" width="344" height="106" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="418" width="316" height="30" rx="7" fill="#fee9e7"/>
+<text x="196.0" y="439" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">没有 AEC 会怎样</text>
+<text x="44" y="470" font-size="10.5" fill="#1e293b" text-anchor="start">远端听到自己的回声</text>
+<text x="44" y="497" font-size="10.5" fill="#1e293b" text-anchor="start">语音助手被自己的提示音唤醒</text>
+<text x="44" y="524" font-size="10.5" fill="#1e293b" text-anchor="start">只能半双工：你说完我再说</text>
+<rect x="392" y="404" width="344" height="106" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="406" y="418" width="316" height="30" rx="7" fill="#e7f6ee"/>
+<text x="564.0" y="439" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">有了 AEC 会怎样</text>
+<text x="412" y="470" font-size="10.5" fill="#1e293b" text-anchor="start">全双工：双方可以同时说话</text>
+<text x="412" y="497" font-size="10.5" fill="#1e293b" text-anchor="start">提示音不会触发误唤醒</text>
+<text x="412" y="524" font-size="10.5" fill="#1e293b" text-anchor="start">音乐播放时也能听清人声</text>
+</svg>

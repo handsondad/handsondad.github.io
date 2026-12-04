@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="550" viewBox="0 0 760 550" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">交互音响麦克风全链路与半双工全双工示意图</title>
+<desc id="desc">上排流程是麦克风阵列波束形成AEC残余回声与降噪AGC和语音识别中间说明耳机插入后回声路径几乎不存在RFC7874建议端点实现AEC并检测耳机后禁用左下对比半双工和全双工右下列出时钟不同步房间变化音乐误判和过度抑制等坑底部提到ITUT G168标准。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="549" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">一台交互音响的真实流水线：AEC 只是其中一段</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">在唤醒词和语音识别之前，麦克风信号还要经过波束形成、降噪、自动增益与回声后处理。</text>
+<rect x="24" y="76" width="136" height="84" rx="9" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="92.0" y="102" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">麦克风阵列</text>
+<text x="92.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">多个麦克风听方向</text>
+<rect x="168" y="76" width="136" height="84" rx="9" fill="#f3e8ff" stroke="#6d28d9"/>
+<text x="236.0" y="102" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">波束形成</text>
+<text x="236.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">增强说话方向</text>
+<rect x="312" y="76" width="136" height="84" rx="9" fill="#fef1e8" stroke="#c25014"/>
+<text x="380.0" y="102" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">AEC</text>
+<text x="380.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">减掉扬声器回声</text>
+<rect x="456" y="76" width="136" height="84" rx="9" fill="#e7f6ee" stroke="#18794e"/>
+<text x="524.0" y="102" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">RES / 降噪</text>
+<text x="524.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">压残余回声与环境噪声</text>
+<rect x="600" y="76" width="136" height="84" rx="9" fill="#fee9e7" stroke="#b42318"/>
+<text x="668.0" y="102" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">AGC / ASR</text>
+<text x="668.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">调电平、识别指令</text>
+<line x1="160.0" y1="118.0" x2="168.0" y2="118.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="304.0" y1="118.0" x2="312.0" y2="118.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="448.0" y1="118.0" x2="456.0" y2="118.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="592.0" y1="118.0" x2="600.0" y2="118.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<rect x="24" y="190" width="712" height="146" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="220" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">为什么耳机一插上就不用 AEC？</text>
+<text x="42" y="256" font-size="10.5" fill="#1e293b" text-anchor="start">耳机把扬声器声音与麦克风在声学上隔开，回声路径几乎不存在；继续做 AEC 反而可能损伤近端语音。</text>
+<text x="42" y="292" font-size="10.5" fill="#64748b" text-anchor="start">IETF RFC 7874 建议 WebRTC 端点实现 AEC 或其他回声控制，并应能检测耳机存在后禁用回声消除；同时 AEC/NLP 应允许在音乐等场景关闭。</text>
+<rect x="24" y="360" width="344" height="142" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="374" width="316" height="30" rx="7" fill="#fef1e8"/>
+<text x="196.0" y="395" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">半双工 vs 全双工</text>
+<text x="44" y="426" font-size="10.5" fill="#1e293b" text-anchor="start">半双工：一方说话时另一方静音</text>
+<text x="44" y="453" font-size="10.5" fill="#1e293b" text-anchor="start">实现简单，但打断体验差</text>
+<text x="44" y="480" font-size="10.5" fill="#1e293b" text-anchor="start">全双工：双方可同时说话</text>
+<text x="44" y="507" font-size="10.5" fill="#1e293b" text-anchor="start">需要 AEC + 双讲检测支撑</text>
+<rect x="392" y="360" width="344" height="142" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="406" y="374" width="316" height="30" rx="7" fill="#fee9e7"/>
+<text x="564.0" y="395" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">还要小心的坑</text>
+<text x="412" y="426" font-size="10.5" fill="#1e293b" text-anchor="start">播放与采集时钟不同步</text>
+<text x="412" y="453" font-size="10.5" fill="#1e293b" text-anchor="start">房间布局变化导致路径改变</text>
+<text x="412" y="480" font-size="10.5" fill="#1e293b" text-anchor="start">音乐和提示音被误当回声</text>
+<text x="412" y="507" font-size="10.5" fill="#1e293b" text-anchor="start">过度抑制导致人声断续</text>
+<text x="24" y="530" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">ITU-T G.168 是数字网络回声消除器的标准；AEC 工程实现则把标准目标落到自适应滤波、延迟估计和非线性处理后处理上。</text>
+</svg>

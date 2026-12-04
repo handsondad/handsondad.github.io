@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="558" viewBox="0 0 760 558" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">AEC自适应FIR滤波器与NLMS收敛曲线图</title>
+<desc id="desc">左侧画出四抽头FIR延迟线每个抽头带一个权重并给出rhat等于权重乘延迟输入之和右侧给出NLMS更新公式w加一步等于w加mu乘误差乘输入除以输入能量加delta并说明步长权衡底部蓝色曲线是代码模拟的二抽头系统误差能量随迭代下降初始误差约0点几收敛后低于万分之一。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="557" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">自适应滤波器怎么学会“房间长什么样”</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">它用播放信号和麦克风残差不断修正自己的系数；NLMS 把步长按输入能量归一化，避免忽快忽慢。</text>
+<rect x="24" y="76" width="344" height="318" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">FIR 滤波器结构</text>
+<rect x="60" y="150" width="46" height="34" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="83" y="171" font-size="10.5" fill="#1e293b" text-anchor="middle">x(n)</text>
+<line x1="83.0" y1="184.0" x2="83.0" y2="222.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="83" cy="240" r="15" fill="#e7f6ee" stroke="#18794e"/>
+<text x="83" y="244" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">w0</text>
+<line x1="83.0" y1="255.0" x2="83.0" y2="292.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="138" y="150" width="46" height="34" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="161" y="171" font-size="10.5" fill="#1e293b" text-anchor="middle">z⁻1</text>
+<line x1="161.0" y1="184.0" x2="161.0" y2="222.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="161" cy="240" r="15" fill="#e7f6ee" stroke="#18794e"/>
+<text x="161" y="244" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">w1</text>
+<line x1="161.0" y1="255.0" x2="161.0" y2="292.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="216" y="150" width="46" height="34" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="239" y="171" font-size="10.5" fill="#1e293b" text-anchor="middle">z⁻2</text>
+<line x1="239.0" y1="184.0" x2="239.0" y2="222.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="239" cy="240" r="15" fill="#e7f6ee" stroke="#18794e"/>
+<text x="239" y="244" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">w2</text>
+<line x1="239.0" y1="255.0" x2="239.0" y2="292.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="294" y="150" width="46" height="34" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="317" y="171" font-size="10.5" fill="#1e293b" text-anchor="middle">z⁻3</text>
+<line x1="317.0" y1="184.0" x2="317.0" y2="222.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="317" cy="240" r="15" fill="#e7f6ee" stroke="#18794e"/>
+<text x="317" y="244" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">w3</text>
+<line x1="317.0" y1="255.0" x2="317.0" y2="292.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="60.0" y1="292.0" x2="332.0" y2="292.0" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+<text x="196" y="326" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="700">r̂(n) = Σ wᵢ · x(n−i)</text>
+<text x="42" y="364" font-size="10.5" fill="#64748b" text-anchor="start">每个权重像一条延迟抽头的音量旋钮。</text>
+<rect x="392" y="76" width="344" height="318" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">NLMS 更新</text>
+<text x="410" y="146" font-size="11" fill="#0f172a" text-anchor="start">e(n) = d(n) − r̂(n)</text>
+<text x="410" y="188" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">w(n+1) = w(n) + μ·e(n)·x(n) / (‖x(n)‖² + δ)</text>
+<text x="410" y="232" font-size="10.5" fill="#1e293b" text-anchor="start">μ 控制收敛速度；</text>
+<text x="410" y="268" font-size="10.5" fill="#1e293b" text-anchor="start">‖x‖² 做归一化，输入大时自动减小步长。</text>
+<text x="410" y="312" font-size="10.5" fill="#b42318" text-anchor="start">步长太大：收敛快但抖动大；</text>
+<text x="410" y="348" font-size="10.5" fill="#64748b" text-anchor="start">步长太小：稳定但追不上房间变化。</text>
+<rect x="70" y="422" width="630" height="84" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<polyline points="70.0,498.0 76.4,498.0 82.7,498.0 89.1,498.0 95.5,442.2 101.8,432.3 108.2,430.2 114.5,430.3 120.9,430.0 127.3,430.1 133.6,430.0 140.0,430.0 146.4,430.0 152.7,430.0 159.1,430.0 165.5,430.0 171.8,430.0 178.2,430.0 184.5,430.0 190.9,430.0 197.3,430.0 203.6,430.0 210.0,430.0 216.4,430.0 222.7,430.0 229.1,430.0 235.5,430.0 241.8,430.0 248.2,430.0 254.5,430.0 260.9,430.0 267.3,430.0 273.6,430.0 280.0,430.0 286.4,430.0 292.7,430.0 299.1,430.0 305.5,430.0 311.8,430.0 318.2,430.0 324.5,430.0 330.9,430.0 337.3,430.0 343.6,430.0 350.0,430.0 356.4,430.0 362.7,430.0 369.1,430.0 375.5,430.0 381.8,430.0 388.2,430.0 394.5,430.0 400.9,430.0 407.3,430.0 413.6,430.0 420.0,430.0 426.4,430.0 432.7,430.0 439.1,430.0 445.5,430.0 451.8,430.0 458.2,430.0 464.5,430.0 470.9,430.0 477.3,430.0 483.6,430.0 490.0,430.0 496.4,430.0 502.7,430.0 509.1,430.0 515.5,430.0 521.8,430.0 528.2,430.0 534.5,430.0 540.9,430.0 547.3,430.0 553.6,430.0 560.0,430.0 566.4,430.0 572.7,430.0 579.1,430.0 585.5,430.0 591.8,430.0 598.2,430.0 604.5,430.0 610.9,430.0 617.3,430.0 623.6,430.0 630.0,430.0 636.4,430.0 642.7,430.0 649.1,430.0 655.5,430.0 661.8,430.0 668.2,430.0 674.5,430.0 680.9,430.0 687.3,430.0 693.6,430.0 700.0,430.0" fill="none" stroke="#1d6fa5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="78" y="438" font-size="10.5" fill="#64748b" text-anchor="start">误差能量</text>
+<text x="692" y="522" font-size="10.5" fill="#64748b" text-anchor="end">迭代次数</text>
+<text x="24" y="536" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">模拟二抽头系统：初始瞬时误差 0.001，收敛后约 0.00000，下降超过 20 倍。</text>
+</svg>

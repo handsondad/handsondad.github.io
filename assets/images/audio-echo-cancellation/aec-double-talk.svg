@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="558" viewBox="0 0 760 558" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">AEC双讲检测与自适应冻结示意图</title>
+<desc id="desc">左侧说明没有双讲检测时滤波器会把近端人声当误差导致声学模型跑偏右侧说明检测近端活动后冻结或放慢更新只有远端说话时才快速收敛底部波形是明确构造的速度示意远端单人时高双讲时低恢复后再升高并引用ADI文档关于暂停适应的说明。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="557" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">最难的是双讲：两边同时说话时，别把人声当回声删掉</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">远端在播放、近端也在说话时，误差信号不再只是“残余回声”；如果继续猛调滤波器，它会跑偏。</text>
+<rect x="24" y="76" width="344" height="318" rx="10" fill="#fee9e7" stroke="#b42318" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#b42318" text-anchor="start" font-weight="700">没有双讲检测</text>
+<text x="42" y="146" font-size="10.5" fill="#1e293b" text-anchor="start">麦克风里：回声 + 近端人声</text>
+<text x="42" y="184" font-size="10.5" fill="#1e293b" text-anchor="start">滤波器误把近端人声当误差，</text>
+<text x="42" y="220" font-size="10.5" fill="#b42318" text-anchor="start">继续更新权重 → 声学模型跑偏。</text>
+<text x="42" y="266" font-size="10.5" fill="#1e293b" text-anchor="start">结果：远端听到的人声被吃掉，</text>
+<text x="42" y="302" font-size="10.5" fill="#1e293b" text-anchor="start">或者回声突然冒出来。</text>
+<text x="42" y="350" font-size="10.5" fill="#64748b" text-anchor="start">这叫“滤波器发散”。</text>
+<rect x="392" y="76" width="344" height="318" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">有双讲检测</text>
+<text x="410" y="146" font-size="10.5" fill="#1e293b" text-anchor="start">检测近端是否有人在说话：</text>
+<text x="410" y="184" font-size="10.5" fill="#1e293b" text-anchor="start">比较麦克风能量与参考回声估计。</text>
+<text x="410" y="222" font-size="10.5" fill="#1e293b" text-anchor="start">若近端活动明显：</text>
+<text x="410" y="258" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">冻结或放慢自适应更新。</text>
+<text x="410" y="304" font-size="10.5" fill="#1e293b" text-anchor="start">若只有远端在说：</text>
+<text x="410" y="340" font-size="10.5" fill="#64748b" text-anchor="start">继续快速收敛，追上房间变化。</text>
+<rect x="70" y="422" width="630" height="84" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<line x1="70.0" y1="506.0" x2="700.0" y2="506.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<text x="78" y="436" font-size="10.5" fill="#64748b" text-anchor="start">自适应速度</text>
+<polyline points="70.0,440.0 71.6,440.0 73.2,440.0 74.8,440.0 76.4,440.0 78.0,440.0 79.6,440.0 81.2,440.0 82.8,440.0 84.4,440.0 86.0,440.0 87.6,440.0 89.2,440.0 90.8,440.0 92.4,440.0 94.0,440.0 95.6,440.0 97.2,440.0 98.8,440.0 100.4,440.0 102.0,440.0 103.6,440.0 105.2,440.0 106.8,440.0 108.4,440.0 110.0,440.0 111.6,440.0 113.2,440.0 114.8,440.0 116.4,440.0 118.0,440.0 119.6,440.0 121.2,440.0 122.8,440.0 124.4,440.0 126.0,440.0 127.6,440.0 129.2,440.0 130.8,440.0 132.4,440.0 134.0,440.0 135.6,440.0 137.2,440.0 138.8,440.0 140.4,440.0 142.0,440.0 143.6,440.0 145.2,440.0 146.8,440.0 148.4,440.0 150.0,440.0 151.6,440.0 153.2,440.0 154.8,440.0 156.4,440.0 158.0,440.0 159.6,440.0 161.2,440.0 162.8,440.0 164.4,440.0 166.0,440.0 167.6,440.0 169.2,440.0 170.8,440.0 172.4,440.0 174.0,440.0 175.6,440.0 177.2,440.0 178.8,440.0 180.4,440.0 182.0,440.0 183.6,440.0 185.2,440.0 186.8,440.0 188.4,440.0 190.0,440.0 191.6,440.0 193.2,440.0 194.8,440.0 196.4,440.0" fill="none" stroke="#18794e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="198.0,478.0 199.6,478.0 201.2,478.0 202.8,478.0 204.4,478.0 206.0,478.0 207.6,478.0 209.2,478.0 210.8,478.0 212.4,478.0 214.0,478.0 215.6,478.0 217.2,478.0 218.8,478.0 220.4,478.0 222.0,478.0 223.6,478.0 225.2,478.0 226.8,478.0 228.4,478.0 230.0,478.0 231.6,478.0 233.2,478.0 234.8,478.0 236.4,478.0 238.0,478.0 239.6,478.0 241.2,478.0 242.8,478.0 244.4,478.0 246.0,478.0 247.6,478.0 249.2,478.0 250.8,478.0 252.4,478.0 254.0,478.0 255.6,478.0 257.2,478.0 258.8,478.0 260.4,478.0 262.0,478.0 263.6,478.0 265.2,478.0 266.8,478.0 268.4,478.0 270.0,478.0 271.6,478.0 273.2,478.0 274.8,478.0 276.4,478.0 278.0,478.0 279.6,478.0 281.2,478.0 282.8,478.0 284.4,478.0 286.0,478.0 287.6,478.0 289.2,478.0 290.8,478.0 292.4,478.0 294.0,478.0 295.6,478.0 297.2,478.0 298.8,478.0 300.4,478.0 302.0,478.0 303.6,478.0 305.2,478.0 306.8,478.0 308.4,478.0 310.0,478.0 311.6,478.0 313.2,478.0 314.8,478.0 316.4,478.0 318.0,478.0 319.6,478.0 321.2,478.0 322.8,478.0 324.4,478.0" fill="none" stroke="#b42318" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="326.0,440.0 327.6,440.0 329.2,440.0 330.8,440.0 332.4,440.0 334.0,440.0 335.6,440.0 337.2,440.0 338.8,440.0 340.4,440.0 342.0,440.0 343.6,440.0 345.2,440.0 346.8,440.0 348.4,440.0 350.0,440.0 351.6,440.0 353.2,440.0 354.8,440.0 356.4,440.0 358.0,440.0 359.6,440.0 361.2,440.0 362.8,440.0 364.4,440.0 366.0,440.0 367.6,440.0 369.2,440.0 370.8,440.0 372.4,440.0 374.0,440.0 375.6,440.0 377.2,440.0 378.8,440.0 380.4,440.0 382.0,440.0 383.6,440.0 385.2,440.0 386.8,440.0 388.4,440.0 390.0,440.0 391.6,440.0 393.2,440.0 394.8,440.0 396.4,440.0 398.0,440.0 399.6,440.0 401.2,440.0 402.8,440.0 404.4,440.0 406.0,440.0 407.6,440.0 409.2,440.0 410.8,440.0 412.4,440.0 414.0,440.0 415.6,440.0 417.2,440.0 418.8,440.0 420.4,440.0 422.0,440.0 423.6,440.0 425.2,440.0 426.8,440.0 428.4,440.0 430.0,440.0 431.6,440.0 433.2,440.0 434.8,440.0 436.4,440.0 438.0,440.0 439.6,440.0 441.2,440.0 442.8,440.0 444.4,440.0 446.0,440.0 447.6,440.0 449.2,440.0 450.8,440.0 452.4,440.0" fill="none" stroke="#18794e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="140" y="522" font-size="10.5" fill="#18794e" text-anchor="middle">只有远端</text>
+<text x="262" y="522" font-size="10.5" fill="#b42318" text-anchor="middle">双讲</text>
+<text x="390" y="522" font-size="10.5" fill="#18794e" text-anchor="middle">恢复</text>
+<text x="510" y="452" font-size="10.5" fill="#64748b" text-anchor="start">示意：双讲时放慢/冻结更新</text>
+<text x="24" y="536" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">ADI 文档明确写道：当声学路径中出现与远端输入无关的声音时，滤波器暂停适应；这样本地说话人的声音才能正常送出去。</text>
+</svg>

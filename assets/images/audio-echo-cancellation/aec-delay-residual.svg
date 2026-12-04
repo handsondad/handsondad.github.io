@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="530" viewBox="0 0 760 530" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">AEC延迟估计互相关峰值与残余回声抑制图</title>
+<desc id="desc">左侧列出声音从数字缓冲功放扬声器空气传播到房间反射的路径右侧用代码构造的伪随机序列互相关曲线展示峰值出现在lag等于24并说明滑动参考与麦克风信号找最相似处即延迟底部说明线性滤波后仍有非线性残余回声由频域RES进一步抑制并引用ADI两级结构。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="529" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">先对齐，再抵消：延迟估计与残余回声处理</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">播放到录音之间隔着缓冲、功放、空气传播和混响；不对齐，自适应滤波器就像拿错尺子量东西。</text>
+<rect x="24" y="76" width="344" height="318" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">声音走过的路径</text>
+<rect x="42" y="146" width="300" height="44" rx="7" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="58" y="174" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">数字缓冲</text>
+<text x="326" y="174" font-size="10.5" fill="#64748b" text-anchor="end">几毫秒到几十毫秒</text>
+<rect x="42" y="204" width="300" height="44" rx="7" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="58" y="232" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">功放与扬声器</text>
+<text x="326" y="232" font-size="10.5" fill="#64748b" text-anchor="end">电声转换</text>
+<rect x="42" y="262" width="300" height="44" rx="7" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="58" y="290" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">空气传播</text>
+<text x="326" y="290" font-size="10.5" fill="#64748b" text-anchor="end">距离 ÷ 声速</text>
+<rect x="42" y="320" width="300" height="44" rx="7" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="58" y="348" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">房间反射</text>
+<text x="326" y="348" font-size="10.5" fill="#64748b" text-anchor="end">混响尾巴</text>
+<text x="42" y="372" font-size="10.5" fill="#64748b" text-anchor="start"> ICP/模拟器件常把滤波器长度与可覆盖的声程对应起来。</text>
+<rect x="392" y="76" width="344" height="318" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">互相关找延迟</text>
+<line x1="410.0" y1="288.0" x2="716.0" y2="288.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="410.0" y1="136.0" x2="410.0" y2="288.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<polyline points="410.0,243.7 415.1,266.5 420.2,262.7 425.3,253.7 430.4,271.7 435.5,251.0 440.6,257.4 445.7,252.2 450.8,253.4 455.9,262.7 461.0,268.0 466.1,253.3 471.2,254.6 476.3,258.6 481.4,257.2 486.5,270.9 491.6,244.8 496.7,272.4 501.8,259.9 506.9,258.5 512.0,264.1 517.1,262.7 522.2,265.5 527.3,268.4 532.4,136.0 537.5,267.7 542.6,265.6 547.7,263.4 552.8,267.1 557.9,259.0 563.0,259.7 568.1,273.9 573.2,244.6 578.3,275.6 583.4,258.1 588.5,260.4 593.6,261.1 598.7,254.1 603.8,272.0 608.9,263.5 614.0,254.8 619.1,255.5 624.2,257.9 629.3,249.0 634.4,278.9 639.5,252.0 644.6,269.2 649.7,268.5 654.8,239.3 659.9,271.9 665.0,267.7 670.1,263.5 675.2,286.6 680.3,244.6 685.4,274.8 690.5,267.0 695.6,246.8 700.7,286.6 705.8,246.6 710.9,247.4 716.0,269.9" fill="none" stroke="#c25014" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="532.4" y1="144.0" x2="532.4" y2="288.0" stroke="#b42318" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="538.4" y="154" font-size="10.5" fill="#b42318" text-anchor="start">峰值 lag=24</text>
+<text x="410" y="312" font-size="10.5" fill="#1e293b" text-anchor="start">把参考信号和麦克风信号相对滑动，最相似处就是延迟。</text>
+<text x="410" y="348" font-size="10.5" fill="#64748b" text-anchor="start">WebRTC 等相关实现强调时钟差异鲁棒性与动态延迟估计。</text>
+<rect x="24" y="418" width="712" height="92" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="42" y="448" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">线性消不掉的部分怎么办？</text>
+<text x="42" y="480" font-size="10.5" fill="#1e293b" text-anchor="start">扬声器非线性、限幅、功放失真与强混响会让回声不再严格是 y(n) 的线性副本；残余回声抑制（RES）在频域按掩蔽阈值进一步压低它。</text>
+<text x="42" y="502" font-size="10.5" fill="#64748b" text-anchor="start">ADI 的实现就是“自适应 FIR + 残余回声抑制”两级结构。</text>
+</svg>

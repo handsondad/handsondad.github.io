@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">AEC信号模型远端参考声学回声近端人声与误差信号图</title>
+<desc id="desc">上方列出远端参考y声学路径h回声r等于h卷积y近端人声s和环境噪声v麦克风d等于r加s加v左侧说明自适应滤波器用y估计回声rhat右侧说明误差e等于d减rhat理想情况下只剩人声和噪声底部引用ADI文档描述远端信号同时送入声学路径和DSP自适应FIR并从麦克风信号中减去预测回声。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="539" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">把声音写成信号：麦克风里混着三样东西</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">AEC 的核心不是“让麦克风听不见”，而是知道回声长什么样，然后把它从混合信号里减掉。</text>
+<rect x="24" y="76" width="712" height="250" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">远端参考 y(n)</text>
+<text x="42" y="146" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">声学路径 h(n)</text>
+<text x="42" y="186" font-size="11" fill="#0f172a" text-anchor="start">回声 r(n) = h(n) ∗ y(n)</text>
+<text x="42" y="226" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">近端人声 s(n)</text>
+<text x="42" y="266" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="700">环境噪声 v(n)</text>
+<text x="42" y="306" font-size="11.5" fill="#b42318" text-anchor="start" font-weight="700">麦克风 d(n) = r(n) + s(n) + v(n)</text>
+<line x1="360.0" y1="132.0" x2="470.0" y2="132.0" stroke="#1d6fa5" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="360.0" y1="176.0" x2="470.0" y2="176.0" stroke="#c25014" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-orange)"/>
+<line x1="360.0" y1="216.0" x2="470.0" y2="216.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<rect x="482" y="116" width="232" height="122" rx="10" fill="#fee9e7" stroke="#b42318" stroke-width="1"/>
+<text x="498" y="146" font-size="11.5" fill="#b42318" text-anchor="start" font-weight="700">麦克风信号 d(n)</text>
+<text x="498" y="180" font-size="10.5" fill="#1e293b" text-anchor="start">回声 + 人声 + 噪声</text>
+<text x="498" y="214" font-size="10.5" fill="#64748b" text-anchor="start">要送出去的是人声，不是回声。</text>
+<rect x="24" y="350" width="344" height="142" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="380" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">自适应滤波器</text>
+<text x="42" y="416" font-size="10.5" fill="#1e293b" text-anchor="start">用参考 y(n) 估计回声：</text>
+<text x="42" y="452" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">r̂(n) = ĥ(n) ∗ y(n)</text>
+<text x="42" y="480" font-size="10.5" fill="#64748b" text-anchor="start">不断调整 ĥ，让 r̂ 逼近真实 r。</text>
+<rect x="392" y="350" width="344" height="142" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="410" y="380" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">相减得到干净信号</text>
+<text x="410" y="416" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">e(n) = d(n) − r̂(n)</text>
+<text x="410" y="452" font-size="10.5" fill="#1e293b" text-anchor="start">理想情况下 e(n) ≈ s(n) + v(n)</text>
+<text x="410" y="480" font-size="10.5" fill="#64748b" text-anchor="start">这一步就是“回声消除”。</text>
+<text x="24" y="520" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">ADI 的 AEC 文档正是这样描述：远端信号并行送入扬声器通路和 DSP 通路，自适应 FIR 建模声学路径，输出再从麦克风信号中减去。</text>
+</svg>
