@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">核磁矩拉莫尔进动与射频共振示意图</title>
+<desc id="desc">左侧画出核磁矩绕主磁场B0作锥形进动并给出ω0等于γB0右侧给出射频场B1垂直B0且频率等于拉莫尔频率时发生共振质子的γ除以2π约42.577MHz每特斯拉1.5T约63.87MHz底部解释频率精确匹配能级差时才会发生取向翻转。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="509" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">拉莫尔进动与射频共振：频率对上，能量才进得去</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">核磁矩在 B₀ 中不是静止指向，而是像陀螺一样绕磁场进动；进动频率由 γB₀ 决定。</text>
+<rect x="24" y="76" width="344" height="318" rx="12" fill="#ffffff" stroke="BORDER"/>
+<line x1="196.0" y1="340.0" x2="196.0" y2="104.0" stroke="#1d6fa5" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<text x="206" y="112" font-size="10.5" fill="#1d6fa5" text-anchor="start">B₀</text>
+<ellipse cx="196" cy="230" rx="86" ry="30" fill="none" stroke="ORANGE" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="196.0" y1="230.0" x2="258.0" y2="176.0" stroke="#b42318" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-orange)"/>
+<circle cx="196" cy="230" r="6" fill="#475569"/>
+<text x="258" y="168" font-size="10.5" fill="#b42318" text-anchor="start">μ</text>
+<text x="42" y="366" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">进动角频率 ω₀ = γB₀</text>
+<rect x="392" y="76" width="344" height="318" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">共振条件</text>
+<text x="410" y="146" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">射频场 B₁ ⟂ B₀，且频率 νRF = ν₀</text>
+<text x="410" y="184" font-size="11" fill="#1e293b" text-anchor="start">ν₀ = (γ/2π)B₀</text>
+<text x="410" y="222" font-size="10.5" fill="#1e293b" text-anchor="start">质子 γ/2π ≈ 42.577 MHz/T</text>
+<text x="410" y="260" font-size="10.5" fill="#18794e" text-anchor="start">1.5 T → 约 63.87 MHz</text>
+<text x="410" y="308" font-size="10.5" fill="#1e293b" text-anchor="start">90° 脉冲：把纵向磁化扳到横向平面。</text>
+<text x="410" y="344" font-size="10.5" fill="#64748b" text-anchor="start">180° 脉冲：把磁化翻转到反向。</text>
+<rect x="24" y="418" width="712" height="70" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="448" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">为什么叫“共振”？</text>
+<text x="42" y="476" font-size="10.5" fill="#1e293b" text-anchor="start">射频频率差一点，能量对不上能级差，核就几乎不吸收；频率精确匹配时，才会发生可观的取向翻转。</text>
+</svg>

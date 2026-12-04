@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="550" viewBox="0 0 760 550" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">MRI梯度磁场空间编码与组织对比示意图</title>
+<desc id="desc">左侧列出Gz选层Gy相位编码Gx频率编码说明每个体素有独特频率加相位采集到k空间数据右侧说明信号与质子密度及T1T2加权有关脂肪水脑脊液弛豫不同改变TE和TR可突出不同对比并引用NIBIB说明底部给出1952年Bloch与Purcell以及2003年Lauterbur与Mansfield的诺贝尔奖脉络。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="549" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">从 NMR 到 MRI：给磁场加上梯度，频率就带上了位置</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">主磁场决定共振频率；梯度磁场让不同位置的核略有不同频率与相位，于是信号可以被定位。</text>
+<rect x="24" y="76" width="344" height="318" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">三层梯度</text>
+<text x="42" y="150" font-size="10.5" fill="#1e293b" text-anchor="start">Gz：选层——只激发某一薄层</text>
+<text x="42" y="194" font-size="10.5" fill="#1e293b" text-anchor="start">Gy：相位编码——给行贴标签</text>
+<text x="42" y="238" font-size="10.5" fill="#1e293b" text-anchor="start">Gx：频率编码——给列贴标签</text>
+<line x1="42.0" y1="284.0" x2="330.0" y2="284.0" stroke="#1d6fa5" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="42" y="320" font-size="10.5" fill="#18794e" text-anchor="start">同一层里，每个小体素都有独特频率+相位。</text>
+<text x="42" y="356" font-size="10.5" fill="#64748b" text-anchor="start">采集到的是 k 空间数据，不是直接照片。</text>
+<rect x="392" y="76" width="344" height="318" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">组织对比从哪来</text>
+<text x="410" y="150" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">信号 ∝ 质子密度 × T₁/T₂ 加权</text>
+<text x="410" y="194" font-size="10.5" fill="#1e293b" text-anchor="start">脂肪、水、脑脊液的 T₁/T₂ 不同；</text>
+<text x="410" y="230" font-size="10.5" fill="#1e293b" text-anchor="start">同一种组织病变后弛豫也会变。</text>
+<text x="410" y="274" font-size="10.5" fill="#18794e" text-anchor="start">改变 TE / TR，可以突出 T₂ 或 T₁ 差异。</text>
+<text x="410" y="314" font-size="10.5" fill="#64748b" text-anchor="start">NIBIB 指出：质子重新对齐时间</text>
+<text x="410" y="340" font-size="10.5" fill="#64748b" text-anchor="start">与释放能量随环境变化，医生据此区分组织。</text>
+<rect x="24" y="418" width="712" height="116" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="448" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">历史脉络</text>
+<text x="42" y="476" font-size="10.5" fill="#1e293b" text-anchor="start">Bloch 与 Purcell 因核磁精密测量获 1952 年物理学奖；</text>
+<text x="42" y="500" font-size="10.5" fill="#1e293b" text-anchor="start">Lauterbur 引入梯度得到二维图像，Mansfield 发展梯度分析与快速成像，两人获 2003 年医学奖。</text>
+<text x="42" y="524" font-size="10.5" fill="#64748b" text-anchor="start">MRI 的“核”主要指体内水中的氢核；临床常去掉“核”字只说磁共振。</text>
+</svg>

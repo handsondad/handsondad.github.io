@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="518" viewBox="0 0 760 518" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">核磁共振从自旋到谱图与图像的全景图</title>
+<desc id="desc">五个阶段依次是自旋产生磁矩在外磁场中进动射频频率对齐引发共振弛豫给出T1和T2最后读出FID并形成谱图或图像中间说明射频脉冲把核磁矩队伍推歪归队时发出信号底部两卡分别对应NMR谱看化学位移与耦合以及MRI看质子密度T1T2并用梯度编码位置。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="517" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">核磁共振：把原子核当成一枚枚会进动的小陀螺</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">自旋给出磁矩，磁场让能级劈裂；射频只在共振频率上有效，弛豫把信号送回线圈。</text>
+<rect x="24" y="76" width="128" height="84" rx="9" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="88.0" y="102" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">① 自旋</text>
+<text x="88.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">某些原子核有磁矩</text>
+<rect x="170" y="76" width="128" height="84" rx="9" fill="#e7f6ee" stroke="#18794e"/>
+<text x="234.0" y="102" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">② 进动</text>
+<text x="234.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">ω₀ = γB₀</text>
+<rect x="316" y="76" width="128" height="84" rx="9" fill="#f3e8ff" stroke="#6d28d9"/>
+<text x="380.0" y="102" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">③ 共振</text>
+<text x="380.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">射频频率对齐</text>
+<rect x="462" y="76" width="128" height="84" rx="9" fill="#fef1e8" stroke="#c25014"/>
+<text x="526.0" y="102" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">④ 弛豫</text>
+<text x="526.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">T₁ 与 T₂</text>
+<rect x="608" y="76" width="128" height="84" rx="9" fill="#fee9e7" stroke="#b42318"/>
+<text x="672.0" y="102" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">⑤ 读出</text>
+<text x="672.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">FID → 谱图 / 图像</text>
+<line x1="152.0" y1="118.0" x2="170.0" y2="118.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="298.0" y1="118.0" x2="316.0" y2="118.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="444.0" y1="118.0" x2="462.0" y2="118.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="590.0" y1="118.0" x2="608.0" y2="118.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<rect x="24" y="190" width="712" height="130" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="220" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">一句话理解</text>
+<text x="42" y="256" font-size="10.5" fill="#1e293b" text-anchor="start">外磁场把本来随机的核磁矩排成队；射频脉冲把队伍推歪；队伍归队时发出微弱射频信号。</text>
+<text x="42" y="292" font-size="10.5" fill="#64748b" text-anchor="start">不同化学环境改变共振频率，组织环境改变弛豫时间——于是既能做谱，也能成像。</text>
+<rect x="24" y="348" width="344" height="122" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="362" width="316" height="30" rx="7" fill="#eaf4fb"/>
+<text x="196.0" y="383" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">核磁共振谱（NMR）</text>
+<text x="44" y="414" font-size="10.5" fill="#1e293b" text-anchor="start">看化学位移 δ 与耦合常数 J</text>
+<text x="44" y="441" font-size="10.5" fill="#1e293b" text-anchor="start">回答“这是什么分子、结构如何”</text>
+<text x="44" y="468" font-size="10.5" fill="#1e293b" text-anchor="start">样品放进均匀强磁场</text>
+<rect x="392" y="348" width="344" height="122" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="406" y="362" width="316" height="30" rx="7" fill="#e7f6ee"/>
+<text x="564.0" y="383" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">磁共振成像（MRI）</text>
+<text x="412" y="414" font-size="10.5" fill="#1e293b" text-anchor="start">看质子密度、T₁ 与 T₂ 差异</text>
+<text x="412" y="441" font-size="10.5" fill="#1e293b" text-anchor="start">回答“身体哪里不一样”</text>
+<text x="412" y="468" font-size="10.5" fill="#1e293b" text-anchor="start">叠加梯度磁场做空间编码</text>
+<text x="24" y="498" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">同一个物理：拉莫尔进动 + 共振激发 + 弛豫读出。</text>
+</svg>

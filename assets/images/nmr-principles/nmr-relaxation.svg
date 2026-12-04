@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="606" viewBox="0 0 760 606" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">NMR弛豫T1T2曲线与FID傅里叶变换示意图</title>
+<desc id="desc">上图画归一化磁化随时间变化蓝色T1纵向恢复曲线按1减指数上升橙色T2横向衰减曲线按指数下降左下给出Mz等于M0乘1减e的负t除以T1右下给出Mxy等于M0乘e的负t除以T2底部说明FID是衰减振荡经傅里叶变换拆成频率域谱峰多次扫描平均提高信噪比。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="605" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">脉冲之后：T₁ 恢复、T₂ 消失，FID 被傅里叶变换成谱</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">90° 脉冲后，横向磁化一边进动一边衰减；线圈收到的时间域信号叫自由感应衰减。</text>
+<rect x="70" y="90" width="630" height="240" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<line x1="70.0" y1="150.0" x2="700.0" y2="150.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="70.0" y1="210.0" x2="700.0" y2="210.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="70.0" y1="270.0" x2="700.0" y2="270.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="70.0" y1="330.0" x2="700.0" y2="330.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="76" y="106" font-size="10.5" fill="#64748b" text-anchor="start">归一化磁化</text>
+<polyline points="70.0,330.0 76.3,324.1 82.6,318.3 88.9,312.7 95.2,307.2 101.5,301.8 107.8,296.6 114.1,291.5 120.4,286.5 126.7,281.6 133.0,276.9 139.3,272.3 145.6,267.8 151.9,263.4 158.2,259.1 164.5,254.9 170.8,250.9 177.1,246.9 183.4,243.0 189.7,239.3 196.0,235.6 202.3,232.0 208.6,228.5 214.9,225.0 221.2,221.7 227.5,218.5 233.8,215.3 240.1,212.2 246.4,209.2 252.7,206.2 259.0,203.4 265.3,200.6 271.6,197.8 277.9,195.2 284.2,192.6 290.5,190.0 296.8,187.6 303.1,185.2 309.4,182.8 315.7,180.5 322.0,178.3 328.3,176.1 334.6,174.0 340.9,171.9 347.2,169.9 353.5,167.9 359.8,166.0 366.1,164.1 372.4,162.3 378.7,160.5 385.0,158.8 391.3,157.1 397.6,155.4 403.9,153.8 410.2,152.2 416.5,150.7 422.8,149.2 429.1,147.7 435.4,146.3 441.7,144.9 448.0,143.6 454.3,142.2 460.6,140.9 466.9,139.7 473.2,138.5 479.5,137.3 485.8,136.1 492.1,135.0 498.4,133.8 504.7,132.8 511.0,131.7 517.3,130.7 523.6,129.7 529.9,128.7 536.2,127.7 542.5,126.8 548.8,125.9 555.1,125.0 561.4,124.1 567.7,123.3 574.0,122.5 580.3,121.7 586.6,120.9 592.9,120.1 599.2,119.4 605.5,118.7 611.8,118.0 618.1,117.3 624.4,116.6 630.7,115.9 637.0,115.3 643.3,114.7 649.6,114.1 655.9,113.5 662.2,112.9 668.5,112.3 674.8,111.8 681.1,111.2 687.4,110.7 693.7,110.2 700.0,109.7" fill="none" stroke="#1d6fa5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="70.0,90.0 76.3,126.8 82.6,158.0 88.9,184.4 95.2,206.8 101.5,225.7 107.8,241.7 114.1,255.3 120.4,266.7 126.7,276.4 133.0,284.7 139.3,291.6 145.6,297.5 151.9,302.5 158.2,306.7 164.5,310.3 170.8,313.3 177.1,315.9 183.4,318.1 189.7,319.9 196.0,321.4 202.3,322.8 208.6,323.9 214.9,324.8 221.2,325.6 227.5,326.3 233.8,326.9 240.1,327.3 246.4,327.7 252.7,328.1 259.0,328.4 265.3,328.6 271.6,328.8 277.9,329.0 284.2,329.2 290.5,329.3 296.8,329.4 303.1,329.5 309.4,329.6 315.7,329.6 322.0,329.7 328.3,329.7 334.6,329.8 340.9,329.8 347.2,329.8 353.5,329.9 359.8,329.9 366.1,329.9 372.4,329.9 378.7,329.9 385.0,329.9 391.3,330.0 397.6,330.0 403.9,330.0 410.2,330.0 416.5,330.0 422.8,330.0 429.1,330.0 435.4,330.0 441.7,330.0 448.0,330.0 454.3,330.0 460.6,330.0 466.9,330.0 473.2,330.0 479.5,330.0 485.8,330.0 492.1,330.0 498.4,330.0 504.7,330.0 511.0,330.0 517.3,330.0 523.6,330.0 529.9,330.0 536.2,330.0 542.5,330.0 548.8,330.0 555.1,330.0 561.4,330.0 567.7,330.0 574.0,330.0 580.3,330.0 586.6,330.0 592.9,330.0 599.2,330.0 605.5,330.0 611.8,330.0 618.1,330.0 624.4,330.0 630.7,330.0 637.0,330.0 643.3,330.0 649.6,330.0 655.9,330.0 662.2,330.0 668.5,330.0 674.8,330.0 681.1,330.0 687.4,330.0 693.7,330.0 700.0,330.0" fill="none" stroke="#c25014" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="692" y="124" font-size="10.5" fill="#1d6fa5" text-anchor="end">T₁ 纵向恢复</text>
+<text x="692" y="150" font-size="10.5" fill="#c25014" text-anchor="end">T₂ 横向衰减</text>
+<text x="700" y="348" font-size="10.5" fill="#64748b" text-anchor="end">时间 t</text>
+<rect x="24" y="358" width="344" height="142" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="388" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">T₁：自旋—晶格弛豫</text>
+<text x="42" y="424" font-size="10.5" fill="#1e293b" text-anchor="start">纵向磁化回到平衡：</text>
+<text x="42" y="458" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">Mz = M₀(1 − e^(−t/T₁))</text>
+<text x="42" y="486" font-size="10.5" fill="#64748b" text-anchor="start">能量交给周围环境，越快 T₁ 越短。</text>
+<rect x="392" y="358" width="344" height="142" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="410" y="388" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">T₂：自旋—自旋弛豫</text>
+<text x="410" y="424" font-size="10.5" fill="#1e293b" text-anchor="start">横向相干性消失：</text>
+<text x="410" y="458" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">Mxy = M₀e^(−t/T₂)</text>
+<text x="410" y="486" font-size="10.5" fill="#64748b" text-anchor="start">T₂ 总是短于或等于 T₁。</text>
+<rect x="24" y="520" width="712" height="66" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="548" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">时间域 → 频率域</text>
+<text x="42" y="576" font-size="10.5" fill="#1e293b" text-anchor="start">FID 是一段衰减振荡；傅里叶变换把它拆成不同频率的峰，多次扫描平均还能提高信噪比。</text>
+</svg>

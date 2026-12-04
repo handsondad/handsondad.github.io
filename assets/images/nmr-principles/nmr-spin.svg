@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">核自旋能级劈裂与布居差示意图</title>
+<desc id="desc">左侧画出有自旋的核具有磁矩并给出μ等于γI说明1H13C19F常用而12C16O不产生信号右侧画出外磁场B0下顺场低能态与逆场高能态能级差为hν0在1.5T下质子约63.87MHz底部说明室温布居差只有百万分之几但巨大核数仍能产生可测信号。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="509" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">第一步：不是所有原子核都能被“核磁”到</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">只有自旋量子数 I ≠ 0 的核才有磁矩；hydrogen-1 的 I = 1/2，是 NMR 与 MRI 最常用的核。</text>
+<rect x="24" y="76" width="344" height="318" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">自旋与磁矩</text>
+<circle cx="196" cy="190" r="44" fill="#eaf4fb" stroke="#1d6fa5"/>
+<path d="M196 146 Q246 190 196 234 Q146 190 196 146" fill="none" stroke="#1d6fa5" stroke-width="2"/>
+<line x1="196.0" y1="146.0" x2="196.0" y2="234.0" stroke="#475569" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="196" y="270" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="700">μ = γ I</text>
+<text x="42" y="320" font-size="10.5" fill="#1e293b" text-anchor="start">I ≠ 0 → 有磁矩；I = 0 → 通常没有 NMR 信号。</text>
+<text x="42" y="356" font-size="10.5" fill="#64748b" text-anchor="start">¹H、¹³C、¹⁹F 常用；¹²C、¹⁶O 不产生信号。</text>
+<rect x="392" y="76" width="344" height="318" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">放进 B₀ 后能级劈裂</text>
+<line x1="430.0" y1="150.0" x2="700.0" y2="150.0" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="430.0" y1="250.0" x2="700.0" y2="250.0" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+<text x="436" y="140" font-size="10.5" fill="#b42318" text-anchor="start">高能态：磁矩逆着 B₀</text>
+<text x="436" y="240" font-size="10.5" fill="#18794e" text-anchor="start">低能态：磁矩顺着 B₀</text>
+<line x1="560.0" y1="158.0" x2="560.0" y2="242.0" stroke="#c25014" stroke-width="2" stroke-linecap="round" marker-end="url(#arr-orange)"/>
+<text x="574" y="206" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">ΔE = hν₀</text>
+<text x="410" y="294" font-size="10.5" fill="#1e293b" text-anchor="start">在 1.5 T 下，质子共振频率约 63.87 MHz。</text>
+<text x="410" y="330" font-size="10.5" fill="#1e293b" text-anchor="start">室温下两能级人数差只有百万分之几，</text>
+<text x="410" y="366" font-size="10.5" fill="#18794e" text-anchor="start">信号微弱，却能被高灵敏线圈测到。</text>
+<rect x="24" y="418" width="712" height="70" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="448" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">为什么能测到？</text>
+<text x="42" y="476" font-size="10.5" fill="#1e293b" text-anchor="start">单个核的能级差极小，但一毫升水里约有 10²² 个氢核；哪怕只有百万分之几的净偏向，合起来也足够产生可测信号。</text>
+</svg>
