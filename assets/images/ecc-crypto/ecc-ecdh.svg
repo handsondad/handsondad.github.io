@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">ECDH椭圆曲线密钥交换流程示意图</title>
+<desc id="desc">Alice私钥a等于5公钥A等于5G发给BobBob私钥b等于8公钥B等于8G发给Alice双方分别用aB和bA算出同一个共享点40G玩具曲线阶19所以等于2G横坐标13纵坐标7底部说明窃听者只看到G和双方公钥要得到共享点需解椭圆曲线离散对数并强调玩具曲线不可用于真实安全。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="513" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">ECDH：公开信道上交换公钥，私下得到同一个秘密</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">双方各自选一个私钥，把公钥发给对方；标量乘的可交换性让两边算出同一个点。</text>
+<rect x="24" y="82" width="194" height="96" rx="9" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="121.0" y="108" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">Alice</text>
+<text x="121.0" y="131" font-size="10.5" fill="#1e293b" text-anchor="middle">私钥 a = 5（玩具）</text>
+<text x="121" y="208" font-size="10.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">公钥 A = 5G = (5, 1)</text>
+<rect x="542" y="82" width="194" height="96" rx="9" fill="#fef1e8" stroke="#c25014"/>
+<text x="639.0" y="108" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">Bob</text>
+<text x="639.0" y="131" font-size="10.5" fill="#1e293b" text-anchor="middle">私钥 b = 8（玩具）</text>
+<text x="639" y="208" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">公钥 B = 8G = (16, 4)</text>
+<line x1="218.0" y1="130.0" x2="542.0" y2="130.0" stroke="#1d6fa5" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<text x="380" y="120" font-size="10.5" fill="#1d6fa5" text-anchor="middle">公开发送 A</text>
+<line x1="542.0" y1="162.0" x2="218.0" y2="162.0" stroke="#c25014" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-orange)"/>
+<text x="380" y="184" font-size="10.5" fill="#c25014" text-anchor="middle">公开发送 B</text>
+<rect x="218" y="236" width="324" height="126" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="380" y="266" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">双方各自算共享点</text>
+<text x="380" y="300" font-size="10.5" fill="#1e293b" text-anchor="middle">Alice: aB = 5 × (8G) = 40G</text>
+<text x="380" y="330" font-size="10.5" fill="#1e293b" text-anchor="middle">Bob:  bA = 8 × (5G) = 40G</text>
+<text x="380" y="354" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">40 mod 19 = 2，所以 S = 2G = (13, 7)</text>
+<rect x="24" y="388" width="712" height="76" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="418" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">窃听者看到什么？</text>
+<text x="42" y="450" font-size="10.5" fill="#1e293b" text-anchor="start">只看到 G、A、B；要得到 S，必须知道 a 或 b，也就是解 ECDLP。真实协议还会把共享点送进 KDF，并结合双方公钥与身份信息。</text>
+<text x="24" y="494" font-size="10.5" fill="#b42318" text-anchor="start" font-weight="700">玩具曲线只有 19 个元素，绝不能用于真实安全；这里只演示“为什么两边算得一样”。</text>
+</svg>

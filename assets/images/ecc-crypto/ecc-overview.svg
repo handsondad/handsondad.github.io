@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">椭圆曲线加密从曲线到公钥锁的全景图</title>
+<desc id="desc">流程从实数曲线的连线翻折直觉到有限域点集再到点构成群最后形成标量乘kG并得到公钥Q等于kG中间强调单向陷门给定k和G算Q很快反过来给定G和Q反推k在经典计算下不可行底部列出ECDH密钥交换ECDSA数字签名以及TLS与证书三类应用。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="499" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">椭圆曲线加密：把一条曲线变成一把公钥锁</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">真正管用的不是曲线长什么样，而是有限域上的点能构成群，并且标量乘正着算快、反着猜难。</text>
+<rect x="24" y="76" width="146" height="84" rx="9" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="97.0" y="102" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">实数曲线</text>
+<text x="97.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">几何直觉：连线与翻折</text>
+<rect x="194" y="76" width="146" height="84" rx="9" fill="#e7f6ee" stroke="#18794e"/>
+<text x="267.0" y="102" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">有限域点集</text>
+<text x="267.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">把连续曲线离散成有限个点</text>
+<rect x="364" y="76" width="146" height="84" rx="9" fill="#f3e8ff" stroke="#6d28d9"/>
+<text x="437.0" y="102" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">点构成群</text>
+<text x="437.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">点加可结合，有零元与逆元</text>
+<rect x="534" y="76" width="146" height="84" rx="9" fill="#fef1e8" stroke="#c25014"/>
+<text x="607.0" y="102" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">标量乘 kG</text>
+<text x="607.0" y="125" font-size="10.5" fill="#1e293b" text-anchor="middle">私钥 k，公钥 Q = kG</text>
+<line x1="170.0" y1="118.0" x2="194.0" y2="118.0" stroke="#475569" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="340.0" y1="118.0" x2="364.0" y2="118.0" stroke="#475569" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="510.0" y1="118.0" x2="534.0" y2="118.0" stroke="#475569" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<rect x="24" y="194" width="712" height="106" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="224" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">单向陷门</text>
+<text x="42" y="256" font-size="10.5" fill="#1e293b" text-anchor="start">给定 k 和 G，算 Q = kG 很快；给定 G 和 Q，反推 k 在经典计算下不可行。</text>
+<text x="42" y="284" font-size="10.5" fill="#64748b" text-anchor="start">这就是椭圆曲线离散对数问题（ECDLP）。</text>
+<rect x="24" y="326" width="224" height="120" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="340" width="196" height="30" rx="7" fill="#eaf4fb"/>
+<text x="136.0" y="361" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">ECDH 密钥交换</text>
+<text x="44" y="392" font-size="10.5" fill="#1e293b" text-anchor="start">双方各出一把私钥，得到同一会话密钥</text>
+<text x="44" y="419" font-size="10.5" fill="#1e293b" text-anchor="start">底层都是 kG 与点加</text>
+<rect x="268" y="326" width="224" height="120" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="282" y="340" width="196" height="30" rx="7" fill="#e7f6ee"/>
+<text x="380.0" y="361" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">ECDSA 数字签名</text>
+<text x="288" y="392" font-size="10.5" fill="#1e293b" text-anchor="start">私钥签名，公钥验签，证明身份与完整性</text>
+<text x="288" y="419" font-size="10.5" fill="#1e293b" text-anchor="start">底层都是 kG 与点加</text>
+<rect x="512" y="326" width="224" height="120" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="526" y="340" width="196" height="30" rx="7" fill="#f3e8ff"/>
+<text x="624.0" y="361" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">TLS 与证书</text>
+<text x="532" y="392" font-size="10.5" fill="#1e293b" text-anchor="start">ECDHE 前向安全，ECDSA/EdDSA 做认证</text>
+<text x="532" y="419" font-size="10.5" fill="#1e293b" text-anchor="start">底层都是 kG 与点加</text>
+<text x="24" y="476" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">和上一篇相连：这里不再追椭圆积分的历史，只看这块“群结构”怎样变成今天的密码锁。</text>
+</svg>

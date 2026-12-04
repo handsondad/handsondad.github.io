@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">椭圆曲线标量乘与离散对数单向陷门图</title>
+<desc id="desc">左侧用玩具曲线展示k等于13的二进制分解先一路倍点得到G2G4G8G再挑出8G加4G加G得到13G等于9逗号1右侧对比真实256位标量的朴素相加与倍点相加成本并说明反向Pollard rho约2的128次方经典不可行底部强调公钥密码建立在标量乘正向容易反向困难的落差上。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="499" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">标量乘 kG：正向最多几百步，反向却像大海捞针</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">把 k 写成二进制，用倍点和点加组合；真实 256 位标量只需约 256 次倍点与少量点加。</text>
+<rect x="24" y="76" width="428" height="306" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">玩具例子：k = 13 = 8 + 4 + 1</text>
+<rect x="14" y="146" width="76" height="72" rx="9" fill="#ffffff" stroke="#1d6fa5"/>
+<text x="52.0" y="172" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">1G</text>
+<text x="52.0" y="195" font-size="10.5" fill="#1e293b" text-anchor="middle">(3, 1)</text>
+<rect x="108" y="146" width="76" height="72" rx="9" fill="#ffffff" stroke="#1d6fa5"/>
+<text x="146.0" y="172" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">2G</text>
+<text x="146.0" y="195" font-size="10.5" fill="#1e293b" text-anchor="middle">(13, 7)</text>
+<rect x="202" y="146" width="76" height="72" rx="9" fill="#ffffff" stroke="#1d6fa5"/>
+<text x="240.0" y="172" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">4G</text>
+<text x="240.0" y="195" font-size="10.5" fill="#1e293b" text-anchor="middle">(10, 11)</text>
+<rect x="296" y="146" width="76" height="72" rx="9" fill="#ffffff" stroke="#1d6fa5"/>
+<text x="334.0" y="172" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">8G</text>
+<text x="334.0" y="195" font-size="10.5" fill="#1e293b" text-anchor="middle">(16, 4)</text>
+<rect x="350" y="146" width="76" height="72" rx="9" fill="#ffffff" stroke="#1d6fa5"/>
+<text x="388.0" y="172" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">13G</text>
+<text x="388.0" y="195" font-size="10.5" fill="#1e293b" text-anchor="middle">(9, 1)</text>
+<line x1="114.0" y1="182.0" x2="144.0" y2="182.0" stroke="#475569" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="208.0" y1="182.0" x2="238.0" y2="182.0" stroke="#475569" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="302.0" y1="182.0" x2="332.0" y2="182.0" stroke="#475569" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<text x="42" y="260" font-size="10.5" fill="#1e293b" text-anchor="start">先一路倍点：G → 2G → 4G → 8G</text>
+<text x="42" y="292" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">再按二进制位挑出：13G = 8G + 4G + G</text>
+<text x="42" y="334" font-size="10.5" fill="#64748b" text-anchor="start">结果：13G = (9, 1)。</text>
+<rect x="476" y="76" width="260" height="306" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="494" y="106" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">真实规模：256 位标量</text>
+<text x="494" y="142" font-size="10.5" fill="#1e293b" text-anchor="start">朴素相加：最多 2²⁵⁶ 次</text>
+<text x="494" y="180" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">倍点—相加：约 256 次倍点</text>
+<text x="494" y="218" font-size="10.5" fill="#1e293b" text-anchor="start">反向求解：Pollard rho 约 2¹²⁸ 次</text>
+<text x="494" y="258" font-size="10.5" fill="#64748b" text-anchor="start">经典算法下没有可行捷径；</text>
+<text x="494" y="286" font-size="10.5" fill="#64748b" text-anchor="start">不是绝对不可逆，而是成本不可承受。</text>
+<text x="494" y="330" font-size="10.5" fill="#b42318" text-anchor="start">量子计算机另说：Shor 算法可破。</text>
+<rect x="24" y="406" width="712" height="72" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="436" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">单向陷门</text>
+<text x="42" y="466" font-size="10.5" fill="#1e293b" text-anchor="start">正着把整数 k 变成点 kG 很容易；反着从点 kG 猜回整数 k 很难。公钥密码就建在这个落差上。</text>
+</svg>

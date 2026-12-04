@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="528" viewBox="0 0 760 528" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">ECDSA数字签名与验签流程及随机数风险图</title>
+<desc id="desc">左侧六步是签名先算消息摘要z选一次性随机数k计算kG取横坐标得到r再用k的模逆元与私钥d算出s输出签名r逗号s右侧六步是验签检查范围算z和w再算u1和u2与点X等于u1G加u2Q最后比较横坐标是否等于r底部红色警告同一私钥复用k会泄露私钥并说明Ed25519采用确定性nonce降低误用风险。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="527" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">ECDSA：私钥签名，公钥验签</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">签名把“消息摘要”和“私钥”绑成一个二元组；验证只用公钥就能检查它是否对得上。</text>
+<rect x="24" y="76" width="344" height="318" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">签名：用私钥 d</text>
+<text x="42" y="144" font-size="10.5" fill="#1e293b" text-anchor="start">① 算消息摘要 z = H(M)</text>
+<text x="42" y="182" font-size="10.5" fill="#1e293b" text-anchor="start">② 选一次性随机整数 k</text>
+<text x="42" y="220" font-size="10.5" fill="#1e293b" text-anchor="start">③ kG = (x₁, y₁)</text>
+<text x="42" y="258" font-size="10.5" fill="#1e293b" text-anchor="start">④ r = x₁ mod n</text>
+<text x="42" y="296" font-size="10.5" fill="#1e293b" text-anchor="start">⑤ s = k⁻¹(z + r·d) mod n</text>
+<text x="42" y="334" font-size="10.5" fill="#1e293b" text-anchor="start">⑥ 输出签名 (r, s)</text>
+<rect x="392" y="76" width="344" height="318" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">验签：用公钥 Q = dG</text>
+<text x="410" y="144" font-size="10.5" fill="#1e293b" text-anchor="start">① 检查 r、s 是否在 [1, n−1]</text>
+<text x="410" y="182" font-size="10.5" fill="#1e293b" text-anchor="start">② 算消息摘要 z = H(M)</text>
+<text x="410" y="220" font-size="10.5" fill="#1e293b" text-anchor="start">③ w = s⁻¹ mod n</text>
+<text x="410" y="258" font-size="10.5" fill="#1e293b" text-anchor="start">④ u₁ = z·w，u₂ = r·w</text>
+<text x="410" y="296" font-size="10.5" fill="#1e293b" text-anchor="start">⑤ X = u₁G + u₂Q</text>
+<text x="410" y="334" font-size="10.5" fill="#1e293b" text-anchor="start">⑥ v = x(X) mod n，若 v = r 则通过</text>
+<rect x="24" y="418" width="712" height="88" rx="10" fill="#fee9e7" stroke="#b42318" stroke-width="1"/>
+<text x="42" y="448" font-size="11.5" fill="#b42318" text-anchor="start" font-weight="700">最容易翻车的地方：随机数 k</text>
+<text x="42" y="480" font-size="10.5" fill="#1e293b" text-anchor="start">同一私钥两次复用 k，攻击者可由两条签名直接解出私钥；实现必须使用密码学安全随机或确定性 k，并做常量时间执行。</text>
+<text x="42" y="500" font-size="10.5" fill="#64748b" text-anchor="start">Ed25519 走另一条路线：扭曲 Edwards 曲线 + 确定性 nonce，签名更快也更不易误用。</text>
+</svg>
