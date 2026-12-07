@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="552" viewBox="0 0 760 552" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">曳引电梯八大系统与井道剖面全景示意图</title>
+<desc id="desc">左侧为井道剖面示意自上而下画出曳引轮和抱闸轿厢对重与缓冲器并用文字注明导轨与限速器绳的作用右侧用八个卡片列出曳引导向轿厢门重量平衡电力拖动控制与安全保护系统底部强调电机只需克服轿厢侧与对重侧的差而非从零提起整台轿厢。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="551" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">电梯不是一根绳子硬拽轿厢：它是配平、摩擦与冗余保护的合力</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">一台常见曳引电梯由八大系统组成；曳引机只负责打破平衡，真正兜底的是一整套机械安全链。</text>
+<rect x="24" y="76" width="318" height="432" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="102" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">井道剖面（示意，不按比例）</text>
+<line x1="44.0" y1="150.0" x2="130.0" y2="150.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="52" y="142" font-size="10.5" fill="#64748b" text-anchor="start">4F</text>
+<line x1="44.0" y1="222.0" x2="130.0" y2="222.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="52" y="214" font-size="10.5" fill="#64748b" text-anchor="start">3F</text>
+<line x1="44.0" y1="294.0" x2="130.0" y2="294.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="52" y="286" font-size="10.5" fill="#64748b" text-anchor="start">2F</text>
+<line x1="44.0" y1="366.0" x2="130.0" y2="366.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="52" y="358" font-size="10.5" fill="#64748b" text-anchor="start">1F</text>
+<line x1="140.0" y1="118.0" x2="140.0" y2="400.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="232.0" y1="118.0" x2="232.0" y2="400.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<circle cx="186" cy="132" r="24" fill="#ffffff" stroke="#c25014" stroke-width="2"/>
+<circle cx="186" cy="132" r="3" fill="#c25014"/>
+<text x="186" y="172" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700" class="halo">曳引轮 + 抱闸</text>
+<path d="M162 132 L162 250 M210 132 L210 190" fill="none" stroke="#475569" stroke-width="2"/>
+<rect x="146" y="250" width="80" height="72" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="186" y="280" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">轿厢</text>
+<text x="186" y="304" font-size="10.5" fill="#1e293b" text-anchor="middle">载客 1000 kg</text>
+<rect x="204" y="190" width="30" height="78" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="219" y="232" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">对重</text>
+<rect x="146" y="370" width="80" height="22" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="1"/>
+<text x="186" y="385" font-size="10.5" fill="#475569" text-anchor="middle">缓冲器</text>
+<text x="40" y="410" font-size="10.5" fill="#64748b" text-anchor="start">导轨约束轿厢只做上下运动</text>
+<text x="40" y="434" font-size="10.5" fill="#b42318" text-anchor="start">限速器绳与轿厢相连，超速时拉安全钳</text>
+<rect x="362" y="76" width="178" height="96" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="374" y="88" width="154" height="28" rx="7" fill="#eaf4fb"/>
+<text x="451.0" y="107" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">曳引系统</text>
+<text x="380" y="134" font-size="10.5" fill="#1e293b" text-anchor="start">曳引机、钢丝绳、曳引轮</text>
+<rect x="552" y="76" width="178" height="96" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="564" y="88" width="154" height="28" rx="7" fill="#f1f5f9"/>
+<text x="641.0" y="107" font-size="11.5" fill="#475569" text-anchor="middle" font-weight="700">导向系统</text>
+<text x="570" y="134" font-size="10.5" fill="#1e293b" text-anchor="start">导轨与导靴，限制摆动</text>
+<rect x="362" y="184" width="178" height="96" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="374" y="196" width="154" height="28" rx="7" fill="#f3e8ff"/>
+<text x="451.0" y="215" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">轿厢系统</text>
+<text x="380" y="242" font-size="10.5" fill="#1e293b" text-anchor="start">轿架、轿壁与称重装置</text>
+<rect x="552" y="184" width="178" height="96" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="564" y="196" width="154" height="28" rx="7" fill="#e7f6ee"/>
+<text x="641.0" y="215" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">门系统</text>
+<text x="570" y="242" font-size="10.5" fill="#1e293b" text-anchor="start">轿门、层门、门锁与光幕</text>
+<rect x="362" y="292" width="178" height="96" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="374" y="304" width="154" height="28" rx="7" fill="#fef1e8"/>
+<text x="451.0" y="323" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">重量平衡</text>
+<text x="380" y="350" font-size="10.5" fill="#1e293b" text-anchor="start">对重与补偿链</text>
+<rect x="552" y="292" width="178" height="96" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="564" y="304" width="154" height="28" rx="7" fill="#eaf4fb"/>
+<text x="641.0" y="323" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">电力拖动</text>
+<text x="570" y="350" font-size="10.5" fill="#1e293b" text-anchor="start">变频器、电机、抱闸</text>
+<rect x="362" y="400" width="178" height="96" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="374" y="412" width="154" height="28" rx="7" fill="#f3e8ff"/>
+<text x="451.0" y="431" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">控制系统</text>
+<text x="380" y="458" font-size="10.5" fill="#1e293b" text-anchor="start">呼梯、平层、群控调度</text>
+<rect x="552" y="400" width="178" height="96" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="564" y="412" width="154" height="28" rx="7" fill="#fee9e7"/>
+<text x="641.0" y="431" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">安全保护</text>
+<text x="570" y="458" font-size="10.5" fill="#1e293b" text-anchor="start">限速器、安全钳、缓冲器</text>
+<text x="24" y="526" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">关键直觉：电机克服的是“轿厢侧与对重侧的差”，不是把整台轿厢连同乘客从零提起。</text>
+</svg>

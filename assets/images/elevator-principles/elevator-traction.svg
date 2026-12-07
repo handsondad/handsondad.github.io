@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">曳引轮包角张力比与摩擦裕度示意图</title>
+<desc id="desc">左侧画出钢丝绳绕过曳引轮的形状并标注松边T2紧边T1与包角alpha右侧给出欧拉艾特尔温公式T1比T2不超过e的falpha次方取摩擦系数零点三包角圆周率得到上限约二点五七并说明V型槽楔形效应下方条形图对比满载上行约一点五九空厢下行约一点七四与上限二点五七底部提醒该公式只是临界上限真实设计还需安全裕度。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="539" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">钢丝绳为什么不打滑：曳引轮靠的是“两边张力差”</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">欧拉—艾特尔温公式给出不打滑的极限；V 型槽用楔形效应放大等效摩擦。</text>
+<rect x="24" y="76" width="340" height="246" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="194" cy="190" r="58" fill="#ffffff" stroke="#c25014" stroke-width="2"/>
+<circle cx="194" cy="190" r="3" fill="#c25014"/>
+<path d="M136 190 L136 296 M252 190 L252 296" fill="none" stroke="#475569" stroke-width="2"/>
+<text x="136" y="282" font-size="10.5" fill="#1d6fa5" text-anchor="middle">T₂ 松边</text>
+<text x="252" y="282" font-size="10.5" fill="#b42318" text-anchor="middle">T₁ 紧边</text>
+<text x="194" y="112" font-size="10.5" fill="#c25014" text-anchor="middle">包角 α（弧度）</text>
+<path d="M146 146 A58 58 0 0 1 242 146" fill="none" stroke="#c25014" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="44" y="104" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">曳引轮</text>
+<text x="44" y="300" font-size="10.5" fill="#64748b" text-anchor="start">摩擦发生在绳与绳槽之间</text>
+<text x="44" y="316" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">紧边 / 松边 ≤ e^(fα)</text>
+<rect x="384" y="76" width="352" height="246" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="402" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">极限牵引比（理想模型）</text>
+<text x="402" y="142" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">T₁ / T₂ ≤ e^(fα)</text>
+<text x="402" y="174" font-size="10.5" fill="#1e293b" text-anchor="start">取 f = 0.3，包角 α = π：</text>
+<text x="402" y="208" font-size="13" fill="#c25014" text-anchor="start" font-weight="700">e^(0.3 × 3.14) ≈ 2.57</text>
+<text x="402" y="244" font-size="10.5" fill="#1e293b" text-anchor="start">V 槽楔形效应：</text>
+<text x="402" y="276" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">f = μ / sin(槽半角)</text>
+<text x="402" y="304" font-size="10.5" fill="#64748b" text-anchor="start">槽越尖，等效摩擦越大，但磨损也更敏感。</text>
+<rect x="24" y="342" width="712" height="152" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="370" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">把本例的两种极端工况放进公式</text>
+<text x="42" y="410" font-size="10.5" fill="#1e293b" text-anchor="start">满载上行 a = 1.0 m/s²</text>
+<rect x="236" y="398" width="380" height="18" rx="9" fill="#f1f5f9"/>
+<rect x="236" y="398" width="215.5" height="18" rx="9" fill="#b42318" fill-opacity="0.75"/>
+<text x="628" y="411" font-size="10.5" fill="#b42318" text-anchor="start" font-weight="700">1.59</text>
+<text x="42" y="440" font-size="10.5" fill="#1e293b" text-anchor="start">空厢下行 a = 1.0 m/s²</text>
+<rect x="236" y="428" width="380" height="18" rx="9" fill="#f1f5f9"/>
+<rect x="236" y="428" width="235.9" height="18" rx="9" fill="#c25014" fill-opacity="0.75"/>
+<text x="628" y="441" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">1.74</text>
+<text x="42" y="470" font-size="10.5" fill="#1e293b" text-anchor="start">可用上限 e^(fα)</text>
+<rect x="236" y="458" width="380" height="18" rx="9" fill="#f1f5f9"/>
+<rect x="236" y="458" width="348.3" height="18" rx="9" fill="#18794e" fill-opacity="0.75"/>
+<text x="628" y="471" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">2.57</text>
+<text x="24" y="514" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">注意：欧拉公式描述临界打滑上限；真实设计还要留安全裕度，并计入加速度、绳槽磨损、多绳张力不均与安全钳动作工况。</text>
+</svg>

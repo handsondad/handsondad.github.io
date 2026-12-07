@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="578" viewBox="0 0 760 578" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">电梯群控目的层派梯代价计算示意图</title>
+<desc id="desc">上方设定8层有上行呼梯并列出A梯2层上行B梯6层上行C梯11层下行三种候选状态下方表格按距离代价沿途停站与反向惩罚计算总代价值A梯10B梯2C梯9说明B梯最合适底部注明代价函数只是教学玩具真实群控还要考虑人数客流司机与消防模式。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="577" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">群控调度：把“谁去接人”变成一道可计算的代价题</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">目的层派梯不再只看谁最近，还要估计沿途停站、拥挤与反向运行成本。</text>
+<rect x="24" y="76" width="712" height="212" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="104" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">场景：8 层有乘客按下上行呼梯，三台梯当前状态如下</text>
+<rect x="42" y="124" width="214" height="98" rx="9" fill="#eaf4fb" stroke="#1d6fa5"/>
+<text x="58" y="152" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">A 梯</text>
+<text x="58" y="180" font-size="10.5" fill="#1e293b" text-anchor="start">当前 2 层，上行</text>
+<text x="58" y="206" font-size="10.5" fill="#1d6fa5" text-anchor="start" font-weight="700">相差 6 层</text>
+<rect x="270" y="124" width="214" height="98" rx="9" fill="#e7f6ee" stroke="#18794e"/>
+<text x="286" y="152" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">B 梯</text>
+<text x="286" y="180" font-size="10.5" fill="#1e293b" text-anchor="start">当前 6 层，上行</text>
+<text x="286" y="206" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">相差 2 层</text>
+<rect x="498" y="124" width="214" height="98" rx="9" fill="#fef1e8" stroke="#c25014"/>
+<text x="514" y="152" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">C 梯</text>
+<text x="514" y="180" font-size="10.5" fill="#1e293b" text-anchor="start">当前 11 层，下行</text>
+<text x="514" y="206" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">相差 3 层但需反向</text>
+<text x="44" y="320" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="700">候选梯</text>
+<text x="250" y="320" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="700">距离代价</text>
+<text x="400" y="320" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="700">沿途停站</text>
+<text x="546" y="320" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="700">反向惩罚</text>
+<rect x="24" y="332" width="712" height="32" rx="7" fill="transparent"/>
+<text x="44" y="352" font-size="10.5" fill="#1e293b" text-anchor="start">A 梯</text>
+<text x="250" y="352" font-size="10.5" fill="#1e293b" text-anchor="start">6</text>
+<text x="400" y="352" font-size="10.5" fill="#1e293b" text-anchor="start">2 × 2 = 4</text>
+<text x="546" y="352" font-size="10.5" fill="#1e293b" text-anchor="start">0</text>
+<text x="684" y="352" font-size="11.5" fill="#475569" text-anchor="end" font-weight="700">10</text>
+<rect x="24" y="370" width="712" height="32" rx="7" fill="#e7f6ee"/>
+<text x="44" y="390" font-size="10.5" fill="#1e293b" text-anchor="start">B 梯</text>
+<text x="250" y="390" font-size="10.5" fill="#1e293b" text-anchor="start">2</text>
+<text x="400" y="390" font-size="10.5" fill="#1e293b" text-anchor="start">0</text>
+<text x="546" y="390" font-size="10.5" fill="#1e293b" text-anchor="start">0</text>
+<text x="684" y="390" font-size="11.5" fill="#18794e" text-anchor="end" font-weight="700">2</text>
+<rect x="24" y="408" width="712" height="32" rx="7" fill="transparent"/>
+<text x="44" y="428" font-size="10.5" fill="#1e293b" text-anchor="start">C 梯</text>
+<text x="250" y="428" font-size="10.5" fill="#1e293b" text-anchor="start">3</text>
+<text x="400" y="428" font-size="10.5" fill="#1e293b" text-anchor="start">1 × 2 = 2</text>
+<text x="546" y="428" font-size="10.5" fill="#1e293b" text-anchor="start">4</text>
+<text x="684" y="428" font-size="11.5" fill="#c25014" text-anchor="end" font-weight="700">9</text>
+<rect x="24" y="476" width="712" height="84" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="504" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">代价函数只是教学玩具：J = 距离 + 2 × 沿途停站 + 反向惩罚</text>
+<text x="42" y="532" font-size="10.5" fill="#1e293b" text-anchor="start">真实系统还要估计轿厢内人数、每层客流、司机模式、消防模式与能耗，并周期性重算。</text>
+</svg>

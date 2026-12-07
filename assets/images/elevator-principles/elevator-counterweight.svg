@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">电梯对重配平与不平衡力数值示意图</title>
+<desc id="desc">中间画出以支点为中心的跷跷板左侧空轿厢1200千克右侧对重1700千克两边相差500千克下方表格列出空厢半载满载三种工况对应的不平衡力底部用数字对比有对重时稳态约12点3千瓦加速末端约22千瓦与无对重时约54千瓦的差别。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="539" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">对重把电梯变成跷跷板：电机只管“不平衡的那部分”</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">对重通常等于轿厢自重加上 40%～50% 的额定载重；空载与满载的不平衡量大致对称。</text>
+<rect x="24" y="76" width="712" height="236" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="104" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">本例取：轿厢 1200 kg，额定载重 1000 kg，平衡系数 k = 0.5</text>
+<text x="42" y="140" font-size="13" fill="#c25014" text-anchor="start" font-weight="700">对重 = 1200 + 0.5 × 1000 = 1700 kg</text>
+<path d="M120 224 L640 224" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+<path d="M380 224 L350 282 L410 282 Z" fill="#475569"/>
+<rect x="86" y="168" width="118" height="54" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="145" y="190" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">空轿厢</text>
+<text x="145" y="211" font-size="10.5" fill="#1e293b" text-anchor="middle">1200 kg</text>
+<rect x="556" y="168" width="118" height="54" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="615" y="190" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">对重</text>
+<text x="615" y="211" font-size="10.5" fill="#1e293b" text-anchor="middle">1700 kg</text>
+<text x="145" y="246" font-size="10.5" fill="#1d6fa5" text-anchor="middle">少了 500 kg</text>
+<text x="615" y="246" font-size="10.5" fill="#c25014" text-anchor="middle">多了 500 kg</text>
+<text x="380" y="296" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">满载时轿厢侧变成 2200 kg，反过来比对重多 500 kg</text>
+<rect x="24" y="336" width="712" height="30" rx="7" fill="#f1f5f9"/>
+<text x="40" y="357" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="700">工况</text>
+<text x="218" y="357" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="700">轿厢侧</text>
+<text x="396" y="357" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="700">对重侧</text>
+<text x="574" y="357" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="700">不平衡力</text>
+<text x="40" y="391" font-size="10.5" fill="#1e293b" text-anchor="start">空厢</text>
+<text x="218" y="391" font-size="10.5" fill="#1e293b" text-anchor="start">1200 kg</text>
+<text x="396" y="391" font-size="10.5" fill="#1e293b" text-anchor="start">1700 kg</text>
+<text x="574" y="391" font-size="10.5" fill="#b42318" text-anchor="start" font-weight="700">−500 kg × g</text>
+<text x="40" y="425" font-size="10.5" fill="#1e293b" text-anchor="start">半载</text>
+<text x="218" y="425" font-size="10.5" fill="#1e293b" text-anchor="start">1700 kg</text>
+<text x="396" y="425" font-size="10.5" fill="#1e293b" text-anchor="start">1700 kg</text>
+<text x="574" y="425" font-size="10.5" fill="#1e293b" text-anchor="start" font-weight="700">≈ 0</text>
+<text x="40" y="459" font-size="10.5" fill="#1e293b" text-anchor="start">满载</text>
+<text x="218" y="459" font-size="10.5" fill="#1e293b" text-anchor="start">2200 kg</text>
+<text x="396" y="459" font-size="10.5" fill="#1e293b" text-anchor="start">1700 kg</text>
+<text x="574" y="459" font-size="10.5" fill="#b42318" text-anchor="start" font-weight="700">+500 kg × g</text>
+<text x="24" y="490" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">稳态提升满载：4.905 kN × 2.5 m/s ≈ 12.3 kW；加速末端约 8.805 kN × 2.5 m/s ≈ 22.0 kW。</text>
+<text x="24" y="514" font-size="10.5" fill="#64748b" text-anchor="start">若没有对重，同样工况要按 2200 kg × g × 2.5 m/s ≈ 54 kW 估算，电机与能耗都会大得多。</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="526" viewBox="0 0 760 526" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">电梯1比1与2比1绕绳方式对比示意图</title>
+<desc id="desc">左右两栏分别画出1比1与2比1绕绳的曳引轮轿厢与对重连接方式1比1标注绳速等于轿厢速绳张力等于不平衡力2比1标注绳速为轿厢速两倍绳张力为不平衡力一半下方表格对比绳速曳引轮张力与转速底部给出本例满载不平衡力4点905千牛在两种绕绳方式下的差别。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="525" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">1:1 还是 2:1：用速度换张力，是电梯里的“滑轮组 trade-off”</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">2:1 绕绳让曳引轮只需承受一半张力，代价是绳速与绳程都翻倍。</text>
+<rect x="24" y="76" width="344" height="250" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="104" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">1:1 绕绳</text>
+<rect x="392" y="76" width="344" height="250" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="410" y="104" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">2:1 绕绳</text>
+<circle cx="196" cy="164" r="32" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+<circle cx="196" cy="164" r="3" fill="#1d6fa5"/>
+<path d="M164 164 L164 268 M228 164 L228 268" fill="none" stroke="#475569" stroke-width="2"/>
+<rect x="132" y="268" width="64" height="38" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="164" y="293" font-size="10.5" fill="#1d6fa5" text-anchor="middle">轿厢</text>
+<rect x="196" y="268" width="64" height="38" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="228" y="293" font-size="10.5" fill="#c25014" text-anchor="middle">对重</text>
+<text x="44" y="214" font-size="10.5" fill="#1e293b" text-anchor="start">绳速 = 轿厢速度</text>
+<text x="44" y="238" font-size="10.5" fill="#1e293b" text-anchor="start">绳张力 = 不平衡力</text>
+<text x="44" y="306" font-size="10.5" fill="#64748b" text-anchor="start">结构直接，曳引轮与绳径较大</text>
+<circle cx="564" cy="150" r="28" fill="#ffffff" stroke="#c25014" stroke-width="2"/>
+<circle cx="564" cy="150" r="3" fill="#c25014"/>
+<circle cx="530" cy="250" r="18" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+<circle cx="530" cy="250" r="3" fill="#1d6fa5"/>
+<circle cx="620" cy="250" r="18" fill="#ffffff" stroke="#c25014" stroke-width="2"/>
+<circle cx="620" cy="250" r="3" fill="#c25014"/>
+<path d="M536 150 L512 232 M592 150 L620 232 M548 250 L548 292 M602 250 L602 292" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M512 250 L512 292 L584 292 M620 250 L620 292 L648 292" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="548" y="306" font-size="10.5" fill="#1d6fa5" text-anchor="middle">轿厢</text>
+<text x="620" y="306" font-size="10.5" fill="#c25014" text-anchor="middle">对重</text>
+<text x="412" y="214" font-size="10.5" fill="#1e293b" text-anchor="start">绳速 = 2 × 轿厢速度</text>
+<text x="412" y="238" font-size="10.5" fill="#1e293b" text-anchor="start">绳张力 = 不平衡力 / 2</text>
+<text x="412" y="320" font-size="10.5" fill="#64748b" text-anchor="start">电机与绳径更小，绳程翻倍</text>
+<rect x="24" y="350" width="712" height="30" rx="7" fill="#f1f5f9"/>
+<text x="44" y="371" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="700">项目</text>
+<text x="276" y="371" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="700">1:1</text>
+<text x="508" y="371" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="700">2:1</text>
+<text x="44" y="405" font-size="10.5" fill="#1e293b" text-anchor="start">绳速 / 轿厢速</text>
+<text x="276" y="405" font-size="10.5" fill="#1e293b" text-anchor="start">1 倍</text>
+<text x="508" y="405" font-size="10.5" fill="#1e293b" text-anchor="start">2 倍</text>
+<text x="44" y="439" font-size="10.5" fill="#1e293b" text-anchor="start">曳引轮承受张力</text>
+<text x="276" y="439" font-size="10.5" fill="#1e293b" text-anchor="start">F</text>
+<text x="508" y="439" font-size="10.5" fill="#1e293b" text-anchor="start">F / 2</text>
+<text x="44" y="473" font-size="10.5" fill="#1e293b" text-anchor="start">曳引轮转速</text>
+<text x="276" y="473" font-size="10.5" fill="#1e293b" text-anchor="start">较低</text>
+<text x="508" y="473" font-size="10.5" fill="#1e293b" text-anchor="start">约 2 倍</text>
+<text x="24" y="500" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">本例满载不平衡力 4.905 kN：1:1 时绳侧承担 4.905 kN，2:1 时约 2.453 kN。</text>
+</svg>

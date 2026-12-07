@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">限速器安全钳动作链条与其他电梯保护装置示意图</title>
+<desc id="desc">用六个依次相连的卡片画出超速电气动作机械甩块夹绳拉起拉杆楔块夹紧导轨摩擦制停的完整因果链中间用虚线箭头表示第二行接回第三行下方左侧列出门锁上下极限与缓冲器超载装置右侧对比瞬时式与渐进式安全钳并注明限速器动作速度至少为额定速度的百分之一百一十五底部列出相关标准。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="539" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">最后一道保险：限速器—安全钳是一条机械因果链</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">它不依赖软件判断；绳子被甩块夹住后，机械拉力把楔块压在导轨上。</text>
+<rect x="24" y="76" width="228" height="100" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="36" y="88" width="204" height="28" rx="7" fill="#fee9e7"/>
+<text x="138.0" y="107" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">1 超速</text>
+<text x="42" y="134" font-size="10.5" fill="#1e293b" text-anchor="start">速度超过额定约 115%</text>
+<line x1="252.0" y1="126.0" x2="268.0" y2="126.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="268" y="76" width="228" height="100" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="280" y="88" width="204" height="28" rx="7" fill="#fef1e8"/>
+<text x="382.0" y="107" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">2 电气动作</text>
+<text x="286" y="134" font-size="10.5" fill="#1e293b" text-anchor="start">先切控制回路，抱闸预备</text>
+<line x1="496.0" y1="126.0" x2="512.0" y2="126.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="512" y="76" width="228" height="100" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="524" y="88" width="204" height="28" rx="7" fill="#fdf3dc"/>
+<text x="626.0" y="107" font-size="11.5" fill="#b7791f" text-anchor="middle" font-weight="700">3 机械甩块</text>
+<text x="530" y="134" font-size="10.5" fill="#1e293b" text-anchor="start">限速器夹住限速器绳</text>
+<rect x="24" y="192" width="228" height="100" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="36" y="204" width="204" height="28" rx="7" fill="#f3e8ff"/>
+<text x="138.0" y="223" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">4 拉起拉杆</text>
+<text x="42" y="250" font-size="10.5" fill="#1e293b" text-anchor="start">绳的张力传到轿厢底部</text>
+<line x1="252.0" y1="242.0" x2="268.0" y2="242.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="268" y="192" width="228" height="100" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="280" y="204" width="204" height="28" rx="7" fill="#eaf4fb"/>
+<text x="382.0" y="223" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">5 楔块夹紧</text>
+<text x="286" y="250" font-size="10.5" fill="#1e293b" text-anchor="start">安全钳咬住两侧导轨</text>
+<line x1="496.0" y1="242.0" x2="512.0" y2="242.0" stroke="#475569" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="512" y="192" width="228" height="100" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="524" y="204" width="204" height="28" rx="7" fill="#e7f6ee"/>
+<text x="626.0" y="223" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">6 摩擦制停</text>
+<text x="530" y="250" font-size="10.5" fill="#1e293b" text-anchor="start">动能变成热，轿厢停住</text>
+<path d="M486 192 Q486 212 242 212 Q242 192 242 192" fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="24" y="320" width="344" height="152" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="348" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">另外三道常见保护</text>
+<text x="42" y="380" font-size="10.5" fill="#1e293b" text-anchor="start">门锁：层门未锁，电梯不能运行</text>
+<text x="42" y="408" font-size="10.5" fill="#1e293b" text-anchor="start">上下极限与限位：越过端站先减速再切断</text>
+<text x="42" y="436" font-size="10.5" fill="#1e293b" text-anchor="start">底坑缓冲器：吸收最后一段动能</text>
+<text x="42" y="462" font-size="10.5" fill="#1e293b" text-anchor="start">超载装置：超过 110% 额定载重时拒绝启动</text>
+<rect x="392" y="320" width="344" height="152" rx="10" fill="#fee9e7" stroke="#b42318" stroke-width="1"/>
+<text x="410" y="348" font-size="11.5" fill="#b42318" text-anchor="start" font-weight="700">瞬时式 vs 渐进式</text>
+<text x="410" y="380" font-size="10.5" fill="#1e293b" text-anchor="start">瞬时式：低速梯，制动距离短、冲击大</text>
+<text x="410" y="408" font-size="10.5" fill="#1e293b" text-anchor="start">渐进式：高速梯，通过弹性元件限制减速度</text>
+<text x="410" y="436" font-size="10.5" fill="#1e293b" text-anchor="start">限位数值取决于额定速度与钳型</text>
+<text x="410" y="462" font-size="10.5" fill="#b42318" text-anchor="start" font-weight="700">限速器动作速度至少为额定速度的 115%</text>
+<text x="24" y="496" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">依据：GB/T 7588.1-2020、EN 81-20/50 与 ISO 8100 系列均把门锁、限速器、安全钳、缓冲器列为安全部件。</text>
+<text x="24" y="518" font-size="10.5" fill="#64748b" text-anchor="start">它们是“即使停电、即使控制失效也要动作”的机械或安全电路保护，不是普通软件逻辑。</text>
+</svg>
