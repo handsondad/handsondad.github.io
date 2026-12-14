@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="576" viewBox="0 0 760 576" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">拉莫尔频率布居差与乙醇氢谱指认示意图</title>
+<desc id="desc">左侧给出1.5特斯拉3特斯拉7特斯拉下质子拉莫尔频率表并标出1.5特斯拉室温净布居差约百万分之五右侧说明巨大核数仍给出可测净自旋底部画出乙醇甲基三重峰亚甲基四重峰与羟基宽单峰的示意谱并注明耦合常数约7赫兹。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="575" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">把数字算出来：拉莫尔频率表、布居差，以及乙醇三重峰／四重峰</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">同一套 γ：换磁场就换频率；同一套 n+1 规则：乙醇的乙基把谱图讲透。</text>
+<rect x="24" y="76" width="344" height="250" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">¹H 拉莫尔频率 ν₀ = (γ/2π)B₀</text>
+<text x="42" y="140" font-size="10.5" fill="#1e293b" text-anchor="start">γ/2π ≈ 42.577 MHz/T（NIST）</text>
+<text x="42" y="176" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">1.5 T  →  63.87 MHz</text>
+<text x="42" y="208" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">3.0 T  →  127.73 MHz</text>
+<text x="42" y="240" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">7.0 T  →  298.04 MHz</text>
+<text x="42" y="292" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">1.5 T、300 K：净布居差 ≈ 5.1 ppm</text>
+<rect x="392" y="76" width="344" height="250" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">为什么信号还能测到？</text>
+<text x="410" y="142" font-size="10.5" fill="#1e293b" text-anchor="start">ΔE/kT ≈ 1.0×10⁻⁵（1.5 T、300 K）</text>
+<text x="410" y="176" font-size="10.5" fill="#1e293b" text-anchor="start">I = 1/2 时净偏向 ≈ ΔE/(2kT)</text>
+<text x="410" y="210" font-size="10.5" fill="#1e293b" text-anchor="start">约百万分之五；一毫升水里</text>
+<text x="410" y="244" font-size="10.5" fill="#1e293b" text-anchor="start">约有 6.7×10²² 个氢核，</text>
+<text x="410" y="278" font-size="10.5" fill="#c25014" text-anchor="start" font-weight="700">净超额仍约 3×10¹⁷ 个自旋。</text>
+<rect x="24" y="346" width="712" height="210" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="42" y="376" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">乙醇 CH₃CH₂OH：乙基是 n+1 规则的教科书例子</text>
+<text x="42" y="412" font-size="10.5" fill="#1e293b" text-anchor="start">CH₃ ≈ 1.2 ppm → 三重峰（邻位 2 个 H）；CH₂ ≈ 3.7 ppm → 四重峰（邻位 3 个 H）；J ≈ 7 Hz。</text>
+<text x="42" y="444" font-size="10.5" fill="#1e293b" text-anchor="start">OH 常呈宽单峰，化学位移随浓度／温度漂移；快速交换抹掉与 CH₂ 的耦合。</text>
+<line x1="80.0" y1="520.0" x2="680.0" y2="520.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="166.0" y1="520.0" x2="166.0" y2="506.0" stroke="#1d6fa5" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="180.0" y1="520.0" x2="180.0" y2="492.0" stroke="#1d6fa5" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="194.0" y1="520.0" x2="194.0" y2="506.0" stroke="#1d6fa5" stroke-width="2.2" stroke-linecap="round"/>
+<text x="180" y="548" font-size="10.5" fill="#1d6fa5" text-anchor="middle">CH₃ 三重峰</text>
+<line x1="399.0" y1="520.0" x2="399.0" y2="506.0" stroke="#18794e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="413.0" y1="520.0" x2="413.0" y2="478.0" stroke="#18794e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="427.0" y1="520.0" x2="427.0" y2="478.0" stroke="#18794e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="441.0" y1="520.0" x2="441.0" y2="506.0" stroke="#18794e" stroke-width="2.2" stroke-linecap="round"/>
+<text x="420" y="548" font-size="10.5" fill="#18794e" text-anchor="middle">CH₂ 四重峰</text>
+<line x1="600.0" y1="520.0" x2="600.0" y2="506.0" stroke="#c25014" stroke-width="2.2" stroke-linecap="round"/>
+<text x="600" y="548" font-size="10.5" fill="#c25014" text-anchor="middle">OH 宽单峰</text>
+</svg>

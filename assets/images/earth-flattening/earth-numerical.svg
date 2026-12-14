@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="546" viewBox="0 0 760 546" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">ISS与太阳同步轨道J2节点进动数值验算图</title>
+<desc id="desc">左侧给出ISS类圆轨半长轴均值运动参数与节点退行约负4.95度每天以及地球同步轨道约负0.013度每天右侧从目标进动0.9856度每天反解700公里太阳同步倾角约98.19度底部强调同一公式在不同高度数量级差异巨大。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="545" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">把公式算穿：ISS 节点退行、GEO 慢漂移、SSO 倾角</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">同一套 Ω̇ = −(3/2)n J₂ (Rₑ/p)² cos i；换高度与倾角，数字会差两个数量级。</text>
+<rect x="24" y="76" width="344" height="360" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">ISS 类圆轨：420 km、i = 51.6°</text>
+<text x="42" y="142" font-size="10.5" fill="#1e293b" text-anchor="start">a = Rₑ + 420 = 6798.137 km</text>
+<text x="42" y="174" font-size="10.5" fill="#1e293b" text-anchor="start">n = √(GM/a³) ≈ 0.001126 rad/s</text>
+<text x="42" y="206" font-size="10.5" fill="#1e293b" text-anchor="start">p = a（e = 0），(Rₑ/p)² ≈ 0.8803</text>
+<text x="42" y="238" font-size="10.5" fill="#1e293b" text-anchor="start">cos 51.6° ≈ 0.6211</text>
+<text x="42" y="278" font-size="12" fill="#1d6fa5" text-anchor="start" font-weight="700">Ω̇ ≈ -4.95° / 天</text>
+<text x="42" y="314" font-size="10.5" fill="#64748b" text-anchor="start">中间量：1.5 n J₂ (Rₑ/p)² ≈ 7.97°/天，</text>
+<text x="42" y="342" font-size="10.5" fill="#64748b" text-anchor="start">再乘 cos i 并取负号，得到西退。</text>
+<text x="42" y="378" font-size="10.5" fill="#1e293b" text-anchor="start">GEO（a ≈ 42164 km、i = 0°）：</text>
+<text x="42" y="406" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">Ω̇ ≈ -0.013° / 天 ≈ -4.9° / 年。</text>
+<rect x="392" y="76" width="344" height="360" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">太阳同步：700 km 求 i</text>
+<text x="410" y="142" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">目标 Ω̇ = 360°/365.2422 ≈ 0.9856°/天</text>
+<text x="410" y="174" font-size="10.5" fill="#1e293b" text-anchor="start">a = 7078.137 km，n ≈ 0.001060 rad/s</text>
+<text x="410" y="206" font-size="10.5" fill="#1e293b" text-anchor="start">(Rₑ/a)² ≈ 0.8120</text>
+<text x="410" y="238" font-size="10.5" fill="#1e293b" text-anchor="start">令 Ω̇ 公式 = 目标，解 cos i</text>
+<text x="410" y="270" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">cos i ≈ -0.1424  →  i ≈ 98.19°</text>
+<text x="410" y="310" font-size="10.5" fill="#1e293b" text-anchor="start">因为目标 Ω̇ &gt; 0，必须 cos i &lt; 0，</text>
+<text x="410" y="338" font-size="10.5" fill="#1e293b" text-anchor="start">所以是略大于 90° 的逆行轨道。</text>
+<text x="410" y="374" font-size="10.5" fill="#64748b" text-anchor="start">NASA Orbit Primer：700 km 圆轨</text>
+<text x="410" y="402" font-size="10.5" fill="#64748b" text-anchor="start">太阳同步倾角约 98.2°。</text>
+<rect x="24" y="456" width="712" height="70" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="486" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">读数提示</text>
+<text x="42" y="512" font-size="10.5" fill="#1e293b" text-anchor="start">低轨顺行每天能退好几度；同步高度只剩百分之一度量级。太阳同步不是“追太阳飞”，是把节点进动调到跟太阳年平均角速度一样。</text>
+</svg>

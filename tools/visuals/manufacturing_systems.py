@@ -258,6 +258,40 @@ def build_project() -> str:
         els)
 
 
+# ---------------------------------------------------------------------------
+# 7. 一笔订单的泳道生命周期
+# ---------------------------------------------------------------------------
+def build_order_swimlane() -> str:
+    els = list(header(
+        "一笔订单怎么穿过七套系统：从商机到入账",
+        "示意链路，不是某厂真实流程；同一订单号要在各系统里对得上。",
+    ))
+    lanes = [
+        (BLUE, "CRM", "商机 → 报价 → 合同"),
+        (PURPLE, "ERP", "销售订单 → 计划 → 库存账"),
+        (GREEN, "PLM", "BOM 版本 → ECN"),
+        (ORANGE, "SRM", "询价 → PO → 交期"),
+        (GOLD, "WMS", "收货 → 上架 → 发运"),
+        (SLATE, "MES", "下达 → 报工 → 完工"),
+        (RED, "QMS", "来料／制程／成品检验"),
+    ]
+    for i, (fg, name, steps) in enumerate(lanes):
+        y = 78 + i * 52
+        els.append(f'<rect x="24" y="{y}" width="86" height="40" rx="8" fill="{fg}"/>')
+        els.append(txt(67, y + 26, name, size=11, color="#ffffff", anchor="middle", weight="700"))
+        els.append(f'<rect x="118" y="{y}" width="618" height="40" rx="8" fill="#ffffff" stroke="{BORDER}"/>')
+        els.append(txt(140, y + 26, steps, size=10.5, color=BODY))
+        if i < len(lanes) - 1:
+            els.append(_line(67, y + 40, 67, y + 52, stroke=MUTED, sw=1.2, dash="3 3"))
+
+    els.append(card(24, 450, 712, 78, fill=SLATE_SOFT, stroke=BORDER))
+    els.append(txt(42, 480, "读图顺序", size=11.5, color=INK, weight="700"))
+    els.append(txt(42, 510, "先看 CRM 把商机变成合同，再看 ERP 立销售订单；PLM 给出版本，SRM／WMS／MES／QMS 依次执行，最后库存与财务回到 ERP。", size=10.5, color=BODY))
+    return figure(548, "一笔制造订单穿过CRM到QMS的系统泳道图",
+        "七条泳道从上到下是CRM商机报价合同ERP销售订单计划库存账PLM BOM版本与ECNSRM询价采购订单交期WMS收货上架发运MES下达报工完工QMS来料制程成品检验底部说明先由CRM转合同ERP立订单再经PLM版本与下游执行最后库存财务回写ERP。",
+        els)
+
+
 @register(TOPIC, "制造业七大系统：ERP中枢、PLM/CRM/SRM上游协同、MES/WMS/QMS下游执行、业务链与项目状态", "science_tech")
 def build_all() -> None:
     _verify()
@@ -268,5 +302,6 @@ def build_all() -> None:
         ("manufacturing-bom.svg", build_bom),
         ("manufacturing-isa95.svg", build_layers),
         ("manufacturing-project.svg", build_project),
+        ("manufacturing-order-swimlane.svg", build_order_swimlane),
     ]:
         write_svg(TOPIC, fname, fn())

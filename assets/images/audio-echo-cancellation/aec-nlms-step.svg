@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="570" viewBox="0 0 760 570" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">NLMS一步数值更新与FIR抽头长度对照图</title>
+<desc id="desc">左侧给出二抽头NLMS玩具的已知量真实权重输入向量期望信号与误差右侧算出一步更新后的新权重下方表格对照40到300毫秒覆盖时长在16千赫与48千赫采样率下的抽头数及约合声程强调混响越长需要的FIR越长。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="569" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">NLMS 一步更新：用两个抽头把公式算到纸上</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">真实权重 [0.7, −0.4]，初值全零；输入 x=[0.8, −0.5]，μ=0.5，δ=0.001。</text>
+<rect x="24" y="76" width="344" height="250" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">已知量</text>
+<text x="42" y="140" font-size="10.5" fill="#1e293b" text-anchor="start">真实 w* = [0.7, -0.4]</text>
+<text x="42" y="172" font-size="10.5" fill="#1e293b" text-anchor="start">当前 w = [0, 0]</text>
+<text x="42" y="204" font-size="10.5" fill="#1e293b" text-anchor="start">输入 x = [0.8, -0.5]</text>
+<text x="42" y="236" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">期望 d = w*·x = 0.76</text>
+<text x="42" y="268" font-size="10.5" fill="#b42318" text-anchor="start" font-weight="700">误差 e = d − ŵ·x = 0.76</text>
+<text x="42" y="300" font-size="10.5" fill="#64748b" text-anchor="start">‖x‖²+δ = 0.891</text>
+<rect x="392" y="76" width="344" height="250" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">更新一步</text>
+<text x="410" y="140" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">Δw = μ·e·x / (‖x‖²+δ)</text>
+<text x="410" y="172" font-size="10.5" fill="#1e293b" text-anchor="start">Δw₀ = 0.3412</text>
+<text x="410" y="204" font-size="10.5" fill="#1e293b" text-anchor="start">Δw₁ = -0.2132</text>
+<text x="410" y="236" font-size="10.5" fill="#18794e" text-anchor="start" font-weight="700">新 w ≈ [0.3412, -0.2132]</text>
+<text x="410" y="268" font-size="10.5" fill="#1e293b" text-anchor="start">已朝真实值迈出一大步；</text>
+<text x="410" y="300" font-size="10.5" fill="#64748b" text-anchor="start">再多几步就会更接近 [0.7, −0.4]。</text>
+<rect x="24" y="348" width="712" height="188" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="378" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">FIR 要多长？和房间混响尾巴（量级上接近 RT60）有关</text>
+<text x="50" y="410" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="700">覆盖时长</text>
+<text x="220" y="410" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="700">16 kHz 抽头</text>
+<text x="390" y="410" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="700">48 kHz 抽头</text>
+<text x="560" y="410" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="700">约合声程</text>
+<text x="50" y="434" font-size="10.5" fill="#1e293b" text-anchor="start">40 ms</text>
+<text x="220" y="434" font-size="10.5" fill="#1e293b" text-anchor="start">640</text>
+<text x="390" y="434" font-size="10.5" fill="#1e293b" text-anchor="start">1920</text>
+<text x="560" y="434" font-size="10.5" fill="#1e293b" text-anchor="start">13.7 m</text>
+<text x="50" y="458" font-size="10.5" fill="#1e293b" text-anchor="start">100 ms</text>
+<text x="220" y="458" font-size="10.5" fill="#1e293b" text-anchor="start">1600</text>
+<text x="390" y="458" font-size="10.5" fill="#1e293b" text-anchor="start">4800</text>
+<text x="560" y="458" font-size="10.5" fill="#1e293b" text-anchor="start">34.3 m</text>
+<text x="50" y="482" font-size="10.5" fill="#1e293b" text-anchor="start">200 ms</text>
+<text x="220" y="482" font-size="10.5" fill="#1e293b" text-anchor="start">3200</text>
+<text x="390" y="482" font-size="10.5" fill="#1e293b" text-anchor="start">9600</text>
+<text x="560" y="482" font-size="10.5" fill="#1e293b" text-anchor="start">68.6 m</text>
+<text x="50" y="506" font-size="10.5" fill="#1e293b" text-anchor="start">300 ms</text>
+<text x="220" y="506" font-size="10.5" fill="#1e293b" text-anchor="start">4800</text>
+<text x="390" y="506" font-size="10.5" fill="#1e293b" text-anchor="start">14400</text>
+<text x="560" y="506" font-size="10.5" fill="#1e293b" text-anchor="start">102.9 m</text>
+<text x="24" y="552" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">ADI 默认 640 抽头≈40 ms（16 kHz）；客厅/会议室混响更长时，抽头常要到成百上千乃至上万。</text>
+</svg>

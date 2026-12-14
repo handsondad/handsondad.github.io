@@ -397,6 +397,41 @@ def build_ecdsa() -> str:
         els)
 
 
+# ---------------------------------------------------------------------------
+# 7. ECDSA nonce 复用风险（高层次）
+# ---------------------------------------------------------------------------
+def build_nonce_reuse() -> str:
+    els = list(header(
+        "ECDSA 复用同一个 k：两条签名就能解出私钥",
+        "这不是“算力够就能撞出来”，而是两条线性方程减一下，k 和 d 都会掉出来。",
+    ))
+    els.append(card(24, 76, 344, 250, fill=BLUE_SOFT, stroke=BLUE))
+    els.append(txt(42, 106, "同一私钥 d，同一个 k", size=11.5, color=BLUE, weight="700"))
+    els.append(txt(42, 142, "签名 1：s₁ = k⁻¹(z₁ + r·d)", size=10.5, color=BODY))
+    els.append(txt(42, 176, "签名 2：s₂ = k⁻¹(z₂ + r·d)", size=10.5, color=BODY))
+    els.append(txt(42, 214, "因为 k 相同，r 也相同。", size=10.5, color=INK, weight="700"))
+    els.append(txt(42, 248, "两式相减消去 d：", size=10.5, color=BODY))
+    els.append(txt(42, 282, "k = (z₁ − z₂)·(s₁ − s₂)⁻¹", size=11, color=BLUE, weight="700"))
+
+    els.append(card(392, 76, 344, 250, fill=RED_SOFT, stroke=RED))
+    els.append(txt(410, 106, "再代回求私钥", size=11.5, color=RED, weight="700"))
+    els.append(txt(410, 142, "已知 k、r、s₁、z₁ 后：", size=10.5, color=BODY))
+    els.append(txt(410, 176, "d = (s₁·k − z₁)·r⁻¹  (mod n)", size=11, color=RED, weight="700"))
+    els.append(txt(410, 220, "历史教训（已公开案例）：", size=10.5, color=INK, weight="700"))
+    els.append(txt(410, 254, "· 2010 PS3：常量 k 签固件", size=10.5, color=BODY))
+    els.append(txt(410, 286, "· 区块链钱包：弱随机撞出同 k", size=10.5, color=BODY))
+
+    els.append(card(24, 348, 712, 110, fill=GREEN_SOFT, stroke=GREEN))
+    els.append(txt(42, 378, "工程上怎么防", size=11.5, color=GREEN, weight="700"))
+    els.append(txt(42, 410, "用密码学安全随机源，保证每个签名的 k 唯一且不可预测；或按 RFC 6979 从私钥与消息确定性派生 k，避免“随机源坏了就复用”。", size=10.5, color=BODY))
+    els.append(txt(42, 438, "Ed25519 把确定性 nonce 写进方案本身，误用面更小。", size=10.5, color=MUTED))
+
+    els.append(txt(24, 490, "一句话：k 不是配角。它和私钥同等机密；复用一次，私钥就暴露。", size=10.5, color=INK, weight="700"))
+    return figure(514, "ECDSA复用随机数k泄露私钥的代数风险图",
+        "左侧给出两次签名共用同一个k时的两个方程并说明相减消去私钥后可解出k右侧给出代回求私钥d的公式并列出PS3常量k与区块链弱随机等已公开历史教训底部说明用安全随机或RFC6979确定性派生以及Ed25519降低误用风险。",
+        els)
+
+
 @register(TOPIC, "椭圆曲线加密：有限域点集、群运算、标量乘、ECDH、ECDSA 与单向陷门", "science_tech")
 def build_all() -> None:
     _verify()
@@ -407,6 +442,7 @@ def build_all() -> None:
         ("ecc-scalar", build_scalar),
         ("ecc-ecdh", build_ecdh),
         ("ecc-ecdsa", build_ecdsa),
+        ("ecc-nonce-reuse", build_nonce_reuse),
     ]
     for name, fn in jobs:
         write_svg(TOPIC, name, fn())

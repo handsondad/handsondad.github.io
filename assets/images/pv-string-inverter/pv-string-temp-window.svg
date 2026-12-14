@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="552" viewBox="0 0 760 552" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">光伏组串开路电压随温度升高与逆变器输入窗口对照图</title>
+<desc id="desc">左侧给出十二块组件在标准测试条件下的组串开路电压与最大功率点电压右侧列出二十五到零下二十摄氏度的开路电压示意底部数轴标出二十五度与零下二十度的开路电压相对五百伏与六百伏逆变器直流上限的位置强调寒冬清晨开路电压升高可能顶破过紧的输入窗口。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="551" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">组串电压会随温度走：冬天开路电压升高，设计要留窗口</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">教学例子：12 块串联，STC 下 Voc≈40 V、Vmp≈32 V；Voc 温度系数取常见量级 −0.3 %/°C（示意）。</text>
+<rect x="24" y="76" width="344" height="250" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">STC（25°C）基准</text>
+<text x="42" y="142" font-size="10.5" fill="#1e293b" text-anchor="start">组串 Voc = 12×40 = 480 V</text>
+<text x="42" y="178" font-size="10.5" fill="#1e293b" text-anchor="start">组串 Vmp = 12×32 = 384 V</text>
+<text x="42" y="214" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">温度下降 → 硅电池 Voc 上升</text>
+<text x="42" y="250" font-size="10.5" fill="#64748b" text-anchor="start">设计看的是最冷清晨的开路电压，</text>
+<text x="42" y="286" font-size="10.5" fill="#64748b" text-anchor="start">不是夏天正午的工作电压。</text>
+<rect x="392" y="76" width="344" height="250" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">温度 → 组串 Voc（示意）</text>
+<text x="410" y="142" font-size="10.5" fill="#1e293b" text-anchor="start"> 25°C  →  Voc ≈ 480.0 V</text>
+<text x="410" y="178" font-size="10.5" fill="#1e293b" text-anchor="start">  0°C  →  Voc ≈ 516.0 V</text>
+<text x="410" y="214" font-size="10.5" fill="#1e293b" text-anchor="start">-10°C  →  Voc ≈ 530.4 V</text>
+<text x="410" y="250" font-size="10.5" fill="#1e293b" text-anchor="start">-20°C  →  Voc ≈ 544.8 V</text>
+<text x="410" y="300" font-size="10.5" fill="#b42318" text-anchor="start" font-weight="700">−20°C 时约 545 V，比 25°C 高约 65 V。</text>
+<rect x="24" y="348" width="712" height="168" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="378" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">对照两条“逆变器直流上限”</text>
+<line x1="70.0" y1="370.0" x2="700.0" y2="370.0" stroke="#e2e8f0" stroke-width="8" stroke-linecap="round"/>
+<line x1="535.2" y1="352.0" x2="535.2" y2="388.0" stroke="#1d6fa5" stroke-width="2" stroke-linecap="round"/>
+<line x1="598.0" y1="352.0" x2="598.0" y2="388.0" stroke="#b42318" stroke-width="2" stroke-linecap="round"/>
+<line x1="554.6" y1="348.0" x2="554.6" y2="392.0" stroke="#c25014" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="651.5" y1="348.0" x2="651.5" y2="392.0" stroke="#18794e" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="535.2" y="410" font-size="10.5" fill="#1d6fa5" text-anchor="middle">25°C Voc</text>
+<text x="598.0" y="410" font-size="10.5" fill="#b42318" text-anchor="middle">−20°C Voc</text>
+<text x="554.6" y="338" font-size="10.5" fill="#c25014" text-anchor="middle">上限 500 V</text>
+<text x="651.5" y="338" font-size="10.5" fill="#18794e" text-anchor="middle">上限 600 V</text>
+<text x="24" y="532" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">若逆变器最大直流输入只有 500 V，这串在寒冬清晨可能顶破；600 V 档则仍有余量。系数与组件型号有关，须查数据手册。</text>
+</svg>

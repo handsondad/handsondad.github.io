@@ -332,6 +332,55 @@ def build_mri() -> str:
         els)
 
 
+# ---------------------------------------------------------------------------
+# 7. 布居差数量级 + 乙醇谱指认
+# ---------------------------------------------------------------------------
+def build_worked() -> str:
+    freqs = [(1.5, GAMMA_MHZ_T * 1.5), (3.0, GAMMA_MHZ_T * 3.0), (7.0, GAMMA_MHZ_T * 7.0)]
+    dE = H * freqs[0][1] * 1e6
+    excess_ppm = (dE / (2 * KB * TEMP)) * 1e6
+    els = list(header(
+        "把数字算出来：拉莫尔频率表、布居差，以及乙醇三重峰／四重峰",
+        "同一套 γ：换磁场就换频率；同一套 n+1 规则：乙醇的乙基把谱图讲透。",
+    ))
+    els.append(card(24, 76, 344, 250, fill=BLUE_SOFT, stroke=BLUE))
+    els.append(txt(42, 106, "¹H 拉莫尔频率 ν₀ = (γ/2π)B₀", size=11.5, color=BLUE, weight="700"))
+    els.append(txt(42, 140, f"γ/2π ≈ {GAMMA_MHZ_T:.3f} MHz/T（NIST）", size=10.5, color=BODY))
+    for i, (b, nu) in enumerate(freqs):
+        els.append(txt(42, 176 + i * 32, f"{b:.1f} T  →  {nu:.2f} MHz", size=11, color=INK, weight="700"))
+    els.append(txt(42, 292, f"1.5 T、300 K：净布居差 ≈ {excess_ppm:.1f} ppm", size=10.5, color=GREEN, weight="700"))
+
+    els.append(card(392, 76, 344, 250, fill=ORANGE_SOFT, stroke=ORANGE))
+    els.append(txt(410, 106, "为什么信号还能测到？", size=11.5, color=ORANGE, weight="700"))
+    els.append(txt(410, 142, "ΔE/kT ≈ 1.0×10⁻⁵（1.5 T、300 K）", size=10.5, color=BODY))
+    els.append(txt(410, 176, "I = 1/2 时净偏向 ≈ ΔE/(2kT)", size=10.5, color=BODY))
+    els.append(txt(410, 210, "约百万分之五；一毫升水里", size=10.5, color=BODY))
+    els.append(txt(410, 244, "约有 6.7×10²² 个氢核，", size=10.5, color=BODY))
+    els.append(txt(410, 278, "净超额仍约 3×10¹⁷ 个自旋。", size=10.5, color=ORANGE, weight="700"))
+
+    els.append(card(24, 346, 712, 210, fill=GREEN_SOFT, stroke=GREEN))
+    els.append(txt(42, 376, "乙醇 CH₃CH₂OH：乙基是 n+1 规则的教科书例子", size=11.5, color=GREEN, weight="700"))
+    els.append(txt(42, 412, "CH₃ ≈ 1.2 ppm → 三重峰（邻位 2 个 H）；CH₂ ≈ 3.7 ppm → 四重峰（邻位 3 个 H）；J ≈ 7 Hz。", size=10.5, color=BODY))
+    els.append(txt(42, 444, "OH 常呈宽单峰，化学位移随浓度／温度漂移；快速交换抹掉与 CH₂ 的耦合。", size=10.5, color=BODY))
+    # miniature spectrum
+    els.append(_line(80, 520, 680, 520, stroke=SLATE, sw=1.2))
+    groups = [
+        (180, [1, 2, 1], "CH₃ 三重峰", BLUE),
+        (420, [1, 3, 3, 1], "CH₂ 四重峰", GREEN),
+        (600, [1], "OH 宽单峰", ORANGE),
+    ]
+    for cx, ints, label, color in groups:
+        spacing = 14
+        start = cx - (len(ints) - 1) * spacing / 2
+        for j, w in enumerate(ints):
+            px = start + j * spacing
+            els.append(_line(px, 520, px, 520 - w * 14, stroke=color, sw=2.2))
+        els.append(txt(cx, 548, label, size=10.5, color=color, anchor="middle"))
+    return figure(576, "拉莫尔频率布居差与乙醇氢谱指认示意图",
+        "左侧给出1.5特斯拉3特斯拉7特斯拉下质子拉莫尔频率表并标出1.5特斯拉室温净布居差约百万分之五右侧说明巨大核数仍给出可测净自旋底部画出乙醇甲基三重峰亚甲基四重峰与羟基宽单峰的示意谱并注明耦合常数约7赫兹。",
+        els)
+
+
 @register(TOPIC, "核磁共振：核自旋、拉莫尔进动、弛豫、化学位移与 MRI 空间编码", "science_tech")
 def build_all() -> None:
     _verify()
@@ -342,6 +391,7 @@ def build_all() -> None:
         ("nmr-relaxation", build_relaxation),
         ("nmr-spectrum", build_spectrum),
         ("nmr-mri", build_mri),
+        ("nmr-worked", build_worked),
     ]
     for name, fn in jobs:
         write_svg(TOPIC, name, fn())

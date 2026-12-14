@@ -70,6 +70,34 @@ def _box(x, y, w, h, title, lines, fg, bg):
     return els
 
 
+def _string_voltage_window():
+    """12 modules, Voc≈40 V, Vmp≈32 V; typical Voc temp coeff −0.3 %/°C."""
+    n = 12
+    voc_mod = 40.0
+    vmp_mod = 32.0
+    alpha = -0.003  # typical relative Voc temperature coefficient (/°C)
+    t_stc = 25.0
+    rows = []
+    for t in (25, 0, -10, -20):
+        factor = 1.0 + alpha * (t - t_stc)
+        rows.append(
+            {
+                "t": t,
+                "voc": n * voc_mod * factor,
+                "vmp": n * vmp_mod * factor,  # same coeff only as rough window sketch
+            }
+        )
+    return {
+        "n": n,
+        "voc_mod": voc_mod,
+        "vmp_mod": vmp_mod,
+        "alpha": alpha,
+        "rows": rows,
+        "vmax_ok": 600.0,
+        "vmax_tight": 500.0,
+    }
+
+
 def _verify() -> None:
     vs = [i / 100 for i in range(101)]
     clear = [math.exp(-((v - 0.62) / 0.18) ** 2) for v in vs]
@@ -87,6 +115,14 @@ def _verify() -> None:
 
     # 并联旁路二极管后，被遮挡组件不再决定整串电流。
     assert 6 - 1 == 5
+
+    win = _string_voltage_window()
+    assert abs(win["rows"][0]["voc"] - 480.0) < 1e-9
+    assert abs(win["rows"][0]["vmp"] - 384.0) < 1e-9
+    assert abs(win["rows"][-1]["voc"] - 544.8) < 1e-9
+    # Boost duty: Vout = Vin/(1-D) => D = 1 - Vin/Vout
+    assert abs((1 - 320 / 400) - 0.2) < 1e-12
+    assert abs((1 - 384 / 400) - 0.04) < 1e-12
 
 
 # ---------------------------------------------------------------------------
@@ -354,6 +390,57 @@ def build_shading() -> str:
         els)
 
 
+# ---------------------------------------------------------------------------
+# 7. 组串电压与温度窗口
+# ---------------------------------------------------------------------------
+def build_string_temp_window() -> str:
+    win = _string_voltage_window()
+    els = list(header(
+        "组串电压会随温度走：冬天开路电压升高，设计要留窗口",
+        f"教学例子：{win['n']} 块串联，STC 下 Voc≈{win['voc_mod']:.0f} V、Vmp≈{win['vmp_mod']:.0f} V；Voc 温度系数取常见量级 −0.3 %/°C（示意）。",
+    ))
+    els.append(card(24, 76, 344, 250, fill=BLUE_SOFT, stroke=BLUE))
+    els.append(txt(42, 106, "STC（25°C）基准", size=11.5, color=BLUE, weight="700"))
+    els.append(txt(42, 142, f"组串 Voc = {win['n']}×{win['voc_mod']:.0f} = {win['rows'][0]['voc']:.0f} V", size=10.5, color=BODY))
+    els.append(txt(42, 178, f"组串 Vmp = {win['n']}×{win['vmp_mod']:.0f} = {win['rows'][0]['vmp']:.0f} V", size=10.5, color=BODY))
+    els.append(txt(42, 214, "温度下降 → 硅电池 Voc 上升", size=10.5, color=INK, weight="700"))
+    els.append(txt(42, 250, "设计看的是最冷清晨的开路电压，", size=10.5, color=MUTED))
+    els.append(txt(42, 286, "不是夏天正午的工作电压。", size=10.5, color=MUTED))
+
+    els.append(card(392, 76, 344, 250, fill=ORANGE_SOFT, stroke=ORANGE))
+    els.append(txt(410, 106, "温度 → 组串 Voc（示意）", size=11.5, color=ORANGE, weight="700"))
+    for i, row in enumerate(win["rows"]):
+        y = 142 + i * 36
+        els.append(txt(410, y, f"{row['t']:>3}°C  →  Voc ≈ {row['voc']:.1f} V", size=10.5, color=BODY))
+    els.append(txt(410, 300, "−20°C 时约 545 V，比 25°C 高约 65 V。", size=10.5, color=RED, weight="700"))
+
+    # voltage window bars
+    x0, x1, y0 = 70, 700, 370
+    els.append(card(24, 348, 712, 168))
+    els.append(txt(42, 378, "对照两条“逆变器直流上限”", size=11.5, color=INK, weight="700"))
+    els.append(_line(x0, y0, x1, y0, stroke=BORDER, sw=8))
+    # mark Voc at -20 and 25
+    voc_cold = win["rows"][-1]["voc"]
+    voc_stc = win["rows"][0]["voc"]
+    scale = (x1 - x0) / 650.0
+    xc = x0 + voc_cold * scale
+    xs = x0 + voc_stc * scale
+    xt = x0 + win["vmax_tight"] * scale
+    xo = x0 + win["vmax_ok"] * scale
+    els.append(_line(xs, y0 - 18, xs, y0 + 18, stroke=BLUE, sw=2))
+    els.append(_line(xc, y0 - 18, xc, y0 + 18, stroke=RED, sw=2))
+    els.append(_line(xt, y0 - 22, xt, y0 + 22, stroke=ORANGE, sw=2, dash="5 4"))
+    els.append(_line(xo, y0 - 22, xo, y0 + 22, stroke=GREEN, sw=2, dash="5 4"))
+    els.append(txt(xs, y0 + 40, "25°C Voc", size=10.5, color=BLUE, anchor="middle"))
+    els.append(txt(xc, y0 + 40, "−20°C Voc", size=10.5, color=RED, anchor="middle"))
+    els.append(txt(xt, y0 - 32, "上限 500 V", size=10.5, color=ORANGE, anchor="middle"))
+    els.append(txt(xo, y0 - 32, "上限 600 V", size=10.5, color=GREEN, anchor="middle"))
+    els.append(txt(24, 532, "若逆变器最大直流输入只有 500 V，这串在寒冬清晨可能顶破；600 V 档则仍有余量。系数与组件型号有关，须查数据手册。", size=10.5, color=INK, weight="700"))
+    return figure(552, "光伏组串开路电压随温度升高与逆变器输入窗口对照图",
+        "左侧给出十二块组件在标准测试条件下的组串开路电压与最大功率点电压右侧列出二十五到零下二十摄氏度的开路电压示意底部数轴标出二十五度与零下二十度的开路电压相对五百伏与六百伏逆变器直流上限的位置强调寒冬清晨开路电压升高可能顶破过紧的输入窗口。",
+        els)
+
+
 def _verify_build() -> None:
     _verify()
 
@@ -368,6 +455,7 @@ def build_all() -> None:
         ("pv-topology", build_topology),
         ("pv-grid", build_grid),
         ("pv-shading", build_shading),
+        ("pv-string-temp-window", build_string_temp_window),
     ]
     for name, fn in jobs:
         write_svg(TOPIC, name, fn())

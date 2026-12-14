@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from math import lcm
+
 from .core import (
     BODY,
     BORDER,
@@ -35,10 +37,19 @@ P_PRIME = 61
 Q_PRIME = 53
 N = P_PRIME * Q_PRIME
 PHI = (P_PRIME - 1) * (Q_PRIME - 1)
+LAM = lcm(P_PRIME - 1, Q_PRIME - 1)
 E = 17
 D = pow(E, -1, PHI)
+D_LAM = pow(E, -1, LAM)
 M = 65
 C = pow(M, E, N)
+DP = D % (P_PRIME - 1)
+DQ = D % (Q_PRIME - 1)
+MP = pow(C, DP, P_PRIME)
+MQ = pow(C, DQ, Q_PRIME)
+QINV = pow(Q_PRIME, -1, P_PRIME)
+H_CRT = ((MP - MQ) * QINV) % P_PRIME
+M_CRT = MQ + H_CRT * Q_PRIME
 
 
 def _line(x1, y1, x2, y2, stroke=SLATE, sw=1.6, dash=None, marker=None):
@@ -68,9 +79,14 @@ def _box(x, y, w, h, title, lines, fg, bg):
 
 
 def _verify() -> None:
-    assert N == 3233 and PHI == 3120 and E == 17 and D == 2753
+    assert N == 3233 and PHI == 3120 and LAM == 780 and E == 17 and D == 2753
+    assert D_LAM == 413
     assert (E * D) % PHI == 1
+    assert (E * D_LAM) % LAM == 1
     assert C == 2790 and pow(C, D, N) == M == 65
+    assert pow(C, D_LAM, N) == M
+    assert DP == 53 and DQ == 49 and MP == 4 and MQ == 12
+    assert QINV == 38 and H_CRT == 1 and M_CRT == 65
     assert pow(65, 2, N) == 992
     assert pow(65, 4, N) == 1232
     assert pow(65, 8, N) == 1547
@@ -316,6 +332,37 @@ def build_security() -> str:
         els)
 
 
+# ---------------------------------------------------------------------------
+# 7. CRT 解密路径
+# ---------------------------------------------------------------------------
+def build_crt() -> str:
+    els = list(header(
+        "中国剩余定理解密：分别模 p、模 q，再合并回模 n",
+        "玩具密文 c = 2790；用 d 的约化指数在两个素数上算，再用 Garner 公式拼回明文 65。",
+    ))
+    steps = [
+        (24, BLUE, BLUE_SOFT, "① 约化指数", f"dₚ = d mod (p−1)\n= {DP}\nd_q = d mod (q−1)\n= {DQ}"),
+        (268, GREEN, GREEN_SOFT, "② 分模幂", f"mₚ = c^{DP} mod p\n= {MP}\nm_q = c^{DQ} mod q\n= {MQ}"),
+        (512, ORANGE, ORANGE_SOFT, "③ Garner 合并", f"q⁻¹ ≡ {QINV} (mod p)\nh = (mₚ−m_q)·q⁻¹\n= {H_CRT}\nm = m_q + h·q = {M_CRT}"),
+    ]
+    for x, fg, bg, title, body in steps:
+        els.append(card(x, 76, 224, 210))
+        els.append(f'<rect x="{x+14}" y="90" width="196" height="30" rx="7" fill="{bg}"/>')
+        els.append(txt(x + 112, 111, title, size=11.5, color=fg, anchor="middle", weight="700"))
+        for i, line in enumerate(body.split("\n")):
+            els.append(txt(x + 20, 150 + i * 30, line, size=10.5, color=INK))
+
+    els.append(card(24, 308, 712, 120, fill=SLATE_SOFT, stroke=BORDER))
+    els.append(txt(42, 338, "为什么要拆？", size=11.5, color=INK, weight="700"))
+    els.append(txt(42, 370, f"模 p、模 q 的指数和模数都更小，私钥运算通常快数倍；RFC 8017 把 CRT 形式私钥写成 (p, q, dₚ, d_q, qInv)。", size=10.5, color=BODY))
+    els.append(txt(42, 400, f"同密钥也可用 λ(n) = lcm(60, 52) = {LAM} 求 d′ = {D_LAM}；c^{D_LAM} mod n 同样还原 65。", size=10.5, color=MUTED))
+
+    els.append(txt(24, 460, "一句话：拆开算、再拼回来；拼对了，就等于直接算 cᵈ mod n。", size=10.5, color=INK, weight="700"))
+    return figure(484, "RSA中国剩余定理解密路径与玩具数值图",
+        "三步展示CRT解密先把d约化为模p减1和模q减1的指数再分别算密文的分模幂得到4和12最后用Garner公式以q逆元38合并得到明文65底部说明CRT加速私钥运算并注明用Carmichael函数lambda也可得到另一把有效私钥指数413。",
+        els)
+
+
 @register(TOPIC, "RSA 加密：密钥生成、模幂原理、OAEP、PSS 与安全边界", "science_tech")
 def build_all() -> None:
     _verify()
@@ -326,6 +373,7 @@ def build_all() -> None:
         ("rsa-encryption", build_encryption),
         ("rsa-signature", build_signature),
         ("rsa-security", build_security),
+        ("rsa-crt", build_crt),
     ]
     for name, fn in jobs:
         write_svg(TOPIC, name, fn())

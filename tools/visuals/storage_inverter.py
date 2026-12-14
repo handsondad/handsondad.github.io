@@ -284,6 +284,96 @@ def build_safety() -> str:
         els)
 
 
+# ---------------------------------------------------------------------------
+# 7. 电网扰动下 GFL / GFM 响应对照
+# ---------------------------------------------------------------------------
+def build_disturbance() -> str:
+    els = list(header(
+        "电网电压一跌：跟网与构网各自先做什么",
+        "示意 50 Hz 电网、扰动落在 0–5 个周期窗口；数值只用来对齐时间尺度，不是某台设备实测曲线。",
+    ))
+    # timeline strip
+    els.append(card(24, 74, 712, 54, fill=SLATE_SOFT, stroke=BORDER))
+    els.append(txt(42, 98, "时间轴（示意）", size=10.5, color=MUTED))
+    els.append(txt(180, 98, "扰动瞬间", size=10.5, color=RED, weight="700"))
+    els.append(txt(320, 98, "0–5 周期（约 0–100 ms）", size=10.5, color=BODY))
+    els.append(txt(520, 98, "数十周期后", size=10.5, color=BODY))
+
+    els.append(card(24, 146, 344, 250, fill=BLUE_SOFT, stroke=BLUE))
+    els.append(txt(42, 176, "跟网型 GFL", size=11.5, color=BLUE, weight="700"))
+    els.append(txt(42, 210, "先保持输出电流相量", size=11, color=BLUE, weight="700"))
+    gfl = [
+        "电网电压跌落时，仍优先稳住注入电流",
+        "PLL 继续跟踪电网相位",
+        "外环稍后才改有功／无功设定",
+        "前提：电网参考仍然可信",
+    ]
+    for i, line in enumerate(gfl):
+        els.append(txt(42, 246 + i * 28, f"{i+1}. {line}", size=10.5, color=BODY))
+
+    els.append(card(392, 146, 344, 250, fill=GREEN_SOFT, stroke=GREEN))
+    els.append(txt(410, 176, "构网型 GFM", size=11.5, color=GREEN, weight="700"))
+    els.append(txt(410, 210, "先稳住内部电压相量", size=11, color=GREEN, weight="700"))
+    gfm = [
+        "电压／频率一变，几乎立即响应",
+        "电流随之改变，去撑住端电压",
+        "短时不追求固定有功无功",
+        "弱网、孤岛时更像“电压源”",
+    ]
+    for i, line in enumerate(gfm):
+        els.append(txt(410, 246 + i * 28, f"{i+1}. {line}", size=10.5, color=BODY))
+
+    els.append(card(24, 416, 712, 88, fill=SLATE_SOFT, stroke=BORDER))
+    els.append(txt(42, 446, "读图提醒", size=11.5, color=INK, weight="700"))
+    els.append(txt(42, 478, "对照的是控制目标与响应次序，不是“谁更高级”。新一代跟网型也可做快速频率响应，边界要以性能规格为准。", size=10.5, color=BODY))
+    return figure(524, "电网扰动下跟网型与构网型响应次序对照图",
+        "顶部时间轴标出扰动瞬间、零到五个周期与数十周期后左侧跟网型在扰动后先保持输出电流相量由锁相环跟踪电网相位外环稍后才改有功无功右侧构网型先稳住内部电压相量几乎立即响应电流随之改变去支撑端电压底部提醒对照的是控制目标与响应次序并非高低级之分。",
+        els)
+
+
+# ---------------------------------------------------------------------------
+# 8. BMS 联锁跳闸链
+# ---------------------------------------------------------------------------
+def build_bms_trip() -> str:
+    els = list(header(
+        "BMS 联锁跳闸链：单体过压之后，谁有权让 PCS 停",
+        "安全权限从电芯往上走；EMS 只能在 BMS 打开的窗口里下指令，不能越权硬放。",
+    ))
+    steps = [
+        (RED, RED_SOFT, "① 电芯", "单体过压／过温"),
+        (ORANGE, ORANGE_SOFT, "② BMS", "禁充或限功率"),
+        (GOLD, GOLD_SOFT, "③ PCS", "降功率／停充"),
+        (PURPLE, PURPLE_SOFT, "④ EMS", "只能看到结果"),
+        (SLATE, SLATE_SOFT, "⑤ 硬联锁", "干接点／接触器"),
+    ]
+    for i, (fg, bg, title, sub) in enumerate(steps):
+        x = 24 + i * 146
+        els.append(f'<rect x="{x}" y="88" width="136" height="92" rx="10" fill="{bg}" stroke="{fg}"/>')
+        els.append(txt(x + 68, 122, title, size=11.5, color=fg, anchor="middle", weight="700"))
+        els.append(txt(x + 68, 154, sub, size=10.5, color=BODY, anchor="middle"))
+        if i < 4:
+            els.append(txt(x + 136, 134, "→", size=16, color=MUTED, anchor="middle"))
+
+    els.append(card(24, 208, 712, 196))
+    rows = [
+        ("请求层", "EMS 说：继续按 5 kW 充电", BLUE),
+        ("边界层", "BMS 说：允许充电功率已降到 0", ORANGE),
+        ("执行层", "PCS 必须停充；通信超时也按故障处理", GREEN),
+        ("底线", "干接点断开时，不等 EMS 确认", RED),
+    ]
+    for i, (title, detail, fg) in enumerate(rows):
+        y = 236 + i * 40
+        els.append(f'<rect x="42" y="{y-16}" width="70" height="28" rx="6" fill="{fg}"/>')
+        els.append(txt(77, y + 3, title, size=10.5, color="#ffffff", anchor="middle", weight="700"))
+        els.append(txt(128, y + 3, detail, size=10.5, color=BODY))
+
+    els.append(card(24, 424, 712, 64, fill=SLATE_SOFT, stroke=BORDER))
+    els.append(txt(42, 462, "底线：EMS 管“想不想”，BMS 管“允不允许”；允许功率是硬边界，不是建议值。", size=10.5, color=INK, weight="700"))
+    return figure(508, "储能系统从电芯过压到PCS停机的BMS联锁跳闸链",
+        "上排五步依次是电芯单体过压过温BMS禁充或限功率PCS降功率停充EMS只能看到结果以及干接点接触器硬联锁下方四行说明请求层EMS想继续充电边界层BMS允许功率已为零执行层PCS必须停充通信超时按故障处理底线干接点断开时不等EMS确认。",
+        els)
+
+
 @register(TOPIC, "储能逆变器：双向功率流、工作模式、跟网构网、备电切换与安全边界", "science_tech")
 def build_all() -> None:
     _verify()
@@ -294,6 +384,8 @@ def build_all() -> None:
         ("bess-gfm-gfl", build_gfm_gfl),
         ("bess-backup", build_backup),
         ("bess-safety", build_safety),
+        ("bess-disturbance", build_disturbance),
+        ("bess-bms-trip", build_bms_trip),
     ]
     for name, fn in jobs:
         write_svg(TOPIC, name, fn())

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="484" viewBox="0 0 760 484" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">RSA中国剩余定理解密路径与玩具数值图</title>
+<desc id="desc">三步展示CRT解密先把d约化为模p减1和模q减1的指数再分别算密文的分模幂得到4和12最后用Garner公式以q逆元38合并得到明文65底部说明CRT加速私钥运算并注明用Carmichael函数lambda也可得到另一把有效私钥指数413。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="483" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">中国剩余定理解密：分别模 p、模 q，再合并回模 n</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">玩具密文 c = 2790；用 d 的约化指数在两个素数上算，再用 Garner 公式拼回明文 65。</text>
+<rect x="24" y="76" width="224" height="210" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="38" y="90" width="196" height="30" rx="7" fill="#eaf4fb"/>
+<text x="136" y="111" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">① 约化指数</text>
+<text x="44" y="150" font-size="10.5" fill="#0f172a" text-anchor="start">dₚ = d mod (p−1)</text>
+<text x="44" y="180" font-size="10.5" fill="#0f172a" text-anchor="start">= 53</text>
+<text x="44" y="210" font-size="10.5" fill="#0f172a" text-anchor="start">d_q = d mod (q−1)</text>
+<text x="44" y="240" font-size="10.5" fill="#0f172a" text-anchor="start">= 49</text>
+<rect x="268" y="76" width="224" height="210" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="282" y="90" width="196" height="30" rx="7" fill="#e7f6ee"/>
+<text x="380" y="111" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">② 分模幂</text>
+<text x="288" y="150" font-size="10.5" fill="#0f172a" text-anchor="start">mₚ = c^53 mod p</text>
+<text x="288" y="180" font-size="10.5" fill="#0f172a" text-anchor="start">= 4</text>
+<text x="288" y="210" font-size="10.5" fill="#0f172a" text-anchor="start">m_q = c^49 mod q</text>
+<text x="288" y="240" font-size="10.5" fill="#0f172a" text-anchor="start">= 12</text>
+<rect x="512" y="76" width="224" height="210" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="526" y="90" width="196" height="30" rx="7" fill="#fef1e8"/>
+<text x="624" y="111" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">③ Garner 合并</text>
+<text x="532" y="150" font-size="10.5" fill="#0f172a" text-anchor="start">q⁻¹ ≡ 38 (mod p)</text>
+<text x="532" y="180" font-size="10.5" fill="#0f172a" text-anchor="start">h = (mₚ−m_q)·q⁻¹</text>
+<text x="532" y="210" font-size="10.5" fill="#0f172a" text-anchor="start">= 1</text>
+<text x="532" y="240" font-size="10.5" fill="#0f172a" text-anchor="start">m = m_q + h·q = 65</text>
+<rect x="24" y="308" width="712" height="120" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="338" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">为什么要拆？</text>
+<text x="42" y="370" font-size="10.5" fill="#1e293b" text-anchor="start">模 p、模 q 的指数和模数都更小，私钥运算通常快数倍；RFC 8017 把 CRT 形式私钥写成 (p, q, dₚ, d_q, qInv)。</text>
+<text x="42" y="400" font-size="10.5" fill="#64748b" text-anchor="start">同密钥也可用 λ(n) = lcm(60, 52) = 780 求 d′ = 413；c^413 mod n 同样还原 65。</text>
+<text x="24" y="460" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">一句话：拆开算、再拼回来；拼对了，就等于直接算 cᵈ mod n。</text>
+</svg>

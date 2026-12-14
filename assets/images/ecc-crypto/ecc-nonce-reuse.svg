@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">ECDSA复用随机数k泄露私钥的代数风险图</title>
+<desc id="desc">左侧给出两次签名共用同一个k时的两个方程并说明相减消去私钥后可解出k右侧给出代回求私钥d的公式并列出PS3常量k与区块链弱随机等已公开历史教训底部说明用安全随机或RFC6979确定性派生以及Ed25519降低误用风险。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="513" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">ECDSA 复用同一个 k：两条签名就能解出私钥</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">这不是“算力够就能撞出来”，而是两条线性方程减一下，k 和 d 都会掉出来。</text>
+<rect x="24" y="76" width="344" height="250" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="42" y="106" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="700">同一私钥 d，同一个 k</text>
+<text x="42" y="142" font-size="10.5" fill="#1e293b" text-anchor="start">签名 1：s₁ = k⁻¹(z₁ + r·d)</text>
+<text x="42" y="176" font-size="10.5" fill="#1e293b" text-anchor="start">签名 2：s₂ = k⁻¹(z₂ + r·d)</text>
+<text x="42" y="214" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">因为 k 相同，r 也相同。</text>
+<text x="42" y="248" font-size="10.5" fill="#1e293b" text-anchor="start">两式相减消去 d：</text>
+<text x="42" y="282" font-size="11" fill="#1d6fa5" text-anchor="start" font-weight="700">k = (z₁ − z₂)·(s₁ − s₂)⁻¹</text>
+<rect x="392" y="76" width="344" height="250" rx="10" fill="#fee9e7" stroke="#b42318" stroke-width="1"/>
+<text x="410" y="106" font-size="11.5" fill="#b42318" text-anchor="start" font-weight="700">再代回求私钥</text>
+<text x="410" y="142" font-size="10.5" fill="#1e293b" text-anchor="start">已知 k、r、s₁、z₁ 后：</text>
+<text x="410" y="176" font-size="11" fill="#b42318" text-anchor="start" font-weight="700">d = (s₁·k − z₁)·r⁻¹  (mod n)</text>
+<text x="410" y="220" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">历史教训（已公开案例）：</text>
+<text x="410" y="254" font-size="10.5" fill="#1e293b" text-anchor="start">· 2010 PS3：常量 k 签固件</text>
+<text x="410" y="286" font-size="10.5" fill="#1e293b" text-anchor="start">· 区块链钱包：弱随机撞出同 k</text>
+<rect x="24" y="348" width="712" height="110" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="42" y="378" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">工程上怎么防</text>
+<text x="42" y="410" font-size="10.5" fill="#1e293b" text-anchor="start">用密码学安全随机源，保证每个签名的 k 唯一且不可预测；或按 RFC 6979 从私钥与消息确定性派生 k，避免“随机源坏了就复用”。</text>
+<text x="42" y="438" font-size="10.5" fill="#64748b" text-anchor="start">Ed25519 把确定性 nonce 写进方案本身，误用面更小。</text>
+<text x="24" y="490" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">一句话：k 不是配角。它和私钥同等机密；复用一次，私钥就暴露。</text>
+</svg>

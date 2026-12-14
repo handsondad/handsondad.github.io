@@ -312,6 +312,57 @@ def build_applications() -> str:
         els)
 
 
+# ---------------------------------------------------------------------------
+# 7. 数值验算：ISS 节点退行与 SSO 倾角
+# ---------------------------------------------------------------------------
+def build_numerical() -> str:
+    a_iss = A + 420.0
+    n_iss = math.sqrt(GM / a_iss**3)
+    iss_deg = math.degrees(_nodal_rate(a_iss, 51.6)) * DAY
+    a_sso = A + 700.0
+    n_sso = math.sqrt(GM / a_sso**3)
+    target = 360.0 / 365.2422
+    cosi = -(math.radians(target) / DAY) / (1.5 * J2 * n_sso * (A / a_sso) ** 2)
+    i_sso = math.degrees(math.acos(cosi))
+    a_geo = (GM * (23.9345 * 3600.0 / (2 * math.pi)) ** 2) ** (1 / 3)
+    geo_deg = math.degrees(_nodal_rate(a_geo, 0.0)) * DAY
+
+    els = list(header(
+        "把公式算穿：ISS 节点退行、GEO 慢漂移、SSO 倾角",
+        "同一套 Ω̇ = −(3/2)n J₂ (Rₑ/p)² cos i；换高度与倾角，数字会差两个数量级。",
+    ))
+    els.append(card(24, 76, 344, 360, fill=BLUE_SOFT, stroke=BLUE))
+    els.append(txt(42, 106, "ISS 类圆轨：420 km、i = 51.6°", size=11.5, color=BLUE, weight="700"))
+    els.append(txt(42, 142, f"a = Rₑ + 420 = {a_iss:.3f} km", size=10.5, color=BODY))
+    els.append(txt(42, 174, f"n = √(GM/a³) ≈ {n_iss:.6f} rad/s", size=10.5, color=BODY))
+    els.append(txt(42, 206, f"p = a（e = 0），(Rₑ/p)² ≈ {(A/a_iss)**2:.4f}", size=10.5, color=BODY))
+    els.append(txt(42, 238, f"cos 51.6° ≈ {math.cos(math.radians(51.6)):.4f}", size=10.5, color=BODY))
+    els.append(txt(42, 278, f"Ω̇ ≈ {iss_deg:.2f}° / 天", size=12, color=BLUE, weight="700"))
+    els.append(txt(42, 314, "中间量：1.5 n J₂ (Rₑ/p)² ≈ 7.97°/天，", size=10.5, color=MUTED))
+    els.append(txt(42, 342, "再乘 cos i 并取负号，得到西退。", size=10.5, color=MUTED))
+    els.append(txt(42, 378, f"GEO（a ≈ {a_geo:.0f} km、i = 0°）：", size=10.5, color=BODY))
+    els.append(txt(42, 406, f"Ω̇ ≈ {geo_deg:.3f}° / 天 ≈ {geo_deg*365.2422:.1f}° / 年。", size=10.5, color=GREEN, weight="700"))
+
+    els.append(card(392, 76, 344, 360, fill=GREEN_SOFT, stroke=GREEN))
+    els.append(txt(410, 106, "太阳同步：700 km 求 i", size=11.5, color=GREEN, weight="700"))
+    els.append(txt(410, 142, f"目标 Ω̇ = 360°/365.2422 ≈ {target:.4f}°/天", size=10.5, color=INK, weight="700"))
+    els.append(txt(410, 174, f"a = {a_sso:.3f} km，n ≈ {n_sso:.6f} rad/s", size=10.5, color=BODY))
+    els.append(txt(410, 206, f"(Rₑ/a)² ≈ {(A/a_sso)**2:.4f}", size=10.5, color=BODY))
+    els.append(txt(410, 238, "令 Ω̇ 公式 = 目标，解 cos i", size=10.5, color=BODY))
+    els.append(txt(410, 270, f"cos i ≈ {cosi:.4f}  →  i ≈ {i_sso:.2f}°", size=11.5, color=GREEN, weight="700"))
+    els.append(txt(410, 310, "因为目标 Ω̇ > 0，必须 cos i < 0，", size=10.5, color=BODY))
+    els.append(txt(410, 338, "所以是略大于 90° 的逆行轨道。", size=10.5, color=BODY))
+    els.append(txt(410, 374, "NASA Orbit Primer：700 km 圆轨", size=10.5, color=MUTED))
+    els.append(txt(410, 402, "太阳同步倾角约 98.2°。", size=10.5, color=MUTED))
+
+    els.append(card(24, 456, 712, 70, fill=SLATE_SOFT, stroke=BORDER))
+    els.append(txt(42, 486, "读数提示", size=11.5, color=INK, weight="700"))
+    els.append(txt(42, 512, "低轨顺行每天能退好几度；同步高度只剩百分之一度量级。太阳同步不是“追太阳飞”，是把节点进动调到跟太阳年平均角速度一样。", size=10.5, color=BODY))
+    return figure(546, "ISS与太阳同步轨道J2节点进动数值验算图",
+        "左侧给出ISS类圆轨半长轴均值运动参数与节点退行约负4.95度每天以及地球同步轨道约负0.013度每天右侧从目标进动0.9856度每天反解700公里太阳同步倾角约98.19度底部强调同一公式在不同高度数量级差异巨大。",
+        els)
+
+
 @register(TOPIC, "地球扁率：等位面推导、克莱罗关系、J2 摄动与卫星轨道应用", "science_tech")
 def build_all() -> None:
     _verify()
@@ -322,6 +373,7 @@ def build_all() -> None:
         ("earth-j2field", build_j2field),
         ("earth-precession", build_precession),
         ("earth-applications", build_applications),
+        ("earth-numerical", build_numerical),
     ]
     for name, fn in jobs:
         write_svg(TOPIC, name, fn())

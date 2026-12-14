@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="508" viewBox="0 0 760 508" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">储能系统从电芯过压到PCS停机的BMS联锁跳闸链</title>
+<desc id="desc">上排五步依次是电芯单体过压过温BMS禁充或限功率PCS降功率停充EMS只能看到结果以及干接点接触器硬联锁下方四行说明请求层EMS想继续充电边界层BMS允许功率已为零执行层PCS必须停充通信超时按故障处理底线干接点断开时不等EMS确认。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="507" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">BMS 联锁跳闸链：单体过压之后，谁有权让 PCS 停</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">安全权限从电芯往上走；EMS 只能在 BMS 打开的窗口里下指令，不能越权硬放。</text>
+<rect x="24" y="88" width="136" height="92" rx="10" fill="#fee9e7" stroke="#b42318"/>
+<text x="92" y="122" font-size="11.5" fill="#b42318" text-anchor="middle" font-weight="700">① 电芯</text>
+<text x="92" y="154" font-size="10.5" fill="#1e293b" text-anchor="middle">单体过压／过温</text>
+<text x="160" y="134" font-size="16" fill="#64748b" text-anchor="middle">→</text>
+<rect x="170" y="88" width="136" height="92" rx="10" fill="#fef1e8" stroke="#c25014"/>
+<text x="238" y="122" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">② BMS</text>
+<text x="238" y="154" font-size="10.5" fill="#1e293b" text-anchor="middle">禁充或限功率</text>
+<text x="306" y="134" font-size="16" fill="#64748b" text-anchor="middle">→</text>
+<rect x="316" y="88" width="136" height="92" rx="10" fill="#fdf3dc" stroke="#b7791f"/>
+<text x="384" y="122" font-size="11.5" fill="#b7791f" text-anchor="middle" font-weight="700">③ PCS</text>
+<text x="384" y="154" font-size="10.5" fill="#1e293b" text-anchor="middle">降功率／停充</text>
+<text x="452" y="134" font-size="16" fill="#64748b" text-anchor="middle">→</text>
+<rect x="462" y="88" width="136" height="92" rx="10" fill="#f3e8ff" stroke="#6d28d9"/>
+<text x="530" y="122" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">④ EMS</text>
+<text x="530" y="154" font-size="10.5" fill="#1e293b" text-anchor="middle">只能看到结果</text>
+<text x="598" y="134" font-size="16" fill="#64748b" text-anchor="middle">→</text>
+<rect x="608" y="88" width="136" height="92" rx="10" fill="#f1f5f9" stroke="#475569"/>
+<text x="676" y="122" font-size="11.5" fill="#475569" text-anchor="middle" font-weight="700">⑤ 硬联锁</text>
+<text x="676" y="154" font-size="10.5" fill="#1e293b" text-anchor="middle">干接点／接触器</text>
+<rect x="24" y="208" width="712" height="196" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="42" y="220" width="70" height="28" rx="6" fill="#1d6fa5"/>
+<text x="77" y="239" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">请求层</text>
+<text x="128" y="239" font-size="10.5" fill="#1e293b" text-anchor="start">EMS 说：继续按 5 kW 充电</text>
+<rect x="42" y="260" width="70" height="28" rx="6" fill="#c25014"/>
+<text x="77" y="279" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">边界层</text>
+<text x="128" y="279" font-size="10.5" fill="#1e293b" text-anchor="start">BMS 说：允许充电功率已降到 0</text>
+<rect x="42" y="300" width="70" height="28" rx="6" fill="#18794e"/>
+<text x="77" y="319" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">执行层</text>
+<text x="128" y="319" font-size="10.5" fill="#1e293b" text-anchor="start">PCS 必须停充；通信超时也按故障处理</text>
+<rect x="42" y="340" width="70" height="28" rx="6" fill="#b42318"/>
+<text x="77" y="359" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">底线</text>
+<text x="128" y="359" font-size="10.5" fill="#1e293b" text-anchor="start">干接点断开时，不等 EMS 确认</text>
+<rect x="24" y="424" width="712" height="64" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="462" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="700">底线：EMS 管“想不想”，BMS 管“允不允许”；允许功率是硬边界，不是建议值。</text>
+</svg>

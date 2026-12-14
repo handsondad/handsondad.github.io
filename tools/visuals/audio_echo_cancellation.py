@@ -116,6 +116,36 @@ def _delay_corr():
     return corrs, delay
 
 
+def _nlms_one_step():
+    """Tiny 2-tap NLMS update used by the numerical toy figure."""
+    w = [0.0, 0.0]
+    x = [0.8, -0.5]
+    w_true = [0.7, -0.4]
+    mu = 0.5
+    delta = 1e-3
+    d = w_true[0] * x[0] + w_true[1] * x[1]
+    yhat = w[0] * x[0] + w[1] * x[1]
+    e = d - yhat
+    norm = x[0] * x[0] + x[1] * x[1] + delta
+    dw = [mu * e * x[0] / norm, mu * e * x[1] / norm]
+    w_new = [w[0] + dw[0], w[1] + dw[1]]
+    return {
+        "x": x,
+        "d": d,
+        "e": e,
+        "norm": norm,
+        "mu": mu,
+        "delta": delta,
+        "dw": dw,
+        "w_new": w_new,
+        "w_true": w_true,
+    }
+
+
+def _fir_taps(fs_hz: int, ms: float) -> int:
+    return int(round(fs_hz * ms / 1000.0))
+
+
 def _verify() -> None:
     curve, first, last = _nlms_curve()
     assert len(curve) == 100
@@ -124,6 +154,13 @@ def _verify() -> None:
     peak = max(range(len(corrs)), key=corrs.__getitem__)
     assert peak == lag
     assert 20 * math.log10(0.01) == -40
+    step = _nlms_one_step()
+    assert abs(step["d"] - 0.76) < 1e-9
+    assert abs(step["w_new"][0] - 0.34118967452300786) < 1e-9
+    assert _fir_taps(16000, 40) == 640
+    assert _fir_taps(48000, 100) == 4800
+    # 声速约 343 m/s：40 ms 对应约 13.7 m 声程
+    assert abs(343.0 * 0.040 - 13.72) < 0.01
 
 
 # ---------------------------------------------------------------------------
@@ -388,6 +425,56 @@ def build_pipeline() -> str:
         els)
 
 
+# ---------------------------------------------------------------------------
+# 7. NLMS 一步数值玩具 + FIR 长度对照
+# ---------------------------------------------------------------------------
+def build_nlms_step() -> str:
+    step = _nlms_one_step()
+    els = list(header(
+        "NLMS 一步更新：用两个抽头把公式算到纸上",
+        "真实权重 [0.7, −0.4]，初值全零；输入 x=[0.8, −0.5]，μ=0.5，δ=0.001。",
+    ))
+    els.append(card(24, 76, 344, 250, fill=BLUE_SOFT, stroke=BLUE))
+    els.append(txt(42, 106, "已知量", size=11.5, color=BLUE, weight="700"))
+    els.append(txt(42, 140, f"真实 w* = [{step['w_true'][0]}, {step['w_true'][1]}]", size=10.5, color=BODY))
+    els.append(txt(42, 172, "当前 w = [0, 0]", size=10.5, color=BODY))
+    els.append(txt(42, 204, f"输入 x = [{step['x'][0]}, {step['x'][1]}]", size=10.5, color=BODY))
+    els.append(txt(42, 236, f"期望 d = w*·x = {step['d']:.2f}", size=10.5, color=INK, weight="700"))
+    els.append(txt(42, 268, f"误差 e = d − ŵ·x = {step['e']:.2f}", size=10.5, color=RED, weight="700"))
+    els.append(txt(42, 300, f"‖x‖²+δ = {step['norm']:.3f}", size=10.5, color=MUTED))
+
+    els.append(card(392, 76, 344, 250, fill=GREEN_SOFT, stroke=GREEN))
+    els.append(txt(410, 106, "更新一步", size=11.5, color=GREEN, weight="700"))
+    els.append(txt(410, 140, "Δw = μ·e·x / (‖x‖²+δ)", size=10.5, color=INK, weight="700"))
+    els.append(txt(410, 172, f"Δw₀ = {step['dw'][0]:.4f}", size=10.5, color=BODY))
+    els.append(txt(410, 204, f"Δw₁ = {step['dw'][1]:.4f}", size=10.5, color=BODY))
+    els.append(txt(410, 236, f"新 w ≈ [{step['w_new'][0]:.4f}, {step['w_new'][1]:.4f}]", size=10.5, color=GREEN, weight="700"))
+    els.append(txt(410, 268, "已朝真实值迈出一大步；", size=10.5, color=BODY))
+    els.append(txt(410, 300, "再多几步就会更接近 [0.7, −0.4]。", size=10.5, color=MUTED))
+
+    rows = [
+        ("覆盖时长", "16 kHz 抽头", "48 kHz 抽头", "约合声程"),
+        ("40 ms", "640", "1920", "13.7 m"),
+        ("100 ms", "1600", "4800", "34.3 m"),
+        ("200 ms", "3200", "9600", "68.6 m"),
+        ("300 ms", "4800", "14400", "102.9 m"),
+    ]
+    els.append(card(24, 348, 712, 188))
+    els.append(txt(42, 378, "FIR 要多长？和房间混响尾巴（量级上接近 RT60）有关", size=11.5, color=INK, weight="700"))
+    for i, row in enumerate(rows):
+        y = 410 + i * 24
+        color = MUTED if i == 0 else BODY
+        weight = "700" if i == 0 else None
+        els.append(txt(50, y, row[0], size=10.5, color=color, weight=weight))
+        els.append(txt(220, y, row[1], size=10.5, color=color, weight=weight))
+        els.append(txt(390, y, row[2], size=10.5, color=color, weight=weight))
+        els.append(txt(560, y, row[3], size=10.5, color=color, weight=weight))
+    els.append(txt(24, 552, "ADI 默认 640 抽头≈40 ms（16 kHz）；客厅/会议室混响更长时，抽头常要到成百上千乃至上万。", size=10.5, color=INK, weight="700"))
+    return figure(570, "NLMS一步数值更新与FIR抽头长度对照图",
+        "左侧给出二抽头NLMS玩具的已知量真实权重输入向量期望信号与误差右侧算出一步更新后的新权重下方表格对照40到300毫秒覆盖时长在16千赫与48千赫采样率下的抽头数及约合声程强调混响越长需要的FIR越长。",
+        els)
+
+
 @register(TOPIC, "交互音响回声消除：声学路径、自适应滤波、延迟估计、双讲与全链路", "science_tech")
 def build_all() -> None:
     _verify()
@@ -398,6 +485,7 @@ def build_all() -> None:
         ("aec-delay-residual", build_delay_residual),
         ("aec-double-talk", build_double_talk),
         ("aec-pipeline", build_pipeline),
+        ("aec-nlms-step", build_nlms_step),
     ]
     for name, fn in jobs:
         write_svg(TOPIC, name, fn())

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="548" viewBox="0 0 760 548" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">一笔制造订单穿过CRM到QMS的系统泳道图</title>
+<desc id="desc">七条泳道从上到下是CRM商机报价合同ERP销售订单计划库存账PLM BOM版本与ECNSRM询价采购订单交期WMS收货上架发运MES下达报工完工QMS来料制程成品检验底部说明先由CRM转合同ERP立订单再经PLM版本与下游执行最后库存财务回写ERP。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="547" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">一笔订单怎么穿过七套系统：从商机到入账</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">示意链路，不是某厂真实流程；同一订单号要在各系统里对得上。</text>
+<rect x="24" y="78" width="86" height="40" rx="8" fill="#1d6fa5"/>
+<text x="67" y="104" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">CRM</text>
+<rect x="118" y="78" width="618" height="40" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="140" y="104" font-size="10.5" fill="#1e293b" text-anchor="start">商机 → 报价 → 合同</text>
+<line x1="67.0" y1="118.0" x2="67.0" y2="130.0" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="24" y="130" width="86" height="40" rx="8" fill="#6d28d9"/>
+<text x="67" y="156" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">ERP</text>
+<rect x="118" y="130" width="618" height="40" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="140" y="156" font-size="10.5" fill="#1e293b" text-anchor="start">销售订单 → 计划 → 库存账</text>
+<line x1="67.0" y1="170.0" x2="67.0" y2="182.0" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="24" y="182" width="86" height="40" rx="8" fill="#18794e"/>
+<text x="67" y="208" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">PLM</text>
+<rect x="118" y="182" width="618" height="40" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="140" y="208" font-size="10.5" fill="#1e293b" text-anchor="start">BOM 版本 → ECN</text>
+<line x1="67.0" y1="222.0" x2="67.0" y2="234.0" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="24" y="234" width="86" height="40" rx="8" fill="#c25014"/>
+<text x="67" y="260" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">SRM</text>
+<rect x="118" y="234" width="618" height="40" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="140" y="260" font-size="10.5" fill="#1e293b" text-anchor="start">询价 → PO → 交期</text>
+<line x1="67.0" y1="274.0" x2="67.0" y2="286.0" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="24" y="286" width="86" height="40" rx="8" fill="#b7791f"/>
+<text x="67" y="312" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">WMS</text>
+<rect x="118" y="286" width="618" height="40" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="140" y="312" font-size="10.5" fill="#1e293b" text-anchor="start">收货 → 上架 → 发运</text>
+<line x1="67.0" y1="326.0" x2="67.0" y2="338.0" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="24" y="338" width="86" height="40" rx="8" fill="#475569"/>
+<text x="67" y="364" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">MES</text>
+<rect x="118" y="338" width="618" height="40" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="140" y="364" font-size="10.5" fill="#1e293b" text-anchor="start">下达 → 报工 → 完工</text>
+<line x1="67.0" y1="378.0" x2="67.0" y2="390.0" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="24" y="390" width="86" height="40" rx="8" fill="#b42318"/>
+<text x="67" y="416" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">QMS</text>
+<rect x="118" y="390" width="618" height="40" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="140" y="416" font-size="10.5" fill="#1e293b" text-anchor="start">来料／制程／成品检验</text>
+<rect x="24" y="450" width="712" height="78" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="480" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">读图顺序</text>
+<text x="42" y="510" font-size="10.5" fill="#1e293b" text-anchor="start">先看 CRM 把商机变成合同，再看 ERP 立销售订单；PLM 给出版本，SRM／WMS／MES／QMS 依次执行，最后库存与财务回到 ERP。</text>
+</svg>
