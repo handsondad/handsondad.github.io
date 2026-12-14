@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">MiniF2F测试集pass@k通过率曲线图</title>
+<desc id="desc">折线图比较DeepSeekProverV2的671B与7B在CoT模式下MiniF2F测试集的通过率横轴为采样次数一次三十二次一千零二十四次八千一百九十二次按等比排布671B从百分之六十一点九升到百分之八十八点九七B从百分之五十八点六升到百分之八十二说明多试几次配合严格验证能显著提高通过率并提醒不同采样预算不可混为一谈。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="589" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">一次写对，和给足机会，是两回事</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">pass@k：每道题采样 k 次，只要有一次通过就算过。</text>
+<line x1="96.0" y1="418.0" x2="690.0" y2="418.0" stroke="#cbd5e1" stroke-width="1.0" stroke-linecap="round"/>
+<text x="84.0" y="422.0" font-size="10.5" fill="#64748b" text-anchor="end">40%</text>
+<line x1="96.0" y1="317.3" x2="690.0" y2="317.3" stroke="#cbd5e1" stroke-width="1.0" stroke-linecap="round"/>
+<text x="84.0" y="321.3" font-size="10.5" fill="#64748b" text-anchor="end">60%</text>
+<line x1="96.0" y1="216.7" x2="690.0" y2="216.7" stroke="#cbd5e1" stroke-width="1.0" stroke-linecap="round"/>
+<text x="84.0" y="220.7" font-size="10.5" fill="#64748b" text-anchor="end">80%</text>
+<line x1="96.0" y1="116.0" x2="690.0" y2="116.0" stroke="#cbd5e1" stroke-width="1.0" stroke-linecap="round"/>
+<text x="84.0" y="120.0" font-size="10.5" fill="#64748b" text-anchor="end">100%</text>
+<line x1="96.0" y1="116.0" x2="96.0" y2="418.0" stroke="#cbd5e1" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="4 5"/>
+<text x="96.0" y="440.0" font-size="10.5" fill="#64748b" text-anchor="middle">@1</text>
+<line x1="324.5" y1="116.0" x2="324.5" y2="418.0" stroke="#cbd5e1" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="4 5"/>
+<text x="324.5" y="440.0" font-size="10.5" fill="#64748b" text-anchor="middle">@32</text>
+<line x1="552.9" y1="116.0" x2="552.9" y2="418.0" stroke="#cbd5e1" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="4 5"/>
+<text x="552.9" y="440.0" font-size="10.5" fill="#64748b" text-anchor="middle">@1024</text>
+<line x1="690.0" y1="116.0" x2="690.0" y2="418.0" stroke="#cbd5e1" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="4 5"/>
+<text x="690.0" y="440.0" font-size="10.5" fill="#64748b" text-anchor="middle">@8192</text>
+<text x="84.0" y="106.0" font-size="10.5" fill="#475569" text-anchor="end">通过率</text>
+<path d="M96.0,307.8 L324.5,204.6 L552.9,183.4 L690.0,171.9" fill="none" stroke="#1d6fa5" stroke-width="2.4"/>
+<circle cx="96.0" cy="307.8" r="4.5" fill="#1d6fa5" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="324.5" cy="204.6" r="4.5" fill="#1d6fa5" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="552.9" cy="183.4" r="4.5" fill="#1d6fa5" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="690.0" cy="171.9" r="4.5" fill="#1d6fa5" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M96.0,324.4 L324.5,238.8 L552.9,217.2 L690.0,206.6" fill="none" stroke="#c25014" stroke-width="2.4"/>
+<circle cx="96.0" cy="324.4" r="4.5" fill="#c25014" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="324.5" cy="238.8" r="4.5" fill="#c25014" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="552.9" cy="217.2" r="4.5" fill="#c25014" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="690.0" cy="206.6" r="4.5" fill="#c25014" stroke="#ffffff" stroke-width="1.4"/>
+<text x="96.0" y="295.8" font-size="10.8" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="halo">61.9</text>
+<text x="324.5" y="192.6" font-size="10.8" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="halo">82.4</text>
+<text x="552.9" y="171.4" font-size="10.8" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="halo">86.6</text>
+<text x="690.0" y="159.9" font-size="10.8" fill="#1d6fa5" text-anchor="middle" font-weight="700" class="halo">88.9</text>
+<text x="96.0" y="344.4" font-size="10.8" fill="#c25014" text-anchor="middle" font-weight="700" class="halo">58.6</text>
+<text x="324.5" y="258.8" font-size="10.8" fill="#c25014" text-anchor="middle" font-weight="700" class="halo">75.6</text>
+<text x="552.9" y="237.2" font-size="10.8" fill="#c25014" text-anchor="middle" font-weight="700" class="halo">79.9</text>
+<text x="690.0" y="226.6" font-size="10.8" fill="#c25014" text-anchor="middle" font-weight="700" class="halo">82.0</text>
+<line x1="500.0" y1="96.0" x2="532.0" y2="96.0" stroke="#1d6fa5" stroke-width="2.4" stroke-linecap="round"/>
+<text x="540" y="100" font-size="10.8" fill="#1d6fa5" text-anchor="start">671B · CoT</text>
+<line x1="620.0" y1="96.0" x2="652.0" y2="96.0" stroke="#c25014" stroke-width="2.4" stroke-linecap="round"/>
+<text x="660" y="100" font-size="10.8" fill="#c25014" text-anchor="start">7B · CoT</text>
+<rect x="20" y="466" width="720" height="108" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="38" y="492" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">数据来自 DeepSeek-Prover-V2 技术报告表 1 / 表 2；横轴 @k 按 2 的幂等比排布，读数时看纵向位置。</text>
+<text x="38" y="518" font-size="10.5" fill="#475569" text-anchor="start">671B 的 CoT 模式：@1 为 61.9%，@32 升到 82.4%，@8192 达 88.9%（217/244）；7B 同口径最高 82.0%。</text>
+<text x="38" y="544" font-size="10.5" fill="#475569" text-anchor="start">曲线越高越靠右说明“多试几次 + 严格验证”能把一次写不对的模型推到很高通过率；@32 与 @8192 不是同一采样预算。</text>
+</svg>

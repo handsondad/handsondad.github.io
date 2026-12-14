@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="570" viewBox="0 0 760 570" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">形式化证明的与或搜索树示意图</title>
+<desc id="desc">左侧从目标命题出发经过or节点在rw have simp三条tactic中选一条其中have把命题拆成两个必须同时证的子目标再由内核检查通过右侧说明策略网络和价值网络负责挑选分支每执行一步扣一分以偏好短证明底部提醒分支数仅为示意真实搜索规模远大于此。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="569" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">证明是一棵树：选哪步、拆成几块、哪条路先走</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">OR 节点选一条 tactic；AND 节点要求所有子目标都被证完。</text>
+<rect x="20" y="76" width="462" height="400" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="36" y="102" font-size="11.8" fill="#0f172a" text-anchor="start" font-weight="700">搜索空间（示意）</text>
+<rect x="190" y="124" width="120" height="34" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="250" y="146" font-size="11" fill="#1d6fa5" text-anchor="middle" font-weight="700">目标 ⊢ P</text>
+<rect x="34" y="200" width="124" height="36" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="96" y="223" font-size="10.8" fill="#1e293b" text-anchor="middle">rw [h]</text>
+<line x1="250.0" y1="168.0" x2="96.0" y2="196.0" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="188" y="200" width="124" height="36" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="250" y="223" font-size="10.8" fill="#1e293b" text-anchor="middle">have h₁ : A</text>
+<line x1="250.0" y1="168.0" x2="250.0" y2="196.0" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="342" y="200" width="124" height="36" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="404" y="223" font-size="10.8" fill="#1e293b" text-anchor="middle">simp</text>
+<line x1="250.0" y1="168.0" x2="404.0" y2="196.0" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<text x="250" y="182" font-size="10.5" fill="#1d6fa5" text-anchor="middle" class="halo">OR：三选一</text>
+<rect x="150" y="296" width="92" height="36" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="196" y="319" font-size="10.8" fill="#c25014" text-anchor="middle" font-weight="700">⊢ A</text>
+<line x1="250.0" y1="238.0" x2="196.0" y2="292.0" stroke="#c25014" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-orange)"/>
+<rect x="258" y="296" width="92" height="36" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="304" y="319" font-size="10.8" fill="#c25014" text-anchor="middle" font-weight="700">⊢ B</text>
+<line x1="250.0" y1="238.0" x2="304.0" y2="292.0" stroke="#c25014" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-orange)"/>
+<text x="250" y="272" font-size="10.5" fill="#c25014" text-anchor="middle" class="halo">AND：两个都要证</text>
+<rect x="212" y="388" width="76" height="34" rx="8" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="250" y="410" font-size="10.8" fill="#18794e" text-anchor="middle" font-weight="700">✓ 内核通过</text>
+<line x1="196.0" y1="334.0" x2="236.0" y2="386.0" stroke="#18794e" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<line x1="304.0" y1="334.0" x2="264.0" y2="386.0" stroke="#18794e" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<rect x="500" y="76" width="240" height="176" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<text x="516" y="102" font-size="11.8" fill="#1d6fa5" text-anchor="start" font-weight="700">价值网络帮着挑</text>
+<text x="516" y="130" font-size="10.5" fill="#1e293b" text-anchor="start">策略网络：下一步试哪条 tactic</text>
+<text x="516" y="154" font-size="10.5" fill="#1e293b" text-anchor="start">价值网络：这状态还剩多远</text>
+<text x="516" y="182" font-size="10.5" fill="#475569" text-anchor="start">树搜索不为穷举，而是把算力</text>
+<text x="516" y="204" font-size="10.5" fill="#475569" text-anchor="start">押在最可能成功的分支上。</text>
+<text x="516" y="232" font-size="10.5" fill="#1d6fa5" text-anchor="start">约 30 亿参数编码器—解码器</text>
+<rect x="500" y="268" width="240" height="208" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1.2"/>
+<text x="516" y="294" font-size="11.8" fill="#c25014" text-anchor="start" font-weight="700">奖励：每走一步 −1</text>
+<text x="516" y="322" font-size="10.5" fill="#1e293b" text-anchor="start">证明成功给终局奖励；</text>
+<text x="516" y="346" font-size="10.5" fill="#1e293b" text-anchor="start">每多执行一步 tactic 扣 1，</text>
+<text x="516" y="370" font-size="10.5" fill="#1e293b" text-anchor="start">于是模型偏好更短的证明。</text>
+<line x1="516.0" y1="390.0" x2="724.0" y2="390.0" stroke="#cbd5e1" stroke-width="1.0" stroke-linecap="round"/>
+<text x="516" y="414" font-size="10.5" fill="#475569" text-anchor="start">状态 = Lean 的 tactic state</text>
+<text x="516" y="438" font-size="10.5" fill="#475569" text-anchor="start">动作 = 一条 tactic</text>
+<text x="516" y="462" font-size="10.5" fill="#475569" text-anchor="start">终点 = 内核验收通过</text>
+<rect x="20" y="492" width="720" height="62" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="38" y="518" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">读图顺序：从顶部目标出发，先看 OR 的三条候选 tactic，再看“have”把目标拆成两个必须同时证的子目标。</text>
+<text x="38" y="542" font-size="10.5" fill="#475569" text-anchor="start">图的分支数只是示意；真实搜索会同时展开成千上万个状态，并动态改变优先级。</text>
+</svg>

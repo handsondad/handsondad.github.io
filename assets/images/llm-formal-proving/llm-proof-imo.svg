@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="572" viewBox="0 0 760 572" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">2024年国际数学奥林匹克AI成绩分解图</title>
+<desc id="desc">左侧逐题列出六道题的题型与结果AlphaProof解出代数数论和最难的代数第六题AlphaGeometry2解出几何题两道组合题未解出右侧显示四题乘七分等于二十八分满分四十二分距二十九分金牌线一分底部指出每题耗两到三天测试时强化学习组合题因形式化困难和搜索爆炸失守说明会证仍受制于能否写成Lean与能否搜到。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="571" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">2024 IMO：AI 第一次摸到奖牌线</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">六题解出四题，28/42 分，距金牌线只差 1 分。</text>
+<rect x="20" y="78" width="440" height="54" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1.2"/>
+<text x="38" y="113" font-size="12.5" fill="#18794e" text-anchor="start" font-weight="700">P1</text>
+<rect x="78.0" y="95.0" width="42" height="20" rx="10.0" fill="#ffffff" stroke="#18794e" stroke-width="1" stroke-opacity="0.35"/>
+<text x="99.0" y="108.6" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="600">代数</text>
+<text x="178" y="114" font-size="11.2" fill="#1e293b" text-anchor="start">AlphaProof ✓</text>
+<rect x="20" y="140" width="440" height="54" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1.2"/>
+<text x="38" y="175" font-size="12.5" fill="#18794e" text-anchor="start" font-weight="700">P2</text>
+<rect x="78.0" y="157.0" width="42" height="20" rx="10.0" fill="#ffffff" stroke="#18794e" stroke-width="1" stroke-opacity="0.35"/>
+<text x="99.0" y="170.6" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="600">数论</text>
+<text x="178" y="176" font-size="11.2" fill="#1e293b" text-anchor="start">AlphaProof ✓</text>
+<rect x="20" y="202" width="440" height="54" rx="10" fill="#fee9e7" stroke="#b42318" stroke-width="1.2"/>
+<text x="38" y="237" font-size="12.5" fill="#b42318" text-anchor="start" font-weight="700">P3</text>
+<rect x="78.0" y="219.0" width="42" height="20" rx="10.0" fill="#ffffff" stroke="#b42318" stroke-width="1" stroke-opacity="0.35"/>
+<text x="99.0" y="232.6" font-size="10.5" fill="#b42318" text-anchor="middle" font-weight="600">组合</text>
+<text x="178" y="238" font-size="11.2" fill="#1e293b" text-anchor="start">未解出 ✗</text>
+<rect x="20" y="264" width="440" height="54" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1.2"/>
+<text x="38" y="299" font-size="12.5" fill="#18794e" text-anchor="start" font-weight="700">P4</text>
+<rect x="78.0" y="281.0" width="42" height="20" rx="10.0" fill="#ffffff" stroke="#18794e" stroke-width="1" stroke-opacity="0.35"/>
+<text x="99.0" y="294.6" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="600">几何</text>
+<text x="178" y="300" font-size="11.2" fill="#1e293b" text-anchor="start">AlphaGeometry 2 ✓</text>
+<rect x="20" y="326" width="440" height="54" rx="10" fill="#fee9e7" stroke="#b42318" stroke-width="1.2"/>
+<text x="38" y="361" font-size="12.5" fill="#b42318" text-anchor="start" font-weight="700">P5</text>
+<rect x="78.0" y="343.0" width="42" height="20" rx="10.0" fill="#ffffff" stroke="#b42318" stroke-width="1" stroke-opacity="0.35"/>
+<text x="99.0" y="356.6" font-size="10.5" fill="#b42318" text-anchor="middle" font-weight="600">组合</text>
+<text x="178" y="362" font-size="11.2" fill="#1e293b" text-anchor="start">未解出 ✗</text>
+<rect x="20" y="388" width="440" height="54" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1.2"/>
+<text x="38" y="423" font-size="12.5" fill="#18794e" text-anchor="start" font-weight="700">P6</text>
+<rect x="78.0" y="405.0" width="42" height="20" rx="10.0" fill="#ffffff" stroke="#18794e" stroke-width="1" stroke-opacity="0.35"/>
+<text x="99.0" y="418.6" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="600">代数</text>
+<text x="178" y="424" font-size="11.2" fill="#1e293b" text-anchor="start">AlphaProof ✓（最难）</text>
+<text x="38" y="462" font-size="10.5" fill="#475569" text-anchor="start">五道非几何题由专家手工形式化；几何题交给专门的几何系统。</text>
+<rect x="484" y="78" width="256" height="200" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<text x="502" y="106" font-size="12" fill="#1d6fa5" text-anchor="start" font-weight="700">分数怎么来的</text>
+<text x="502" y="140" font-size="15" fill="#1d6fa5" text-anchor="start" font-weight="700">4 题 × 7 分 = 28 分</text>
+<text x="502" y="172" font-size="10.8" fill="#1e293b" text-anchor="start">满分 42 分</text>
+<text x="502" y="198" font-size="10.8" fill="#1e293b" text-anchor="start">银牌区间</text>
+<text x="502" y="224" font-size="10.8" fill="#1e293b" text-anchor="start">金牌线 29 分</text>
+<text x="502" y="252" font-size="12" fill="#c25014" text-anchor="start" font-weight="700">只差 1 分</text>
+<rect x="484" y="294" width="256" height="148" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1.2"/>
+<text x="502" y="322" font-size="12" fill="#c25014" text-anchor="start" font-weight="700">代价与边界</text>
+<text x="502" y="350" font-size="10.5" fill="#1e293b" text-anchor="start">· 每题约 2–3 天测试时强化学习</text>
+<text x="502" y="374" font-size="10.5" fill="#1e293b" text-anchor="start">· 两道组合题失守</text>
+<text x="502" y="398" font-size="10.5" fill="#1e293b" text-anchor="start">· 形式化耗时远超人类 4.5 小时</text>
+<text x="502" y="426" font-size="10.5" fill="#1e293b" text-anchor="start">· 银牌 ≠ 就能拿金牌</text>
+<rect x="20" y="480" width="720" height="76" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="38" y="508" font-size="11" fill="#0f172a" text-anchor="start" font-weight="700">关键细节：第 6 题是当年最难的一题，600 多名选手中只有 5 人满分；AlphaProof 拿下了它，却卡在两道组合题上。</text>
+<text x="38" y="536" font-size="10.5" fill="#475569" text-anchor="start">难组合题既不好形式化，又容易搜索爆炸——这恰好说明“会证”仍受制于“能不能写成 Lean、能不能搜到”。</text>
+</svg>

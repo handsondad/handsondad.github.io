@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="566" viewBox="0 0 760 566" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">大模型形式化证明能力的四层机制总览图</title>
+<desc id="desc">四张卡片自上而下依次是自然语言数学预训练提供数学直觉约三千亿词元自动形式化把一百万道题放大成八千万条Lean命题验证器反馈的强化学习用二元奖励筛掉错误以及推理时的树搜索和测试时强化学习底部总结语料少不再是瓶颈因为环境可无限试错且立刻知道对错。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="565" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">模型没见过多少 Lean，凭什么会证数学？</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">答案不在某一层，而在四层叠加：直觉 → 翻译 → 验证 → 搜索。</text>
+<rect x="20" y="78" width="720" height="90" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="42" cy="104" r="11" fill="#ffffff" stroke="#1d6fa5" stroke-width="1.2"/>
+<text x="42" y="108" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">1</text>
+<text x="64" y="108" font-size="12.5" fill="#1d6fa5" text-anchor="start" font-weight="700">第一层  自然语言数学预训练</text>
+<text x="64" y="133" font-size="11" fill="#1e293b" text-anchor="start">先让模型“懂数学”：模式、套路、常见变形，绝大部分语料不是 Lean</text>
+<text x="64" y="155" font-size="10.8" fill="#1d6fa5" text-anchor="start">代表数据：约 3000 亿 tokens 代码与数学文本</text>
+<line x1="360.0" y1="168.0" x2="360.0" y2="178.0" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="20" y="180" width="720" height="90" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1.2"/>
+<circle cx="42" cy="206" r="11" fill="#ffffff" stroke="#18794e" stroke-width="1.2"/>
+<text x="42" y="210" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">2</text>
+<text x="64" y="210" font-size="12.5" fill="#18794e" text-anchor="start" font-weight="700">第二层  自动形式化放大语料</text>
+<text x="64" y="235" font-size="11" fill="#1e293b" text-anchor="start">把稀缺的人工 Lean 证明，换成人造但可检查的海量形式化题</text>
+<text x="64" y="257" font-size="10.8" fill="#18794e" text-anchor="start">代表数据：100 万道自然语言题 → 8000 万条 Lean 命题</text>
+<line x1="360.0" y1="270.0" x2="360.0" y2="280.0" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="20" y="282" width="720" height="90" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1.2"/>
+<circle cx="42" cy="308" r="11" fill="#ffffff" stroke="#c25014" stroke-width="1.2"/>
+<text x="42" y="312" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">3</text>
+<text x="64" y="312" font-size="12.5" fill="#c25014" text-anchor="start" font-weight="700">第三层  验证器反馈的强化学习</text>
+<text x="64" y="337" font-size="11" fill="#1e293b" text-anchor="start">把“看起来对”筛成“内核可检查”：裁判免费、精确、不会审美疲劳</text>
+<text x="64" y="359" font-size="10.8" fill="#c25014" text-anchor="start">代表数据：内核判定给反馈：AlphaProof 每步 −1，DeepSeek 用 1/0</text>
+<line x1="360.0" y1="372.0" x2="360.0" y2="382.0" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="20" y="384" width="720" height="90" rx="10" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.2"/>
+<circle cx="42" cy="410" r="11" fill="#ffffff" stroke="#6d28d9" stroke-width="1.2"/>
+<text x="42" y="414" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="700">4</text>
+<text x="64" y="414" font-size="12.5" fill="#6d28d9" text-anchor="start" font-weight="700">第四层  推理时的搜索与再来一次</text>
+<text x="64" y="439" font-size="11" fill="#1e293b" text-anchor="start">一次写不出就换路径、拆子目标；难题现场围绕变体专门练</text>
+<text x="64" y="461" font-size="10.8" fill="#6d28d9" text-anchor="start">代表数据：蒙特卡洛树搜索 + 测试时强化学习</text>
+<line x1="360.0" y1="474.0" x2="360.0" y2="484.0" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="20" y="482" width="720" height="66" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="38" y="508" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">一句话：Lean 语料少是事实；但被翻译放大、被验证器闭环、被搜索补偿，就不再是瓶颈。</text>
+<text x="38" y="534" font-size="10.5" fill="#475569" text-anchor="start">关键不是模型背了多少 Lean 语法，而是它置身于一个“可以无限试错且立刻知道对错”的环境。</text>
+</svg>

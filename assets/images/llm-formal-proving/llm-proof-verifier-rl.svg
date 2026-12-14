@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="598" viewBox="0 0 760 598" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">Lean验证器强化学习闭环图</title>
+<desc id="desc">四个节点顺时针连接语言模型采样候选证明交给Lean内核逐行检查内核给出通过为一失败为零的二元奖励再由GRPO依据组内相对奖励更新策略右下角对比聊天写诗缺少客观裁判强化学习信号主观昂贵左下角列出证明适合强化学习的三条理由底部给出约八万TPU天与每题两到三天的算力代价。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="597" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">验证器强化学习：一个不会看走眼的裁判</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">证明对内核而言非黑即白，奖励可以做到纯二元，信号几乎零成本。</text>
+<rect x="42" y="76" width="216" height="80" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<text x="150" y="106" font-size="12" fill="#1d6fa5" text-anchor="middle" font-weight="700">语言模型</text>
+<text x="150" y="134" font-size="10.8" fill="#1e293b" text-anchor="middle">采样一批候选证明</text>
+<rect x="322" y="76" width="216" height="80" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1.2"/>
+<text x="430" y="106" font-size="12" fill="#18794e" text-anchor="middle" font-weight="700">Lean 内核</text>
+<text x="430" y="134" font-size="10.8" fill="#1e293b" text-anchor="middle">逐行检查每一步</text>
+<rect x="322" y="252" width="216" height="80" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1.2"/>
+<text x="430" y="282" font-size="12" fill="#c25014" text-anchor="middle" font-weight="700">二元奖励</text>
+<text x="430" y="310" font-size="10.8" fill="#1e293b" text-anchor="middle">通过 1 / 失败 0</text>
+<rect x="42" y="252" width="216" height="80" rx="10" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.2"/>
+<text x="150" y="282" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="700">策略更新</text>
+<text x="150" y="310" font-size="10.8" fill="#1e293b" text-anchor="middle">GRPO：拉开组内差距</text>
+<line x1="262.0" y1="116.0" x2="316.0" y2="116.0" stroke="#1d6fa5" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<text x="289" y="100" font-size="10.5" fill="#1d6fa5" text-anchor="middle">候选</text>
+<line x1="430.0" y1="160.0" x2="430.0" y2="246.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="446" y="206" font-size="10.5" fill="#18794e" text-anchor="start">判定</text>
+<line x1="316.0" y1="292.0" x2="264.0" y2="292.0" stroke="#c25014" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-orange)"/>
+<text x="290" y="276" font-size="10.5" fill="#c25014" text-anchor="middle">奖励</text>
+<line x1="150.0" y1="246.0" x2="150.0" y2="164.0" stroke="#64748b" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<text x="166" y="206" font-size="10.5" fill="#475569" text-anchor="start">更新</text>
+<rect x="20" y="396" width="350" height="108" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="38" y="422" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">为什么证明特别适合强化学习</text>
+<text x="38" y="448" font-size="10.5" fill="#1e293b" text-anchor="start">· 判定免费：不用人标数据，内核就是裁判</text>
+<text x="38" y="470" font-size="10.5" fill="#1e293b" text-anchor="start">· 判定精确：不存在“差不多对”</text>
+<text x="38" y="492" font-size="10.5" fill="#1e293b" text-anchor="start">· 环境无限：题目和变体可以源源不断生成</text>
+<rect x="386" y="396" width="354" height="108" rx="10" fill="#fee9e7" stroke="#b42318" stroke-width="1.2"/>
+<text x="404" y="422" font-size="11.5" fill="#b42318" text-anchor="start" font-weight="700">对比：聊天、写诗为什么难这么练</text>
+<text x="404" y="448" font-size="10.5" fill="#1e293b" text-anchor="start">· 没有客观裁判，只能靠人类偏好打分</text>
+<text x="404" y="470" font-size="10.5" fill="#1e293b" text-anchor="start">· 同一个回答，不同人评价可能相反</text>
+<text x="404" y="492" font-size="10.5" fill="#1e293b" text-anchor="start">· 奖励主观、昂贵，还容易被“钻空子”</text>
+<rect x="20" y="520" width="720" height="62" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<text x="38" y="546" font-size="11" fill="#1d6fa5" text-anchor="start" font-weight="700">代价也很真实：AlphaProof 的主强化学习约用 8 万 TPU 天；最难的题在推理时还要跑 2–3 天。</text>
+<text x="38" y="570" font-size="10.5" fill="#475569" text-anchor="start">训练时每轮抽 256 道题、每题 32 个候选；早期还加结构性奖励，要求证明保留子目标分解的 have 结构。</text>
+</svg>
