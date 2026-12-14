@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="576" viewBox="0 0 760 576" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">石膏锯安全边界与正确操作图</title>
+<desc id="desc">左侧列出石膏锯的真实危险包括拖刀割伤停留过久烫伤骨突与薄肿皮肤风险断电后仍摆动右侧列出正确动作垂直进刀短促推拉常查温度吸尘冷却与患者不适立即停止底部给出文献损伤率百分之零点一二到百分之四点三以及六十五摄氏度一秒内可致部分厚度烧伤。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="575" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">“几乎不伤”不是“怎么锯都安全”</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">真正危险的是热、拖动、压力和骨突；规范操作把小概率风险继续压低。</text>
+<rect x="20" y="78" width="350" height="372" rx="10" fill="#fee9e7" stroke="#b42318" stroke-width="1.2"/>
+<text x="36" y="104" font-size="12" fill="#b42318" text-anchor="start" font-weight="700">危险清单</text>
+<text x="36" y="130" font-size="10.8" fill="#1e293b" text-anchor="start">拖着锯片划：锐齿会拖出划伤或裂口</text>
+<text x="36" y="154" font-size="10.8" fill="#1e293b" text-anchor="start">在同一处停太久：摩擦升温，可能造成烧伤</text>
+<text x="36" y="178" font-size="10.8" fill="#1e293b" text-anchor="start">压在骨突或薄肿皮肤上：衬垫不足，风险明显上升</text>
+<text x="36" y="202" font-size="10.8" fill="#1e293b" text-anchor="start">干粉、血浸敷料：硬化和摩擦都会变危险</text>
+<text x="36" y="226" font-size="10.8" fill="#1e293b" text-anchor="start">关机后仍摆动：断电后还会惯性摆动几秒</text>
+<rect x="390" y="78" width="350" height="372" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1.2"/>
+<text x="408" y="106" font-size="12" fill="#18794e" text-anchor="start" font-weight="700">安全动作清单</text>
+<circle cx="418.0" cy="136.0" r="9" fill="#e7f6ee" stroke="#18794e" stroke-width="1.0"/>
+<text x="418" y="140" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">1</text>
+<text x="438" y="144" font-size="10.8" fill="#1e293b" text-anchor="start">锯片与石膏面保持 90°</text>
+<circle cx="418.0" cy="184.0" r="9" fill="#e7f6ee" stroke="#18794e" stroke-width="1.0"/>
+<text x="418" y="188" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">2</text>
+<text x="438" y="192" font-size="10.8" fill="#1e293b" text-anchor="start">推入—退出，短促往复，不拖刀</text>
+<circle cx="418.0" cy="232.0" r="9" fill="#e7f6ee" stroke="#18794e" stroke-width="1.0"/>
+<text x="418" y="236" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">3</text>
+<text x="438" y="240" font-size="10.8" fill="#1e293b" text-anchor="start">分段切，频繁停一下让刀片降温</text>
+<circle cx="418.0" cy="280.0" r="9" fill="#e7f6ee" stroke="#18794e" stroke-width="1.0"/>
+<text x="418" y="284" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">4</text>
+<text x="438" y="288" font-size="10.8" fill="#1e293b" text-anchor="start">用吸尘或用吸尘装置降低粉尘与温度</text>
+<circle cx="418.0" cy="328.0" r="9" fill="#e7f6ee" stroke="#18794e" stroke-width="1.0"/>
+<text x="418" y="332" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">5</text>
+<text x="438" y="336" font-size="10.8" fill="#1e293b" text-anchor="start">骨突处绕开，薄肿皮肤格外小心</text>
+<circle cx="418.0" cy="376.0" r="9" fill="#e7f6ee" stroke="#18794e" stroke-width="1.0"/>
+<text x="418" y="380" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">6</text>
+<text x="438" y="384" font-size="10.8" fill="#1e293b" text-anchor="start">患者说疼或不适立刻停</text>
+<rect x="20" y="470" width="720" height="86" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="38" y="498" font-size="11.8" fill="#0f172a" text-anchor="start" font-weight="700">用文献把边界钉住</text>
+<text x="38" y="526" font-size="10.8" fill="#1e293b" text-anchor="start">系统综述给出的拆石膏损伤率约 0.12%–4.3%；65°C 接触 1 秒以内即可造成部分厚度烧伤。</text>
+<text x="38" y="550" font-size="10.8" fill="#b42318" text-anchor="start" font-weight="700">所以正确说法是“正确使用时很少伤到皮肤”，不是“任何情况下都伤不到”。</text>
+</svg>

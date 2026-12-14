@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">石膏锯与圆锯工作原理全景对比图</title>
+<desc id="desc">左侧圆锯整圈旋转刃口连续划过材料右侧石膏锯小角度往复摆动底部对比硬脆石膏跟不上振动被震裂磨开与柔软皮肤跟着振动相对运动很小最后强调石膏锯不识别材料只利用材料力学性格差异。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="513" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">拆石膏的锯，为什么让人害怕却很少割伤人</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">它不靠芯片识别材料，而是让硬脆材料和柔软皮肤对同一振动给出不同回答。</text>
+<rect x="20" y="78" width="350" height="198" rx="10" fill="#fee9e7" stroke="#b42318" stroke-width="1.2"/>
+<text x="38" y="106" font-size="12.5" fill="#b42318" text-anchor="start" font-weight="700">木工圆锯：整圈旋转</text>
+<circle cx="128.0" cy="176.0" r="48" fill="#ffffff" stroke="#b42318" stroke-width="1.6"/>
+<circle cx="128.0" cy="176.0" r="12" fill="#fee9e7" stroke="#b42318" stroke-width="1.2"/>
+<line x1="170.0" y1="176.0" x2="180.0" y2="176.0" stroke="#b42318" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="164.4" y1="197.0" x2="173.0" y2="202.0" stroke="#b42318" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="149.0" y1="212.4" x2="154.0" y2="221.0" stroke="#b42318" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="128.0" y1="218.0" x2="128.0" y2="228.0" stroke="#b42318" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="107.0" y1="212.4" x2="102.0" y2="221.0" stroke="#b42318" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="91.6" y1="197.0" x2="83.0" y2="202.0" stroke="#b42318" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="86.0" y1="176.0" x2="76.0" y2="176.0" stroke="#b42318" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="91.6" y1="155.0" x2="83.0" y2="150.0" stroke="#b42318" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="107.0" y1="139.6" x2="102.0" y2="131.0" stroke="#b42318" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="128.0" y1="134.0" x2="128.0" y2="124.0" stroke="#b42318" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="149.0" y1="139.6" x2="154.0" y2="131.0" stroke="#b42318" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="164.4" y1="155.0" x2="173.0" y2="150.0" stroke="#b42318" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="128.0" y1="176.0" x2="192.0" y2="176.0" stroke="#b42318" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr-red)"/>
+<text x="202" y="160" font-size="10.8" fill="#b42318" text-anchor="start">刃口连续划过</text>
+<text x="202" y="186" font-size="10.8" fill="#1e293b" text-anchor="start">相对运动大</text>
+<text x="38" y="244" font-size="10.8" fill="#b42318" text-anchor="start" font-weight="700">遇到皮肤：照常切过去</text>
+<text x="38" y="264" font-size="10.5" fill="#64748b" text-anchor="start">所以圆锯必须靠护罩和距离防护</text>
+<rect x="390" y="78" width="350" height="198" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1.2"/>
+<text x="408" y="106" font-size="12.5" fill="#18794e" text-anchor="start" font-weight="700">石膏锯：小角度来回摆</text>
+<circle cx="470.0" cy="206.0" r="9" fill="#18794e" stroke="#18794e" stroke-width="1.0"/>
+<line x1="470.0" y1="206.0" x2="650.0" y2="126.0" stroke="#18794e" stroke-width="3.0" stroke-linecap="round"/>
+<line x1="470.0" y1="206.0" x2="650.0" y2="182.0" stroke="#18794e" stroke-width="3.0" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="650.0" y1="126.0" x2="650.0" y2="182.0" stroke="#c25014" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-orange)"/>
+<text x="408" y="244" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="700">遇到皮肤：皮肤跟着抖</text>
+<text x="408" y="264" font-size="10.5" fill="#64748b" text-anchor="start">相对运动小，剪切力上不去</text>
+<line x1="186.0" y1="178.0" x2="214.0" y2="178.0" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<text x="200" y="166" font-size="10.5" fill="#64748b" text-anchor="middle">不同</text>
+<rect x="20" y="298" width="350" height="104" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1.2"/>
+<circle cx="44" cy="326" r="10.5" fill="#ffffff" stroke="#c25014" stroke-width="1.2"/>
+<text x="44" y="330" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="700">1</text>
+<text x="64" y="330" font-size="11.8" fill="#c25014" text-anchor="start" font-weight="700">硬脆石膏</text>
+<text x="38" y="356" font-size="10.8" fill="#1e293b" text-anchor="start">跟不上振动 → 微裂纹扩展 → 被震裂磨开</text>
+<text x="38" y="382" font-size="10.5" fill="#c25014" text-anchor="start">关键词：脆断、磨蚀、损伤累积</text>
+<rect x="390" y="298" width="350" height="104" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="414" cy="326" r="10.5" fill="#ffffff" stroke="#1d6fa5" stroke-width="1.2"/>
+<text x="414" y="330" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">2</text>
+<text x="434" y="330" font-size="11.8" fill="#1d6fa5" text-anchor="start" font-weight="700">柔软皮肤</text>
+<text x="408" y="356" font-size="10.8" fill="#1e293b" text-anchor="start">跟着振动 → 能量被变形吸收 → 相对运动很小</text>
+<text x="408" y="382" font-size="10.5" fill="#1d6fa5" text-anchor="start">关键词：随动、弹性、剪切力不足</text>
+<rect x="20" y="420" width="720" height="72" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="38" y="448" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">一句话：石膏锯不认识“石膏”和“肉”，它只是让两种材料的力学性格暴露出来。</text>
+<text x="38" y="474" font-size="10.8" fill="#475569" text-anchor="start">理解这一点，就能明白它为什么安全，也能明白它为什么不是绝对安全。</text>
+</svg>

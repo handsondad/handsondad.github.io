@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="530" viewBox="0 0 760 530" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">石膏锯高频微幅运动换算图</title>
+<desc id="desc">左侧画出摆动的刃口并用半径与角幅计算峰峰值行程半径二十毫米单边角幅一度约零点七毫米右侧波形把每分钟五千到两万次换算成八十三到三百三十三赫兹周期三到十二毫秒并说明厂商口径差异底部解释口径不一不影响共同数量级。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="529" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">把“高频微幅”换成能读懂的数字</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">公开资料口径不完全一致，但共同点很清楚：次数多、角度小、刃口不转圈。</text>
+<rect x="20" y="78" width="340" height="300" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<text x="38" y="106" font-size="12.2" fill="#1d6fa5" text-anchor="start" font-weight="700">刃口在走一小段弧</text>
+<circle cx="104.0" cy="258.0" r="9" fill="#1d6fa5" stroke="#1d6fa5" stroke-width="1.0"/>
+<line x1="104.0" y1="258.0" x2="292.0" y2="142.0" stroke="#1d6fa5" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="104.0" y1="258.0" x2="292.0" y2="206.0" stroke="#1d6fa5" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="292.0" y1="142.0" x2="292.0" y2="206.0" stroke="#c25014" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-orange)"/>
+<text x="188" y="176" font-size="11.5" fill="#c25014" text-anchor="middle">摆角 θ</text>
+<text x="104" y="286" font-size="10.5" fill="#1d6fa5" text-anchor="middle">转轴</text>
+<line x1="104.0" y1="258.0" x2="210.0" y2="258.0" stroke="#cbd5e1" stroke-width="1.0" stroke-linecap="round"/>
+<text x="210" y="276" font-size="10.5" fill="#64748b" text-anchor="middle">半径 r</text>
+<text x="38" y="322" font-size="10.8" fill="#1e293b" text-anchor="start">若 θ 是单边角幅，刃口峰峰值 ≈ 2rθ（θ 用弧度）</text>
+<text x="38" y="350" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="700">举例：r = 20 mm，θ = 1° → 约 0.70 mm</text>
+<rect x="380" y="78" width="360" height="300" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="398" y="106" font-size="12.2" fill="#0f172a" text-anchor="start" font-weight="700">一分钟多少次？</text>
+<polyline points="398.0,190.0 403.3,173.0 408.6,160.6 413.9,156.0 419.2,160.6 424.5,173.0 429.8,190.0 435.1,207.0 440.4,219.4 445.7,224.0 451.0,219.4 456.3,207.0 461.6,190.0 466.9,173.0 472.2,160.6 477.5,156.0 482.8,160.6 488.1,173.0 493.4,190.0 498.7,207.0 504.0,219.4 509.3,224.0 514.6,219.4 519.9,207.0 525.2,190.0 530.5,173.0 535.8,160.6 541.1,156.0 546.4,160.6 551.7,173.0 557.0,190.0 562.3,207.0 567.6,219.4 572.9,224.0 578.2,219.4 583.5,207.0 588.8,190.0 594.1,173.0 599.4,160.6 604.7,156.0 610.0,160.6 615.3,173.0 620.6,190.0 625.9,207.0 631.2,219.4 636.5,224.0 641.8,219.4 647.1,207.0 652.4,190.0 657.7,173.0 663.0,160.6 668.3,156.0 673.6,160.6 678.9,173.0 684.2,190.0 689.5,207.0 694.8,219.4 700.1,224.0 705.4,219.4 710.7,207.0 716.0,190.0" fill="none" stroke="#1d6fa5" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="398.0" y1="190.0" x2="718.0" y2="190.0" stroke="#cbd5e1" stroke-width="1.0" stroke-linecap="round"/>
+<text x="398" y="236" font-size="11.2" fill="#1d6fa5" text-anchor="start" font-weight="700">5000–20000 次/分</text>
+<text x="398" y="262" font-size="10.8" fill="#1e293b" text-anchor="start">≈ 83–333 Hz，周期约 3–12 ms</text>
+<text x="398" y="288" font-size="10.8" fill="#1e293b" text-anchor="start">厂商另给 &gt;12500 次/分、3–5°</text>
+<text x="398" y="314" font-size="10.5" fill="#64748b" text-anchor="start">差异可能来自机型与摆角定义</text>
+<text x="398" y="346" font-size="11" fill="#18794e" text-anchor="start" font-weight="700">共同点：高频、微幅、不旋转</text>
+<rect x="20" y="400" width="720" height="108" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1.2"/>
+<text x="38" y="428" font-size="11.8" fill="#c25014" text-anchor="start" font-weight="700">为什么“口径不一”反而值得写出来</text>
+<text x="38" y="456" font-size="10.8" fill="#1e293b" text-anchor="start">科普文常给 1–2°，厂商页面给 3–5°；前者可能指单边角幅，后者可能指总摆角，也可能只是机型不同。</text>
+<text x="38" y="482" font-size="10.8" fill="#1e293b" text-anchor="start">本文只用它们共同支持的数量级：几十到几百赫兹、毫米以下到几毫米的刃口行程。</text>
+</svg>
