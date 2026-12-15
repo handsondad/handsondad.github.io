@@ -102,6 +102,25 @@ def _verify() -> None:
     assert all(a < b for a, b in zip(curve_7b, curve_671))
     # 对数轴刻度：4 到 12 共 8 个数量级
     assert math.log10(formal_problems) < math.log10(pretrain_tokens)
+    # 同一单位才可比：约 500 万 tactic 词元 / 约 3000 亿预训练词元。
+    assert pretrain_tokens / 5_000_000 == 60_000
+    # 奇数平方：n=2k+1 时 n^2 = 8m+1。抽查 3、5、7。
+    for n in (3, 5, 7, 9):
+        assert n % 2 == 1 and n * n % 8 == 1
+    # GRPO 教学组：奖励 1,0,1,0，均值 0.5，标准差 0.5，优势为 ±1。
+    rewards = (1, 0, 1, 0)
+    mean = sum(rewards) / len(rewards)
+    var = sum((r - mean) ** 2 for r in rewards) / len(rewards)
+    std = var**0.5
+    advantages = tuple((r - mean) / std for r in rewards)
+    assert abs(mean - 0.5) < 1e-9 and abs(std - 0.5) < 1e-9
+    assert advantages == (1.0, -1.0, 1.0, -1.0)
+    # pass@k 无偏估计：n=5、c=2、k=2 时为 1 - C(3,2)/C(5,2) = 0.7。
+    assert math.comb(3, 2) == 3 and math.comb(5, 2) == 10
+    assert abs(1 - 3 / 10 - 0.7) < 1e-12
+    # AND 节点取最小回报：(-3, -40) 的最小值比均衡拆分 (-8, -6) 更差。
+    assert min(-3, -40) == -40 and min(-8, -6) == -8
+    assert min(-8, -6) > min(-3, -40)
     assert 4 < math.log10(30_000) < 12
 
 

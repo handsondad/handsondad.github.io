@@ -114,6 +114,31 @@ def _verify() -> None:
     assert abs(steady * RATED_SPEED / 1000 - 12.2625) < 1e-6
     assert abs(peak * RATED_SPEED / 1000 - 22.0125) < 1e-6
     assert abs(0.5 * RATED_SPEED * RATED_SPEED / ACCEL - 3.125) < 1e-9
+    # 解析积分：加加速 1 s、匀加速 1.5 s、减加速 1 s。
+    s1 = JERK * 1.0**3 / 6
+    v1 = 0.5 * JERK * 1.0**2
+    t2 = RATED_SPEED / ACCEL - 1.0
+    s2 = v1 * t2 + 0.5 * ACCEL * t2**2
+    v2 = v1 + ACCEL * t2
+    s3 = v2 * 1.0 + 0.5 * ACCEL * 1.0**2 - JERK * 1.0**3 / 6
+    assert abs(s1 - 1 / 6) < 1e-9
+    assert abs(s2 - 1.875) < 1e-9
+    assert abs(s3 - 7 / 3) < 1e-9
+    assert abs(s1 + s2 + s3 - 4.375) < 1e-9
+    # 2.5 m/s 渐进式安全钳：动作速度窗口，以及 0.2g–1g 的平均制停距离（按下限速度算）。
+    v_trip_lo = 1.15 * RATED_SPEED
+    v_trip_hi = 1.25 * RATED_SPEED + 0.25
+    assert abs(v_trip_lo - 2.875) < 1e-9
+    assert abs(v_trip_hi - 3.375) < 1e-9
+    s_stop_1g = v_trip_lo**2 / (2 * G)
+    s_stop_02g = v_trip_lo**2 / (2 * 0.2 * G)
+    assert abs(s_stop_1g - 0.4213) < 0.001
+    assert abs(s_stop_02g - 2.106) < 0.002
+    # 1:1、6 根、0.62 kg/m、行程 60 m：单侧绳重与全程张力差摆幅。
+    rope_one_side = 6 * 0.62 * 60
+    rope_swing = 2 * rope_one_side
+    assert abs(rope_one_side - 223.2) < 1e-9
+    assert abs(rope_swing - 446.4) < 1e-9
 
 
 # ---------------------------------------------------------------------------
@@ -356,9 +381,9 @@ def build_motion() -> str:
         "这段走过 3.13 m",
     ], SLATE, SLATE_SOFT))
     els.extend(_box(264, 350, 220, 128, "加了加加速限制", [
-        "加速度用 1 s 从 0 升到 1 m/s²",
-        "到 2.5 m/s 需 3.5 s",
-        "这段走过约 4.38 m",
+        "三段：0.17 + 1.88 + 2.33 m",
+        "合计 4.38 m，用时 3.5 s",
+        "加速度连续，没有尖角",
     ], BLUE, BLUE_SOFT))
     els.extend(_box(504, 350, 232, 128, "为什么值得多花 1 s", [
         "冲击感（jerk）被限住",
@@ -367,7 +392,7 @@ def build_motion() -> str:
     ], GREEN, GREEN_SOFT))
     els.append(txt(24, 500, "本例取额定速度 2.5 m/s、加速度 1.0 m/s²、加加速度 1.0 m/s³；数值由分段积分得到，不是手绘示意。", size=10.5, color=INK, weight="700"))
     return figure(522, "电梯S曲线速度加速度与乘梯舒适感示意图",
-        "上方坐标图画出一台额定速度2点5米每秒电梯的速度曲线蓝色实线和加速度曲线橙色虚线加速度用1秒从0升到1米每二次方秒再降回0下方三个卡片对比简单梯形曲线2点5秒走过3点13米与加加加速限制后3点5秒走过约4点38米并说明后者冲击感更小平层仍由位置闭环保证。",
+        "上方坐标图画出一台额定速度2点5米每秒电梯的速度曲线蓝色实线和加速度曲线橙色虚线加速度用1秒从0升到1米每二次方秒再降回0下方三个卡片对比简单梯形曲线2点5秒走过3点13米与加加加速限制后三段位移0点17加1点88加2点33米合计4点38米用时3点5秒并说明加速度连续平层仍由位置闭环保证。",
         els)
 
 

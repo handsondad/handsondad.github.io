@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="516" viewBox="0 0 760 516" role="img" aria-labelledby="title desc" lang="zh-CN">
-<title id="title">石膏脆断与皮肤弹性应力应变示意图</title>
-<desc id="desc">坐标图对比石膏与皮肤的应力应变行为石膏曲线短而陡达到峰值后脆断皮肤曲线长而弯加载卸载形成滞回示意说明脆断是未经明显变形就断裂皮肤靠大变形吸收能量并声明曲线不是实测数据。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">石膏锯刃口行程与皮肤可让位移、绷带屈服位移对照图</title>
+<desc id="desc">三行横条按十毫米标距比较可让位移。皮肤取百分之二十应变得到二毫米，刃口在半径二十毫米、单边一度时行程约零点七毫米，市售石膏绷带按百分之零点三零二的拉伸屈服应变只有零点零三毫米。橙色虚线标出行程，它落在皮肤可让位移之内、绷带屈服位移之外。底部说明行程约为屈服位移的二十三倍，并提醒标距是教学尺子、闭合石膏壳比自由试片更难随动。</desc>
 <defs>
   <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
     <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
@@ -30,25 +30,34 @@
     stroke-linejoin: round;
   }
 </style>
-<rect x="0.5" y="0.5" width="759" height="515" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
-<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">一张应力—应变图，看懂“脆”和“软”</text>
-<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">横轴是能拉长多少，纵轴是内部抗力有多大；曲线形状决定材料怎样回应振动。</text>
-<line x1="96.0" y1="368.0" x2="680.0" y2="368.0" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
-<line x1="96.0" y1="368.0" x2="96.0" y2="96.0" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
-<text x="676.0" y="392.0" font-size="10.8" fill="#64748b" text-anchor="end">应变 ε →</text>
-<text x="84.0" y="94.0" font-size="10.8" fill="#64748b" text-anchor="end">应力 σ</text>
-<polyline points="96,368 120,278 144,190 168,122 192,88" fill="none" stroke="#c25014" stroke-width="3"/>
-<circle cx="192.0" cy="88.0" r="5" fill="#c25014" stroke="#ffffff" stroke-width="1.2"/>
-<line x1="184.0" y1="82.0" x2="200.0" y2="96.0" stroke="#c25014" stroke-width="1.8" stroke-linecap="round"/>
-<line x1="200.0" y1="82.0" x2="184.0" y2="96.0" stroke="#c25014" stroke-width="1.8" stroke-linecap="round"/>
-<text x="208" y="96" font-size="11.2" fill="#c25014" text-anchor="start" font-weight="700">石膏：几乎不屈服，直接脆断</text>
-<text x="208" y="120" font-size="10.8" fill="#1e293b" text-anchor="start">微裂纹一扩展，就很难停下来</text>
-<path d="M96,368 L150,350 L210,330 L270,306 L330,274 L390,236 L450,196 L510,158 L570,128 L630,112" fill="none" stroke="#1d6fa5" stroke-width="3"/>
-<path d="M630,150 L570,168 L510,200 L450,238 L390,274 L330,306 L270,330 L210,348 L150,360 L96,368" fill="none" stroke="#1d6fa5" stroke-width="1.6" stroke-dasharray="6 5"/>
-<text x="300" y="320" font-size="11.2" fill="#1d6fa5" text-anchor="start" font-weight="700">皮肤：大变形、可恢复</text>
-<text x="300" y="344" font-size="10.8" fill="#1e293b" text-anchor="start">加载—卸载之间吸收能量（示意）</text>
-<rect x="20" y="408" width="720" height="88" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
-<text x="38" y="436" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">读图关键：石膏走不了多远就断；皮肤能拉长、回弹，把振动能量耗在变形里。</text>
-<text x="38" y="464" font-size="10.8" fill="#475569" text-anchor="start">曲线只表达力学性格，不按真实比例，也不是某台石膏锯或某块皮肤的实测数据。</text>
-<text x="38" y="488" font-size="10.5" fill="#475569" text-anchor="start">脆断指材料未经明显变形就断裂；裂纹会在应力集中处扩展，直到剩余截面撑不住。</text>
+<rect x="0.5" y="0.5" width="759" height="539" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">同一段 0.70 mm 行程，谁让得出、谁已经屈服</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">三行都按 10 mm 标距换算。虚线是刃口行程，看它落在皮肤可让位移的左边、绷带屈服位移的右边。</text>
+<rect x="24" y="78" width="712" height="292" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="280.0" y1="118.0" x2="280.0" y2="330.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<line x1="280.0" y1="322.0" x2="280.0" y2="334.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<text x="280.0" y="352" font-size="10.5" fill="#64748b" text-anchor="middle">0</text>
+<line x1="413.6" y1="322.0" x2="413.6" y2="334.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<text x="413.6" y="352" font-size="10.5" fill="#64748b" text-anchor="middle">0.7</text>
+<line x1="547.3" y1="322.0" x2="547.3" y2="334.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<text x="547.3" y="352" font-size="10.5" fill="#64748b" text-anchor="middle">1.4</text>
+<line x1="680.9" y1="322.0" x2="680.9" y2="334.0" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+<text x="680.9" y="352" font-size="10.5" fill="#64748b" text-anchor="middle">2.1</text>
+<text x="700.0" y="352" font-size="10.5" fill="#64748b" text-anchor="end">mm</text>
+<text x="40" y="144" font-size="12" fill="#18794e" text-anchor="start" font-weight="700">皮肤可让  2.0 mm</text>
+<text x="40" y="166" font-size="10.5" fill="#64748b" text-anchor="start">10 mm 段 × 20% 应变</text>
+<rect x="280.0" y="134.0" width="381.8" height="22" rx="4" fill="#e7f6ee" stroke="#18794e" stroke-width="1.4"/>
+<text x="40" y="208" font-size="12" fill="#c25014" text-anchor="start" font-weight="700">刃口行程  0.70 mm</text>
+<text x="40" y="230" font-size="10.5" fill="#64748b" text-anchor="start">半径 20 mm，单边 1°</text>
+<rect x="280.0" y="198.0" width="133.6" height="22" rx="4" fill="#fef1e8" stroke="#c25014" stroke-width="1.4"/>
+<text x="40" y="272" font-size="12" fill="#b42318" text-anchor="start" font-weight="700">绷带屈服  0.030 mm</text>
+<text x="40" y="294" font-size="10.5" fill="#64748b" text-anchor="start">10 mm 段 × 0.302% 应变</text>
+<rect x="280.0" y="262.0" width="6.0" height="22" rx="4" fill="#fee9e7" stroke="#b42318" stroke-width="1.4"/>
+<line x1="413.6" y1="128.0" x2="413.6" y2="318.0" stroke="#c25014" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="413.6" y="112" font-size="10.5" fill="#c25014" text-anchor="middle" font-weight="700">行程 0.70 mm</text>
+<rect x="24" y="386" width="712" height="132" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="414" font-size="12" fill="#0f172a" text-anchor="start" font-weight="700">先看虚线落在哪：皮肤那一行还没到头，绷带那一行早就过了屈服。</text>
+<text x="40" y="442" font-size="11.5" fill="#1e293b" text-anchor="start">0.70 / 0.030 ≈ 23：这段行程大约是市售绷带拉伸屈服位移的 23 倍。</text>
+<text x="40" y="468" font-size="11.5" fill="#1e293b" text-anchor="start">2.0 / 0.70 ≈ 2.9：皮肤按 20% 应变还能再让，行程装在失败应变均值 54% 的内侧。</text>
+<text x="40" y="494" font-size="10.5" fill="#64748b" text-anchor="start">10 mm 标距是为了放上同一把尺，不是测到的接触长度；壳体比自由试片更难跟着平移。</text>
 </svg>

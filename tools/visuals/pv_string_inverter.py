@@ -123,6 +123,16 @@ def _verify() -> None:
     # Boost duty: Vout = Vin/(1-D) => D = 1 - Vin/Vout
     assert abs((1 - 320 / 400) - 0.2) < 1e-12
     assert abs((1 - 384 / 400) - 0.04) < 1e-12
+    # 单相母线：能量摆幅 P/ω = 2 C V δ，P=3000 W，V=400 V，δ=10 V，f=50 Hz。
+    p_w, v_dc, delta_v, f_hz = 3000.0, 400.0, 10.0, 50.0
+    omega = 2 * math.pi * f_hz
+    c_f = p_w / (2 * omega * v_dc * delta_v)
+    assert abs(c_f - 3 / (800 * math.pi)) < 1e-12
+    assert abs(c_f * 1e6 - 1190) < 5
+    energy = p_w / omega
+    assert abs(energy - 2 * c_f * v_dc * delta_v) < 1e-6
+    assert abs(0.5 * c_f * v_dc * v_dc - 95.5) < 0.2
+    assert abs(energy - 9.55) < 0.05
 
 
 # ---------------------------------------------------------------------------

@@ -121,6 +121,22 @@ def _verify() -> None:
     assert ecc_mul(40, G) == ecc_mul(40 % 19, G) == (13, 7)
     assert math.isclose(256 / 2, 128)
 
+    def slope(p1, p2):
+        if p1 == p2:
+            return ((3 * p1[0] * p1[0] + A) * inv(2 * p1[1])) % P
+        return ((p2[1] - p1[1]) * inv(p2[0] - p1[0])) % P
+
+    g2 = ecc_add(G, G)
+    g4 = ecc_add(g2, g2)
+    g8 = ecc_add(g4, g4)
+    g12 = ecc_add(g8, g4)
+    assert g2 == (13, 7) and slope(G, G) == 6
+    assert g4 == (10, 11) and slope(g2, g2) == 6
+    assert g8 == (16, 4) and slope(g4, g4) == 6
+    assert g12 == (7, 11) and slope(g8, g4) == 13
+    assert ecc_add(g12, G) == (9, 1) and slope(g12, G) == 11
+    assert (143 - 8 * 17) == 7 and (113 - 6 * 17) == 11
+
 
 # ---------------------------------------------------------------------------
 # 1. 全景：从曲线到密码锁

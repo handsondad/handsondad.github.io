@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="522" viewBox="0 0 760 522" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">电梯S曲线速度加速度与乘梯舒适感示意图</title>
-<desc id="desc">上方坐标图画出一台额定速度2点5米每秒电梯的速度曲线蓝色实线和加速度曲线橙色虚线加速度用1秒从0升到1米每二次方秒再降回0下方三个卡片对比简单梯形曲线2点5秒走过3点13米与加加加速限制后3点5秒走过约4点38米并说明后者冲击感更小平层仍由位置闭环保证。</desc>
+<desc id="desc">上方坐标图画出一台额定速度2点5米每秒电梯的速度曲线蓝色实线和加速度曲线橙色虚线加速度用1秒从0升到1米每二次方秒再降回0下方三个卡片对比简单梯形曲线2点5秒走过3点13米与加加加速限制后三段位移0点17加1点88加2点33米合计4点38米用时3点5秒并说明加速度连续平层仍由位置闭环保证。</desc>
 <defs>
   <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
     <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
@@ -62,9 +62,9 @@
 <rect x="264" y="350" width="220" height="128" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="276" y="362" width="196" height="28" rx="7" fill="#eaf4fb"/>
 <text x="374.0" y="381" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">加了加加速限制</text>
-<text x="282" y="408" font-size="10.5" fill="#1e293b" text-anchor="start">加速度用 1 s 从 0 升到 1 m/s²</text>
-<text x="282" y="432" font-size="10.5" fill="#1e293b" text-anchor="start">到 2.5 m/s 需 3.5 s</text>
-<text x="282" y="456" font-size="10.5" fill="#1e293b" text-anchor="start">这段走过约 4.38 m</text>
+<text x="282" y="408" font-size="10.5" fill="#1e293b" text-anchor="start">三段：0.17 + 1.88 + 2.33 m</text>
+<text x="282" y="432" font-size="10.5" fill="#1e293b" text-anchor="start">合计 4.38 m，用时 3.5 s</text>
+<text x="282" y="456" font-size="10.5" fill="#1e293b" text-anchor="start">加速度连续，没有尖角</text>
 <rect x="504" y="350" width="232" height="128" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="516" y="362" width="208" height="28" rx="7" fill="#e7f6ee"/>
 <text x="620.0" y="381" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="700">为什么值得多花 1 s</text>

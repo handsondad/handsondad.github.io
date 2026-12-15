@@ -65,6 +65,12 @@ def _verify() -> None:
     # 每颗牙六位点这类无关断言不能出现；这里只校验链路环节数。
     chain = ["PLM", "CRM", "ERP", "SRM", "MES", "WMS", "QMS"]
     assert len(chain) == 7 and len(set(chain)) == 7
+    # SO-2026-8841：200 台里 50 台在制用旧料，新料需求 150；隔离库存不能抵扣。
+    order, wip, isolated, reel = 200, 50, 30, 5000
+    new_boards = order - wip
+    assert new_boards == 150
+    assert new_boards - isolated == 120
+    assert new_boards * reel == 750_000
 
 
 # ---------------------------------------------------------------------------

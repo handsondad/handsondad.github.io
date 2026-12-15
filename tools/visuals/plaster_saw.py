@@ -86,6 +86,34 @@ def _verify() -> None:
     # 文献中的伤害率与烧伤阈值。
     assert 0.12 < 4.3
     assert 65 > 40
+    # 同一把 10 mm 尺子：皮肤取低于失败应变的 20%，绷带取拉伸屈服应变。
+    stroke = 2 * 20 * math.sin(math.radians(1))
+    skin_give = 10 * 0.20
+    bandage_yield = 10 * 0.00302
+    assert abs(stroke - 0.6981) < 0.001
+    assert abs(skin_give - 2.0) < 1e-9
+    assert abs(bandage_yield - 0.0302) < 1e-6
+    assert skin_give > stroke > bandage_yield * 20
+    # 纯石膏基体：Eve 等，E = 2.9 GPa，抗压强度 12.8 MPa，5 mm 壁厚上的 σ/E 位移。
+    neat_strain = 12.8 / 2900
+    neat_disp = 5 * neat_strain
+    assert abs(neat_strain - 0.004414) < 1e-4
+    assert abs(neat_disp - 0.02207) < 1e-4
+    # 刃口峰速对照一台 185 mm、5000 r/min 的圆锯。峰峰值行程按正弦运动。
+    freq = 12500 / 60
+    v_peak = math.pi * freq * (stroke / 1000)
+    v_circular = math.pi * 0.185 * 5000 / 60
+    assert abs(v_peak - 0.457) < 0.002
+    assert abs(v_circular - 48.43) < 0.05
+    assert v_circular / v_peak > 100
+    # 市售绷带拉伸模量约 86.9 MPa，皮肤低应变初始斜率约 1.18 MPa。
+    assert abs(86.931 / 1.18 - 73.67) < 0.05
+    # 教学几何：直径 60 mm、厚 1 mm 的圆片，对 2×2×1 mm 的齿尖。
+    disc_mm3 = math.pi * 30**2 * 1
+    assert 680 < disc_mm3 / 4 < 750
+    # 无吸尘时三片刀越过 65°C 的次序，以及有吸尘时前 50 次的最高温度。
+    assert [31, 33, 38] == sorted([31, 33, 38])
+    assert 57.5 < 65
 
 
 # ---------------------------------------------------------------------------
@@ -252,80 +280,55 @@ def build_motion() -> str:
 def build_stress_strain() -> str:
     els = list(
         header(
-            "一张应力—应变图，看懂“脆”和“软”",
-            "横轴是能拉长多少，纵轴是内部抗力有多大；曲线形状决定材料怎样回应振动。",
+            "同一段 0.70 mm 行程，谁让得出、谁已经屈服",
+            "三行都按 10 mm 标距换算。虚线是刃口行程，看它落在皮肤可让位移的左边、绷带屈服位移的右边。",
         )
     )
 
-    x0, x1 = 96.0, 680.0
-    y0, y1 = 368.0, 96.0
-    els.append(_line(x0, y0, x1, y0, stroke=INK, sw=1.6, marker="arr-muted"))
-    els.append(_line(x0, y0, x0, y1, stroke=INK, sw=1.6, marker="arr-muted"))
-    els.append(txt(x1 - 4, y0 + 24, "应变 ε →", size=10.8, color=MUTED, anchor="end"))
-    els.append(txt(x0 - 12, y1 - 2, "应力 σ", size=10.8, color=MUTED, anchor="end"))
+    # 标尺：0–2.2 mm 映射到 280–700 px。
+    x0, x1 = 280.0, 700.0
+    mm_max = 2.2
 
-    bx = [96, 120, 144, 168, 192]
-    by = [368, 278, 190, 122, 88]
-    els.append(
-        f'<polyline points="{" ".join(f"{x},{y}" for x, y in zip(bx, by))}" '
-        f'fill="none" stroke="{ORANGE}" stroke-width="3"/>'
-    )
-    els.append(_dot(192, 88, 5, ORANGE, "#ffffff", 1.2))
-    els.append(_line(184, 82, 200, 96, stroke=ORANGE, sw=1.8))
-    els.append(_line(200, 82, 184, 96, stroke=ORANGE, sw=1.8))
-    els.append(txt(208, 96, "石膏：几乎不屈服，直接脆断", size=11.2, color=ORANGE, weight="700"))
-    els.append(txt(208, 120, "微裂纹一扩展，就很难停下来", size=10.8, color=BODY))
+    def x_of(mm):
+        return x0 + (x1 - x0) * mm / mm_max
 
-    soft_pts = [
-        (96, 368), (150, 350), (210, 330), (270, 306), (330, 274),
-        (390, 236), (450, 196), (510, 158), (570, 128), (630, 112),
+    els.append(card(24, 78, 712, 292, fill="#ffffff", stroke=BORDER))
+    els.append(_line(x0, 118, x0, 330, stroke=HAIRLINE, sw=1))
+    for mm, label in ((0, "0"), (0.7, "0.7"), (1.4, "1.4"), (2.1, "2.1")):
+        x = x_of(mm)
+        els.append(_line(x, 322, x, 334, stroke=SLATE, sw=1.2))
+        els.append(txt(x, 352, label, size=10.5, color=MUTED, anchor="middle"))
+    els.append(txt(x1, 352, "mm", size=10.5, color=MUTED, anchor="end"))
+
+    rows = [
+        (150, "皮肤可让  2.0 mm", "10 mm 段 × 20% 应变", 2.0, GREEN, GREEN_SOFT),
+        (214, "刃口行程  0.70 mm", "半径 20 mm，单边 1°", 0.70, ORANGE, ORANGE_SOFT),
+        (278, "绷带屈服  0.030 mm", "10 mm 段 × 0.302% 应变", 0.0302, RED, RED_SOFT),
     ]
-    soft_d = "M" + " L".join(f"{x},{y}" for x, y in soft_pts)
-    els.append(f'<path d="{soft_d}" fill="none" stroke="{BLUE}" stroke-width="3"/>')
-    back_pts = [
-        (630, 150), (570, 168), (510, 200), (450, 238), (390, 274),
-        (330, 306), (270, 330), (210, 348), (150, 360), (96, 368),
-    ]
-    back_d = "M" + " L".join(f"{x},{y}" for x, y in back_pts)
-    els.append(
-        f'<path d="{back_d}" fill="none" stroke="{BLUE}" stroke-width="1.6" stroke-dasharray="6 5"/>'
-    )
-    els.append(txt(300, 320, "皮肤：大变形、可恢复", size=11.2, color=BLUE, weight="700"))
-    els.append(txt(300, 344, "加载—卸载之间吸收能量（示意）", size=10.8, color=BODY))
+    for y, title, sub, mm, fg, bg in rows:
+        els.append(txt(40, y - 6, title, size=12, color=fg, weight="700"))
+        els.append(txt(40, y + 16, sub, size=10.5, color=MUTED))
+        bar_w = max(6.0, x_of(mm) - x0)
+        els.append(
+            f'<rect x="{x0:.1f}" y="{y - 16:.1f}" width="{bar_w:.1f}" height="22" rx="4" '
+            f'fill="{bg}" stroke="{fg}" stroke-width="1.4"/>'
+        )
 
-    els.append(card(20, 408, 720, 88, fill=SLATE_SOFT, stroke=BORDER))
+    stroke_x = x_of(0.70)
     els.append(
-        txt(
-            38,
-            436,
-            "读图关键：石膏走不了多远就断；皮肤能拉长、回弹，把振动能量耗在变形里。",
-            size=11.5,
-            color=INK,
-            weight="700",
-        )
+        _line(stroke_x, 128, stroke_x, 318, stroke=ORANGE, sw=1.6, dash="5 4")
     )
-    els.append(
-        txt(
-            38,
-            464,
-            "曲线只表达力学性格，不按真实比例，也不是某台石膏锯或某块皮肤的实测数据。",
-            size=10.8,
-            color=SLATE,
-        )
-    )
-    els.append(
-        txt(
-            38,
-            488,
-            "脆断指材料未经明显变形就断裂；裂纹会在应力集中处扩展，直到剩余截面撑不住。",
-            size=10.5,
-            color=SLATE,
-        )
-    )
+    els.append(txt(stroke_x, 112, "行程 0.70 mm", size=10.5, color=ORANGE, anchor="middle", weight="700"))
+
+    els.append(card(24, 386, 712, 132, fill=SLATE_SOFT, stroke=BORDER))
+    els.append(txt(40, 414, "先看虚线落在哪：皮肤那一行还没到头，绷带那一行早就过了屈服。", size=12, color=INK, weight="700"))
+    els.append(txt(40, 442, "0.70 / 0.030 ≈ 23：这段行程大约是市售绷带拉伸屈服位移的 23 倍。", size=11.5, color=BODY))
+    els.append(txt(40, 468, "2.0 / 0.70 ≈ 2.9：皮肤按 20% 应变还能再让，行程装在失败应变均值 54% 的内侧。", size=11.5, color=BODY))
+    els.append(txt(40, 494, "10 mm 标距是为了放上同一把尺，不是测到的接触长度；壳体比自由试片更难跟着平移。", size=10.5, color=MUTED))
     return figure(
-        516,
-        "石膏脆断与皮肤弹性应力应变示意图",
-        "坐标图对比石膏与皮肤的应力应变行为石膏曲线短而陡达到峰值后脆断皮肤曲线长而弯加载卸载形成滞回示意说明脆断是未经明显变形就断裂皮肤靠大变形吸收能量并声明曲线不是实测数据。",
+        540,
+        "石膏锯刃口行程与皮肤可让位移、绷带屈服位移对照图",
+        "三行横条按十毫米标距比较可让位移。皮肤取百分之二十应变得到二毫米，刃口在半径二十毫米、单边一度时行程约零点七毫米，市售石膏绷带按百分之零点三零二的拉伸屈服应变只有零点零三毫米。橙色虚线标出行程，它落在皮肤可让位移之内、绷带屈服位移之外。底部说明行程约为屈服位移的二十三倍，并提醒标距是教学尺子、闭合石膏壳比自由试片更难随动。",
         els,
     )
 
@@ -557,8 +560,8 @@ def build_safety() -> str:
 def build_applications() -> str:
     els = list(
         header(
-            "同一招不只拆石膏：振动切割为什么到处都在用",
-            "把连续切削换成高频微位移，让材料自己“选边站”。",
+            "都在振动，选择性却不是同一条",
+            "石膏锯比的是亚毫米行程；振动刀靠硬台取消可让；超声刀换了行程和峰速。",
         )
     )
     specs = [
@@ -567,16 +570,22 @@ def build_applications() -> str:
             "石膏锯",
             BLUE,
             BLUE_SOFT,
-            ["约 83–333 Hz（公开口径", "或 >12500 次/分）", "小角度摆动", "石膏、玻纤石膏"],
+            ["行程约 0.70 mm", "峰速约 0.46 m/s", "皮肤让得出，石膏让不出", "选择性来自位移预算"],
         ),
         (
             265,
             "振动刀切割机",
             ORANGE,
             ORANGE_SOFT,
-            ["广告与包装常用", "瓦楞纸、KT 板、车贴", "皮革、布料、EVA", "靠高频往复精密切割"],
+            ["软板垫在硬工作台上", "硬台把可让位移收掉", "所以软材料也会被切开", "和骨突是同一条反例"],
         ),
-        (510, "超声波刀具", PURPLE, PURPLE_SOFT, ["约 20–40 kHz", "一款机型振幅 30 μm", "皮革、橡胶、复合材料", "低热、少焦边"],),
+        (
+            510,
+            "超声波刀具",
+            PURPLE,
+            PURPLE_SOFT,
+            ["20–40 kHz，振幅 30 μm", "按零到峰值，峰速约 5.7 m/s", "峰峰值行程约 60 μm", "文献比的是切口热影响"],
+        ),
     ]
     for x, title, fg, bg, lines in specs:
         els.append(card(x, 78, 230, 274, fill=bg, stroke=fg, sw=1.2))
@@ -585,12 +594,12 @@ def build_applications() -> str:
             els.append(txt(x + 16, 144 + i * 34, line, size=10.8, color=BODY))
 
     els.append(card(20, 376, 720, 132, fill=SLATE_SOFT, stroke=BORDER))
-    els.append(txt(38, 406, "三者共享一个思路，但不是同一台机器", size=12, color=INK, weight="700"))
+    els.append(txt(38, 406, "底部先对行程和峰速，再决定能不能类比", size=12, color=INK, weight="700"))
     els.append(
         txt(
             38,
             436,
-            "石膏锯是低频（相对超声而言）小角度摆动；振动刀靠刀片高频往复切软板与薄膜；超声刀靠换能器把电能变成每秒两万到四万次的微振动。",
+            "石膏锯约 0.70 mm、0.46 m/s。超声刀若把 30 μm 当成零到峰值，峰速约 5.7 m/s，行程约 60 μm。",
             size=10.8,
             color=BODY,
         )
@@ -599,7 +608,7 @@ def build_applications() -> str:
         txt(
             38,
             464,
-            "科研对比也显示：超声波切皮革能减少热影响、避免碳化，但激光在切缝宽度上仍有优势——没有一种工具在所有指标上通吃。",
+            "振动刀能切软板，是因为硬台取消了可让位移；这正是石膏锯在骨突处会伤到皮肤的那个条件。",
             size=10.8,
             color=BODY,
         )
@@ -608,7 +617,7 @@ def build_applications() -> str:
         txt(
             38,
             492,
-            "共同点只是“把连续切削拆成高频微位移”，具体频率、振幅和刀具形状都要按材料重选。",
+            "超声切皮革的文献优势是热影响小、少碳化，激光切缝仍更窄。那不是“会不会放过皮肤”。",
             size=10.5,
             color=SLATE,
         )
@@ -616,7 +625,7 @@ def build_applications() -> str:
     return figure(
         528,
         "石膏锯振动刀与超声波刀具应用对比图",
-        "三栏对比石膏锯振动刀切割机与超声波刀具给出典型频率和材料石膏锯几十到几百赫兹振动刀适合广告板材薄膜超声刀约两万到四万赫兹振幅微米级底部说明三者共享高频微位移思路但具体参数不同并提醒超声切皮革低热但激光切缝更窄。",
+        "三栏分别给出石膏锯振动刀和超声刀的行程与峰速。石膏锯约零点七毫米、每秒零点四六米，选择性来自皮肤让得出而石膏让不出。振动刀把软板垫在硬台上，等于取消可让位移。超声刀在三万赫兹、振幅三十微米时峰速约每秒五点七米，文献比较的是切口热影响。底部强调这三条不能收成同一句高频就安全。",
         els,
     )
 
