@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="668" viewBox="0 0 760 668" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">三色生命树怎么读：两个分叉和一道不是分支的拱门</title>
+<desc id="desc">示意图按相册中生命树的拓扑重画：黑线底端是生命起源，第一个分叉把细菌和其余生物分开，第二个更高的分叉再把古菌和真核生物分开。顶端虚线拱门把细菌和古菌按没有细胞核捆在一起，它不是亲缘分支。枝长不表示序列差异或年份。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="667" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">先看两个分叉，再看那道拱门</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">示意相册里那张三色生命树的拓扑。枝长没有按序列差异，也没有按年份。</text>
+<rect x="16" y="72" width="728" height="368" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="250" y1="392" x2="250" y2="300" stroke="#0f172a" stroke-width="3"/>
+<circle cx="250" cy="300" r="5" fill="#0f172a"/>
+<path d="M250,300 C190,300 150,250 118,168" fill="none" stroke="#1d6fa5" stroke-width="3"/>
+<path d="M250,300 C330,300 390,260 430,214" fill="none" stroke="#475569" stroke-width="3"/>
+<circle cx="430" cy="214" r="5" fill="#0f172a"/>
+<path d="M430,214 C400,204 360,160 318,132" fill="none" stroke="#b42318" stroke-width="3"/>
+<path d="M430,214 C490,204 560,160 620,132" fill="none" stroke="#8a4b16" stroke-width="3"/>
+<line x1="118" y1="168" x2="96" y2="132" stroke="#1d6fa5" stroke-width="1.6"/>
+<line x1="150" y1="188" x2="168" y2="168" stroke="#1d6fa5" stroke-width="1.6"/>
+<line x1="168" y1="210" x2="196" y2="196" stroke="#1d6fa5" stroke-width="1.6"/>
+<line x1="318" y1="132" x2="300" y2="108" stroke="#b42318" stroke-width="1.6"/>
+<line x1="360" y1="150" x2="392" y2="128" stroke="#b42318" stroke-width="1.6"/>
+<line x1="620" y1="132" x2="648" y2="108" stroke="#8a4b16" stroke-width="1.6"/>
+<line x1="590" y1="148" x2="620" y2="148" stroke="#8a4b16" stroke-width="1.6"/>
+<text x="96" y="124" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="600">产水菌·热袍菌</text>
+<text x="168" y="160" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="600">蓝细菌</text>
+<text x="204" y="196" font-size="11.5" fill="#1d6fa5" text-anchor="start" font-weight="600">变形菌</text>
+<text x="292" y="124" font-size="11.5" fill="#b42318" text-anchor="end" font-weight="600">甲烷菌·嗜盐菌</text>
+<text x="400" y="156" font-size="11.5" fill="#b42318" text-anchor="start" font-weight="600">热网菌·热变形菌</text>
+<text x="648" y="100" font-size="11.5" fill="#8a4b16" text-anchor="start" font-weight="600">动物·植物·真菌</text>
+<text x="628" y="152" font-size="11.5" fill="#8a4b16" text-anchor="start" font-weight="600">双滴虫等</text>
+<path d="M78,150 C150,96 340,96 455,132" fill="none" stroke="#6d28d9" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="500" y="96" font-size="12" fill="#6d28d9" text-anchor="start" font-weight="700">拱门只盖住细菌和古菌</text>
+<text x="500" y="114" font-size="11.5" fill="#6d28d9" text-anchor="start">虚线，不是亲缘分支</text>
+<text x="262" y="304" font-size="12" fill="#0f172a" text-anchor="start" font-weight="700">①</text>
+<text x="442" y="218" font-size="12" fill="#0f172a" text-anchor="start" font-weight="700">②</text>
+<text x="214" y="412" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700">生命起源</text>
+<text x="214" y="430" font-size="11.5" fill="#64748b" text-anchor="middle">早于图上每一个现生名字</text>
+<rect x="500" y="168" width="228" height="118" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="514" y="190" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">怎么比亲缘</text>
+<text x="514" y="212" font-size="12" fill="#1e293b" text-anchor="start">① 比 ② 更低、更早</text>
+<text x="514" y="232" font-size="12" fill="#1e293b" text-anchor="start">② 只属于右边那一支</text>
+<text x="514" y="252" font-size="12" fill="#1e293b" text-anchor="start">古菌因此更靠近真核</text>
+<text x="514" y="272" font-size="12" fill="#1e293b" text-anchor="start">而不是更靠近细菌</text>
+<rect x="16" y="456" width="728" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="40" cy="479" r="12" fill="#1d6fa5"/>
+<text x="40" y="483" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="64" y="476" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">黑线底端写着生命起源</text>
+<text x="64" y="494" font-size="12" fill="#475569" text-anchor="start">它不是第一个细胞，也不是图上所有名字的共祖时刻</text>
+<rect x="16" y="508" width="728" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="40" cy="531" r="12" fill="#0f172a"/>
+<text x="40" y="535" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="64" y="528" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">① 细菌单独分出</text>
+<text x="64" y="546" font-size="12" fill="#475569" text-anchor="start">剩下的一支后来才分成古菌和真核</text>
+<rect x="16" y="560" width="728" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="40" cy="583" r="12" fill="#b42318"/>
+<text x="40" y="587" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="64" y="580" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">② 更高，所以共祖更晚</text>
+<text x="64" y="598" font-size="12" fill="#475569" text-anchor="start">古菌和真核的共祖，晚于它们和细菌的共祖</text>
+<rect x="16" y="612" width="728" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="40" cy="635" r="12" fill="#6d28d9"/>
+<text x="40" y="639" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="64" y="632" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">拱门按“没有细胞核”捆回去</text>
+<text x="64" y="650" font-size="12" fill="#475569" text-anchor="start">捆的是细菌加古菌，和树枝的亲缘相反</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="610" viewBox="0 0 760 610" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">生命树主要节点的地质时间与 24 小时钟</title>
+<desc id="desc">横轴从 46 亿年前的刻度线性排到今天，地球形成标在 45.4 亿年。橙色区间是 24 到 21 亿年前的大氧化事件，蓝色区间是 20.53 到 12.1 亿年前的线粒体共生分子钟范围。表中钟点把 45.4 亿年收成 24 小时，形成时刻为 00:00。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="609" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">枝长不是年份：分叉要放回地球时间</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">横轴左老右新，按距今十亿年线性刻度。钟点把 4.54 十亿年收成 24 小时。</text>
+<rect x="16" y="72" width="728" height="196" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="78.0" y1="168" x2="700.0" y2="168" stroke="#0f172a" stroke-width="2"/>
+<rect x="375.5" y="140" width="40.6" height="10" rx="3" fill="#c25014"/>
+<rect x="422.4" y="186" width="114.0" height="10" rx="3" fill="#1d6fa5"/>
+<line x1="86.1" y1="160" x2="86.1" y2="176" stroke="#0f172a" stroke-width="1.6"/>
+<text x="90.1" y="132" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">4.54</text>
+<text x="90.1" y="116" font-size="11.5" fill="#475569" text-anchor="start">地球</text>
+<line x1="172.7" y1="160" x2="172.7" y2="176" stroke="#0f172a" stroke-width="1.6"/>
+<text x="172.7" y="132" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="700">&gt;3.9</text>
+<text x="172.7" y="116" font-size="11.5" fill="#475569" text-anchor="middle">LUCA 下界</text>
+<line x1="240.3" y1="160" x2="240.3" y2="176" stroke="#0f172a" stroke-width="1.6"/>
+<text x="240.3" y="132" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="700">3.4</text>
+<text x="240.3" y="116" font-size="11.5" fill="#475569" text-anchor="middle">细胞化石</text>
+<line x1="451.2" y1="160" x2="451.2" y2="176" stroke="#0f172a" stroke-width="1.6"/>
+<text x="451.2" y="132" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="700">&lt;1.84</text>
+<text x="451.2" y="116" font-size="11.5" fill="#475569" text-anchor="middle">真核上界</text>
+<line x1="700.0" y1="160" x2="700.0" y2="176" stroke="#0f172a" stroke-width="1.6"/>
+<text x="696.0" y="132" font-size="11.5" fill="#0f172a" text-anchor="end" font-weight="700">0</text>
+<text x="696.0" y="116" font-size="11.5" fill="#475569" text-anchor="end">今天</text>
+<text x="78.0" y="248" font-size="12" fill="#c25014" text-anchor="start" font-weight="600">橙条：大氧化 2.4–2.1</text>
+<text x="280" y="248" font-size="12" fill="#1d6fa5" text-anchor="start" font-weight="600">蓝条：线粒体共生 2.053–1.21</text>
+<text x="560" y="248" font-size="12" fill="#64748b" text-anchor="start">单位：十亿年前</text>
+<rect x="16" y="284" width="728" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="28" y="298" width="14" height="18" rx="3" fill="#c25014"/>
+<text x="56" y="313" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">4.54</text>
+<text x="230" y="313" font-size="13" fill="#1e293b" text-anchor="start" font-weight="600">00:00</text>
+<text x="390" y="313" font-size="13" fill="#1e293b" text-anchor="start">地球与陨石同一套铅同位素年龄</text>
+<rect x="16" y="336" width="728" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="28" y="350" width="14" height="18" rx="3" fill="#0f172a"/>
+<text x="56" y="365" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">早于 3.9</text>
+<text x="230" y="365" font-size="13" fill="#1e293b" text-anchor="start" font-weight="600">早于 03:23</text>
+<text x="390" y="365" font-size="13" fill="#1e293b" text-anchor="start">细胞生命的最后共祖 LUCA，只给了下界</text>
+<rect x="16" y="388" width="728" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="28" y="402" width="14" height="18" rx="3" fill="#18794e"/>
+<text x="56" y="417" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">约 3.4</text>
+<text x="230" y="417" font-size="13" fill="#1e293b" text-anchor="start" font-weight="600">约 06:02</text>
+<text x="390" y="417" font-size="13" fill="#1e293b" text-anchor="start">斯特雷利池，目前较有把握的细胞化石</text>
+<rect x="16" y="440" width="728" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="28" y="454" width="14" height="18" rx="3" fill="#c25014"/>
+<text x="56" y="469" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">2.4–2.1</text>
+<text x="230" y="469" font-size="13" fill="#1e293b" text-anchor="start" font-weight="600">11:19–12:54</text>
+<text x="390" y="469" font-size="13" fill="#1e293b" text-anchor="start">大氧化：硫同位素异常在此后消失</text>
+<rect x="16" y="492" width="728" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="28" y="506" width="14" height="18" rx="3" fill="#1d6fa5"/>
+<text x="56" y="521" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">2.053–1.21</text>
+<text x="230" y="521" font-size="13" fill="#1e293b" text-anchor="start" font-weight="600">13:09–17:36</text>
+<text x="390" y="521" font-size="13" fill="#1e293b" text-anchor="start">线粒体共生的分子钟区间，很宽</text>
+<rect x="16" y="544" width="728" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="28" y="558" width="14" height="18" rx="3" fill="#8a4b16"/>
+<text x="56" y="573" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">上界 1.84</text>
+<text x="230" y="573" font-size="13" fill="#1e293b" text-anchor="start" font-weight="600">晚于 14:16</text>
+<text x="390" y="573" font-size="13" fill="#1e293b" text-anchor="start">现生真核冠群比 18.4 亿年前更接近今天</text>
+</svg>

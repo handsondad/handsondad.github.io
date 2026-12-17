@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">三域并列与真核生物嵌在古菌内部的对照</title>
+<desc id="desc">左图按照片把细菌、古菌、真核画成三个初级分支。右图细菌仍在第一个分叉之外，真核生物从古菌内部的阿斯加德一支长出，外面的虚线框把真核算进古菌。核基因组与线粒体基因组来自不同分支。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="499" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">同一份亲缘，两种画法</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">左边是照片的三域并列。右边把真核生物画进古菌内部，这是 2020 年基因组分析的骨架。</text>
+<rect x="16" y="72" width="356" height="300" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="32" y="98" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">照片：三域并列</text>
+<text x="32" y="118" font-size="12" fill="#64748b" text-anchor="start">谁也没有从谁里面长出来</text>
+<line x1="80" y1="340" x2="80" y2="250" stroke="#0f172a" stroke-width="2.4"/>
+<line x1="80" y1="250" x2="40" y2="160" stroke="#1d6fa5" stroke-width="2.4"/>
+<line x1="80" y1="250" x2="200" y2="200" stroke="#475569" stroke-width="2.4"/>
+<line x1="200" y1="200" x2="160" y2="150" stroke="#b42318" stroke-width="2.4"/>
+<line x1="200" y1="200" x2="280" y2="150" stroke="#8a4b16" stroke-width="2.4"/>
+<text x="40" y="150" font-size="13" fill="#1d6fa5" text-anchor="end" font-weight="700">细菌</text>
+<text x="150" y="140" font-size="13" fill="#b42318" text-anchor="end" font-weight="700">古菌</text>
+<text x="292" y="146" font-size="13" fill="#8a4b16" text-anchor="start" font-weight="700">真核</text>
+<text x="40" y="332" font-size="12" fill="#0f172a" text-anchor="start" font-weight="700">①</text>
+<text x="210" y="196" font-size="12" fill="#0f172a" text-anchor="start" font-weight="700">②</text>
+<rect x="388" y="72" width="356" height="300" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="404" y="98" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">修订：真核嵌在古菌里</text>
+<text x="404" y="118" font-size="12" fill="#64748b" text-anchor="start">两域，再加上一次内共生</text>
+<line x1="450" y1="340" x2="450" y2="230" stroke="#0f172a" stroke-width="2.4"/>
+<line x1="450" y1="230" x2="420" y2="160" stroke="#1d6fa5" stroke-width="2.4"/>
+<line x1="450" y1="230" x2="620" y2="200" stroke="#b42318" stroke-width="2.4"/>
+<line x1="620" y1="200" x2="560" y2="150" stroke="#b42318" stroke-width="2.2"/>
+<line x1="620" y1="200" x2="690" y2="168" stroke="#8a4b16" stroke-width="2.4"/>
+<text x="420" y="150" font-size="13" fill="#1d6fa5" text-anchor="end" font-weight="700">细菌</text>
+<text x="548" y="140" font-size="13" fill="#b42318" text-anchor="end" font-weight="700">其他古菌</text>
+<text x="668" y="158" font-size="13" fill="#8a4b16" text-anchor="start" font-weight="700">真核</text>
+<path d="M530,128 H710 V210 H700" fill="none" stroke="#b42318" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="620" y="122" font-size="12" fill="#b42318" text-anchor="middle" font-weight="700">古菌（含真核）</text>
+<text x="560" y="188" font-size="11.5" fill="#b42318" text-anchor="end">阿斯加德</text>
+<rect x="16" y="388" width="728" height="92" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="32" y="416" font-size="13" fill="#1e293b" text-anchor="start">右边多出来的那截棕色短枝，核基因组接在古菌上，线粒体基因组接在细菌上。</text>
+<text x="32" y="440" font-size="13" fill="#1e293b" text-anchor="start">照片把这两段历史收成一次分叉，所以真核看起来像第三支并立的原始谱系。</text>
+<text x="32" y="464" font-size="13" fill="#475569" text-anchor="start">海姆达尔古菌是 2020 年数据里最接近的候选，具体姐妹群还会随新基因组移动。</text>
+</svg>
