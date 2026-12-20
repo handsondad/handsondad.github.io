@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">Skydive实时安全栈红队与隐私边界图</title>
+<desc id="desc">左上展示响应与动作进入第一层快速探针再进第二层推理复核同步拦截风险右上列出红队数字十八人四百小时三十一条发现二十四条复测六重现二部分十六未重现以及四千五百九十八个候选攻击左下说明不保存图像视频音频不用于训练但安全检查触发时可能保留文本摘要和动作记录右下强调评测覆盖低风险场景且仍有未跑项目。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="509" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">速度越快，安全检查越要跑在动作前面</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">系统卡专门为“超人速度”重做了实时安全栈，并承认评测仍有边界。</text>
+<rect x="20" y="78" width="430" height="210" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="38" y="106" font-size="12.2" fill="#0f172a" text-anchor="start" font-weight="700">两层同步安全闸门</text>
+<rect x="38" y="128" width="118" height="58" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="97" y="152" font-size="10.8" fill="#1d6fa5" text-anchor="middle" font-weight="700">响应 / 动作</text>
+<text x="97" y="174" font-size="10.5" fill="#1e293b" text-anchor="middle">进入检查</text>
+<line x1="158.0" y1="157.0" x2="182.0" y2="157.0" stroke="#1d6fa5" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<rect x="184" y="128" width="118" height="58" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="243" y="152" font-size="10.8" fill="#c25014" text-anchor="middle" font-weight="700">第一层探针</text>
+<text x="243" y="174" font-size="10.5" fill="#1e293b" text-anchor="middle">快而轻</text>
+<line x1="304.0" y1="157.0" x2="328.0" y2="157.0" stroke="#c25014" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-orange)"/>
+<rect x="330" y="128" width="100" height="58" rx="8" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1"/>
+<text x="380" y="152" font-size="10.8" fill="#6d28d9" text-anchor="middle" font-weight="700">第二层</text>
+<text x="380" y="174" font-size="10.5" fill="#1e293b" text-anchor="middle">推理复核</text>
+<text x="38" y="212" font-size="10.8" fill="#b42318" text-anchor="start" font-weight="700">同步运行：有风险就在动作发生前拦截</text>
+<text x="38" y="242" font-size="10.5" fill="#1e293b" text-anchor="start">关键动作前请求用户复核并暂停数秒</text>
+<rect x="470" y="78" width="270" height="210" rx="10" fill="#fee9e7" stroke="#b42318" stroke-width="1.2"/>
+<text x="488" y="106" font-size="12.2" fill="#b42318" text-anchor="start" font-weight="700">红队把边界钉住</text>
+<text x="488" y="136" font-size="10.5" fill="#1e293b" text-anchor="start">18 名红队员，约 400 小时测试</text>
+<text x="488" y="164" font-size="10.5" fill="#1e293b" text-anchor="start">31 条初始发现；24 条复测</text>
+<text x="488" y="192" font-size="10.5" fill="#1e293b" text-anchor="start">复测：6 重现 / 2 部分 / 16 未重现</text>
+<text x="488" y="220" font-size="10.5" fill="#1e293b" text-anchor="start">自动越狱：4598 个候选攻击</text>
+<text x="488" y="248" font-size="10.5" fill="#1e293b" text-anchor="start">约 13 万 A100 等效 GPU 小时</text>
+<rect x="20" y="312" width="350" height="176" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1.2"/>
+<text x="38" y="340" font-size="12.2" fill="#18794e" text-anchor="start" font-weight="700">隐私承诺</text>
+<text x="38" y="370" font-size="10.8" fill="#1e293b" text-anchor="start">不保存屏幕图像、视频或麦克风音频</text>
+<text x="38" y="398" font-size="10.8" fill="#1e293b" text-anchor="start">不拿 Skydive 应用数据训练模型</text>
+<text x="38" y="426" font-size="10.8" fill="#1e293b" text-anchor="start">安全检查触发时，可能保留提示词文本、</text>
+<text x="38" y="450" font-size="10.8" fill="#1e293b" text-anchor="start">屏幕文字摘要与动作记录</text>
+<rect x="390" y="312" width="350" height="176" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1.2"/>
+<text x="408" y="340" font-size="12.2" fill="#c25014" text-anchor="start" font-weight="700">不能忽略的边界</text>
+<text x="408" y="370" font-size="10.8" fill="#1e293b" text-anchor="start">评测主要覆盖低风险场景，未必等同真实生产</text>
+<text x="408" y="398" font-size="10.8" fill="#1e293b" text-anchor="start">未跑“部署流量模拟”与“CoT 可控性”两项</text>
+<text x="408" y="426" font-size="10.8" fill="#1e293b" text-anchor="start">系统卡明确：结果只覆盖所测任务与攻击配置</text>
+<text x="408" y="452" font-size="10.5" fill="#475569" text-anchor="start">红队不是日常行为基准，发布后仍需继续缓解</text>
+</svg>

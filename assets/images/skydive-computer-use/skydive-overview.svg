@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="462" viewBox="0 0 760 462" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">Skydive语音驱动电脑操作全景图</title>
+<desc id="desc">左侧用户说出意图中间Skydive持续接收桌面视频与语音token并生成动作右侧电脑执行点击输入切换应用与屏幕叠加底部四阶段说看听决策执行反馈强调惊艳之处是操作回路被压缩到接近对话速度。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="461" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">Skydive 把“说一句话”变成“屏幕上连续发生的事”</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">它不是又一个语音助手，而是把语音、屏幕和动作接成一条实时回路。</text>
+<rect x="20" y="78" width="220" height="186" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<text x="38" y="106" font-size="12.2" fill="#1d6fa5" text-anchor="start" font-weight="700">你：说出意图</text>
+<rect x="38" y="126" width="184" height="64" rx="8" fill="#ffffff" stroke="#1d6fa5" stroke-width="1"/>
+<text x="52" y="152" font-size="10.8" fill="#1e293b" text-anchor="start">“把这张图插进邮件”</text>
+<text x="52" y="176" font-size="10.5" fill="#64748b" text-anchor="start">也可以打字、中途改口</text>
+<text x="38" y="222" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="700">你负责判断与决策</text>
+<text x="38" y="246" font-size="10.5" fill="#64748b" text-anchor="start">不必记住每个菜单在哪</text>
+<rect x="260" y="78" width="240" height="186" rx="10" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.2"/>
+<text x="278" y="106" font-size="12.2" fill="#6d28d9" text-anchor="start" font-weight="700">Skydive：实时回路</text>
+<text x="278" y="136" font-size="10.8" fill="#1e293b" text-anchor="start">看：桌面实时视频流</text>
+<text x="278" y="164" font-size="10.8" fill="#1e293b" text-anchor="start">听：语音 token 直入模型</text>
+<text x="278" y="192" font-size="10.8" fill="#1e293b" text-anchor="start">做：点击 / 输入 / 切换应用</text>
+<text x="278" y="226" font-size="10.8" fill="#6d28d9" text-anchor="start" font-weight="700">往往没等你说完就动手</text>
+<text x="278" y="248" font-size="10.5" fill="#64748b" text-anchor="start">人说话时模型已在行动</text>
+<rect x="520" y="78" width="220" height="186" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1.2"/>
+<text x="538" y="106" font-size="12.2" fill="#18794e" text-anchor="start" font-weight="700">电脑：真实执行</text>
+<rect x="540" y="120" width="176" height="84" rx="7" fill="#ffffff" stroke="#18794e" stroke-width="1.0"/>
+<rect x="544" y="128" width="176" height="84" rx="7" fill="#ffffff" stroke="#18794e" stroke-width="1.0"/>
+<rect x="548" y="136" width="176" height="84" rx="7" fill="#ffffff" stroke="#18794e" stroke-width="1.0"/>
+<text x="558" y="166" font-size="10.8" fill="#1e293b" text-anchor="start">浏览器 · 邮件 · 文档</text>
+<text x="538" y="246" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="700">屏幕叠加文字与圈注</text>
+<line x1="242.0" y1="170.0" x2="258.0" y2="170.0" stroke="#1d6fa5" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="502.0" y1="170.0" x2="518.0" y2="170.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<rect x="20.0" y="298.0" width="160" height="34" rx="17.0" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1" stroke-opacity="0.35"/>
+<text x="100.0" y="321.1" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="600">1 说</text>
+<rect x="200.0" y="298.0" width="160" height="34" rx="17.0" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1" stroke-opacity="0.35"/>
+<text x="280.0" y="321.1" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="600">2 看 / 听</text>
+<rect x="380.0" y="298.0" width="160" height="34" rx="17.0" fill="#fef1e8" stroke="#c25014" stroke-width="1" stroke-opacity="0.35"/>
+<text x="460.0" y="321.1" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="600">3 决策</text>
+<rect x="560.0" y="298.0" width="160" height="34" rx="17.0" fill="#e7f6ee" stroke="#18794e" stroke-width="1" stroke-opacity="0.35"/>
+<text x="640.0" y="321.1" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="600">4 执行 / 反馈</text>
+<line x1="182.0" y1="315.0" x2="198.0" y2="315.0" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<line x1="362.0" y1="315.0" x2="378.0" y2="315.0" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<line x1="542.0" y1="315.0" x2="558.0" y2="315.0" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="20" y="356" width="720" height="84" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="38" y="384" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">惊艳之处不是“能操作电脑”，而是“操作回路被压缩到接近对话速度”。</text>
+<text x="38" y="412" font-size="10.8" fill="#475569" text-anchor="start">从下一节开始，我们拆开这条回路：旧方法慢在哪里、Skydive 改了什么、代价又在哪里。</text>
+</svg>

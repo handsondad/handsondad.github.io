@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="522" viewBox="0 0 760 522" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">旧截图回合制与Skydive流式控制对比图</title>
+<desc id="desc">左侧旧流程截图发给模型模型判断点击再截图每步等待右侧Skydive持续接收桌面画面帧与语音token流动作与观察并行底部柱状图比较同一模型同一测试下旧版十二次每分钟默认二百一十次最快三百二十二次每分钟。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="521" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">旧 computer use 慢在“截图回合制”</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">旧流程每一步都要重新截图、重新思考；Skydive 让观察、推理和动作重叠起来。</text>
+<rect x="20" y="78" width="350" height="250" rx="10" fill="#fee9e7" stroke="#b42318" stroke-width="1.2"/>
+<text x="38" y="106" font-size="12.2" fill="#b42318" text-anchor="start" font-weight="700">旧流程：一张图，一个动作</text>
+<rect x="52" y="132" width="240" height="28" rx="6" fill="#ffffff" stroke="#b42318" stroke-width="1.0"/>
+<text x="172" y="151" font-size="10.8" fill="#1e293b" text-anchor="middle">截图</text>
+<line x1="172.0" y1="161.0" x2="172.0" y2="166.0" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="52" y="168" width="240" height="28" rx="6" fill="#ffffff" stroke="#b42318" stroke-width="1.0"/>
+<text x="172" y="187" font-size="10.8" fill="#1e293b" text-anchor="middle">发给模型</text>
+<line x1="172.0" y1="197.0" x2="172.0" y2="202.0" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="52" y="204" width="240" height="28" rx="6" fill="#ffffff" stroke="#b42318" stroke-width="1.0"/>
+<text x="172" y="223" font-size="10.8" fill="#1e293b" text-anchor="middle">模型判断</text>
+<line x1="172.0" y1="233.0" x2="172.0" y2="238.0" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="52" y="240" width="240" height="28" rx="6" fill="#ffffff" stroke="#b42318" stroke-width="1.0"/>
+<text x="172" y="259" font-size="10.8" fill="#1e293b" text-anchor="middle">点击</text>
+<line x1="172.0" y1="269.0" x2="172.0" y2="274.0" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" marker-end="url(#arr-muted)"/>
+<rect x="52" y="276" width="240" height="28" rx="6" fill="#ffffff" stroke="#b42318" stroke-width="1.0"/>
+<text x="172" y="295" font-size="10.8" fill="#1e293b" text-anchor="middle">再截图</text>
+<text x="38" y="314" font-size="10.8" fill="#b42318" text-anchor="start" font-weight="700">每轮都在等上一轮的“结果图”</text>
+<rect x="390" y="78" width="350" height="250" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1.2"/>
+<text x="408" y="106" font-size="12.2" fill="#18794e" text-anchor="start" font-weight="700">Skydive：画面与声音持续进入</text>
+<rect x="408" y="132" width="34" height="22" rx="4" fill="#ffffff" stroke="#18794e" stroke-width="1"/>
+<text x="425" y="147" font-size="10.5" fill="#18794e" text-anchor="middle">1</text>
+<rect x="449" y="132" width="34" height="22" rx="4" fill="#ffffff" stroke="#18794e" stroke-width="1"/>
+<text x="466" y="147" font-size="10.5" fill="#18794e" text-anchor="middle">2</text>
+<rect x="490" y="132" width="34" height="22" rx="4" fill="#ffffff" stroke="#18794e" stroke-width="1"/>
+<text x="507" y="147" font-size="10.5" fill="#18794e" text-anchor="middle">3</text>
+<rect x="531" y="132" width="34" height="22" rx="4" fill="#ffffff" stroke="#18794e" stroke-width="1"/>
+<text x="548" y="147" font-size="10.5" fill="#18794e" text-anchor="middle">4</text>
+<rect x="572" y="132" width="34" height="22" rx="4" fill="#ffffff" stroke="#18794e" stroke-width="1"/>
+<text x="589" y="147" font-size="10.5" fill="#18794e" text-anchor="middle">5</text>
+<rect x="613" y="132" width="34" height="22" rx="4" fill="#ffffff" stroke="#18794e" stroke-width="1"/>
+<text x="630" y="147" font-size="10.5" fill="#18794e" text-anchor="middle">6</text>
+<rect x="654" y="132" width="34" height="22" rx="4" fill="#ffffff" stroke="#18794e" stroke-width="1"/>
+<text x="671" y="147" font-size="10.5" fill="#18794e" text-anchor="middle">7</text>
+<rect x="695" y="132" width="34" height="22" rx="4" fill="#ffffff" stroke="#18794e" stroke-width="1"/>
+<text x="712" y="147" font-size="10.5" fill="#18794e" text-anchor="middle">8</text>
+<polyline points="408.0,196.0 418.3,184.0 428.6,180.1 438.9,187.1 449.2,200.1 459.5,210.3 469.8,210.8 480.1,201.2 490.4,188.1 500.7,180.3 511.0,183.2 521.3,194.8 531.6,207.2 541.9,212.0 552.2,205.9 562.5,193.1 572.8,182.3 583.1,180.8 593.4,189.7 603.7,202.8 614.0,211.4 624.3,209.5 634.6,198.4 644.9,185.7 655.2,180.0 665.5,185.2 675.8,197.7 686.1,209.1 696.4,211.5 706.7,203.4 717.0,190.3 727.3,181.0" fill="none" stroke="#6d28d9" stroke-width="2"/>
+<text x="408" y="222" font-size="10.5" fill="#6d28d9" text-anchor="start">语音：音频 token 流，不必先转写</text>
+<line x1="410.0" y1="272.0" x2="410.0" y2="282.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="437.0" y1="272.0" x2="437.0" y2="282.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="464.0" y1="272.0" x2="464.0" y2="282.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="491.0" y1="272.0" x2="491.0" y2="282.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="518.0" y1="272.0" x2="518.0" y2="282.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="545.0" y1="272.0" x2="545.0" y2="282.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="572.0" y1="272.0" x2="572.0" y2="282.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="599.0" y1="272.0" x2="599.0" y2="282.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="626.0" y1="272.0" x2="626.0" y2="282.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="653.0" y1="272.0" x2="653.0" y2="282.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="680.0" y1="272.0" x2="680.0" y2="282.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="707.0" y1="272.0" x2="707.0" y2="282.0" stroke="#18794e" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="408.0" y1="277.0" x2="728.0" y2="277.0" stroke="#cbd5e1" stroke-width="1.0" stroke-linecap="round"/>
+<text x="408" y="306" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="700">动作和观察并行：看到变化即可执行</text>
+<rect x="20" y="350" width="720" height="150" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="38" y="378" font-size="11.8" fill="#0f172a" text-anchor="start" font-weight="700">同一测试下的“看一眼再点一下”速度</text>
+<text x="38" y="407" font-size="11" fill="#b42318" text-anchor="start" font-weight="700">旧版</text>
+<rect x="112" y="390" width="18.6" height="22" rx="7" fill="#b42318" stroke="#b42318"/>
+<text x="138.6" y="406" font-size="10.8" fill="#b42318" text-anchor="start" font-weight="700">12 次/分</text>
+<text x="38" y="433" font-size="11" fill="#1d6fa5" text-anchor="start" font-weight="700">默认</text>
+<rect x="112" y="416" width="326.1" height="22" rx="7" fill="#1d6fa5" stroke="#1d6fa5"/>
+<text x="446.1" y="432" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="700">210 次/分</text>
+<text x="38" y="459" font-size="11" fill="#18794e" text-anchor="start" font-weight="700">最快</text>
+<rect x="112" y="442" width="500.0" height="22" rx="7" fill="#18794e" stroke="#18794e"/>
+<text x="620.0" y="458" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="700">322 次/分</text>
+<text x="38" y="486" font-size="10.5" fill="#475569" text-anchor="start">口径：同一 GPT-6.1 Terra 模型、同一点击速度测试；媒体转述官方图表给出 12 / 210 / 322 次每分钟。</text>
+</svg>

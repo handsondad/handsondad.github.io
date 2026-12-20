@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="526" viewBox="0 0 760 526" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">Skydive额度消耗平台与地区限制图</title>
+<desc id="desc">左侧条形图比较各套餐把全部额度用于Skydive的时长Pro100五小时Pro200十小时Pro500默认二十五小时最快二点七小时BusinessPremium五小时右侧说明默认五十积分每分钟最快五百积分每分钟后台监听计数五十暂停确认macOS二十六以上Windows十二月十八日起支持Pro在EEA英国瑞士不可用底部强调二十六倍响应加速伴随约九分之一可用时长。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="525" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">快是有价格的：额度、地区与平台边界</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">默认已经很贵；Fastest 用 10 倍积分燃烧率换最后那一段响应提速。</text>
+<rect x="20" y="78" width="420" height="300" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<text x="38" y="106" font-size="12.2" fill="#1d6fa5" text-anchor="start" font-weight="700">全部额度都给 Skydive，能用多久？</text>
+<text x="38" y="153" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="700">Pro 100</text>
+<rect x="170" y="136" width="54.0" height="24" rx="6" fill="#1d6fa5" stroke="#1d6fa5"/>
+<text x="232.0" y="153" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="700">5 小时/周</text>
+<text x="38" y="199" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="700">Pro 200</text>
+<rect x="170" y="182" width="92.0" height="24" rx="6" fill="#1d6fa5" stroke="#1d6fa5"/>
+<text x="270.0" y="199" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="700">10 小时/周</text>
+<text x="38" y="245" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="700">Pro 500 默认</text>
+<rect x="170" y="228" width="206.0" height="24" rx="6" fill="#18794e" stroke="#18794e"/>
+<text x="384.0" y="245" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="700">25 小时/周</text>
+<text x="38" y="291" font-size="10.8" fill="#b42318" text-anchor="start" font-weight="700">Pro 500 最快</text>
+<rect x="170" y="274" width="36.5" height="24" rx="6" fill="#b42318" stroke="#b42318"/>
+<text x="214.5" y="291" font-size="10.8" fill="#b42318" text-anchor="start" font-weight="700">2.7 小时/周</text>
+<text x="38" y="337" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="700">Business Premium</text>
+<rect x="170" y="320" width="54.0" height="24" rx="6" fill="#1d6fa5" stroke="#1d6fa5"/>
+<text x="232.0" y="337" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="700">5 小时/周</text>
+<rect x="460" y="78" width="280" height="300" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1.2"/>
+<text x="478" y="106" font-size="12.2" fill="#c25014" text-anchor="start" font-weight="700">燃烧率与可用性</text>
+<text x="478" y="140" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">默认：50 积分/分钟</text>
+<text x="478" y="170" font-size="11.5" fill="#b42318" text-anchor="start" font-weight="700">最快：500 积分/分钟</text>
+<line x1="478.0" y1="190.0" x2="722.0" y2="190.0" stroke="#cbd5e1" stroke-width="1.0" stroke-linecap="round"/>
+<text x="478" y="218" font-size="10.8" fill="#1e293b" text-anchor="start">后台监听也算额度</text>
+<text x="478" y="246" font-size="10.8" fill="#1e293b" text-anchor="start">用量到 50% 首次会暂停确认</text>
+<text x="478" y="274" font-size="10.5" fill="#1e293b" text-anchor="start">macOS 26+；12 月 18 日起支持 Windows</text>
+<text x="478" y="302" font-size="10.5" fill="#1e293b" text-anchor="start">Pro 在 EEA / 英国 / 瑞士不可用</text>
+<text x="478" y="330" font-size="10.5" fill="#1e293b" text-anchor="start">Business Premium 全球可用</text>
+<text x="478" y="358" font-size="10.5" fill="#18794e" text-anchor="start">节假日促销：每周最多 60 分钟免费</text>
+<rect x="20" y="400" width="720" height="106" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="38" y="428" font-size="11.8" fill="#0f172a" text-anchor="start" font-weight="700">读这张图要抓住一个反差</text>
+<text x="38" y="456" font-size="10.8" fill="#1e293b" text-anchor="start">响应闭环快 26 倍，但 Pro 500 从默认 25 小时/周掉到最快 2.7 小时/周，约为 1/9。</text>
+<text x="38" y="484" font-size="10.5" fill="#475569" text-anchor="start">所以 Fastest 不是“更省时间的免费加速”，而是用额度换时间：什么时候值得，取决于你的任务是否真的卡在模型响应。</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="546" viewBox="0 0 760 546" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">Skydive人机协作与随时接管机制图</title>
+<desc id="desc">四张卡片分别说明边说边改人永远优先随时刹车与屏幕叠加底部强调这不是全自动代劳而是可进可出的控制权滑杆用户动作优先并在发送消息或删除文件前请求复核。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="545" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">人没有退出回路，而是从“操作者”变成“导演”</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">用户指令始终优先；看见不对就打断、改口、接管，甚至让它在屏幕上圈给你看。</text>
+<rect x="20" y="78" width="350" height="150" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<text x="36" y="104" font-size="12" fill="#1d6fa5" text-anchor="start" font-weight="700">边说边改</text>
+<text x="36" y="130" font-size="10.8" fill="#1e293b" text-anchor="start">话没说完就开工</text>
+<text x="36" y="155" font-size="10.8" fill="#1e293b" text-anchor="start">同一会话语音文字随意切换</text>
+<text x="36" y="180" font-size="10.8" fill="#1e293b" text-anchor="start">中途补一句就能改方向</text>
+<rect x="390" y="78" width="350" height="150" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1.2"/>
+<text x="406" y="104" font-size="12" fill="#18794e" text-anchor="start" font-weight="700">人永远优先</text>
+<text x="406" y="130" font-size="10.8" fill="#1e293b" text-anchor="start">移动鼠标即可接管</text>
+<text x="406" y="155" font-size="10.8" fill="#1e293b" text-anchor="start">用户输入优先于 agent 输入</text>
+<text x="406" y="180" font-size="10.8" fill="#1e293b" text-anchor="start">停下鼠标后它可能再接管</text>
+<rect x="20" y="250" width="350" height="150" rx="10" fill="#fee9e7" stroke="#b42318" stroke-width="1.2"/>
+<text x="36" y="276" font-size="12" fill="#b42318" text-anchor="start" font-weight="700">随时刹车</text>
+<text x="36" y="302" font-size="10.8" fill="#1e293b" text-anchor="start">屏上 Stop 按钮</text>
+<text x="36" y="327" font-size="10.8" fill="#1e293b" text-anchor="start">1 秒内连按两次 Esc</text>
+<text x="36" y="352" font-size="10.8" fill="#1e293b" text-anchor="start">也可用启动快捷键结束</text>
+<rect x="390" y="250" width="350" height="150" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1.2"/>
+<text x="406" y="276" font-size="12" fill="#c25014" text-anchor="start" font-weight="700">屏幕叠加</text>
+<text x="406" y="302" font-size="10.8" fill="#1e293b" text-anchor="start">用文字回复，比语音轮次更快</text>
+<text x="406" y="327" font-size="10.8" fill="#1e293b" text-anchor="start">圈出按钮，像同事指屏幕</text>
+<text x="406" y="352" font-size="10.8" fill="#1e293b" text-anchor="start">教你怎么用某个功能</text>
+<rect x="20" y="424" width="720" height="100" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="38" y="452" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="700">这不是“全自动代劳”，而是把控制权做成可进可出的滑杆。</text>
+<text x="38" y="480" font-size="10.8" fill="#1e293b" text-anchor="start">官方演示里，用户可以先用语音让它做事，看到一半再插嘴纠正；也可以让它圈出界面元素，顺便学会操作。</text>
+<text x="38" y="506" font-size="10.5" fill="#475569" text-anchor="start">关键设计：用户动作 &gt; agent 动作；发消息、永久删除文件前会请求复核并停几秒。</text>
+</svg>

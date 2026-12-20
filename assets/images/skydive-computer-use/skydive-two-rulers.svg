@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="532" viewBox="0 0 760 532" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">Skydive响应速度与任务完成速度双尺子图</title>
+<desc id="desc">左图比较感知点击闭环旧版一倍默认十七倍最快二十六倍右图比较OSWorld二点一整任务耗时旧版十一分钟Skydive两分钟人类中位九十六分钟底部解释模型只压缩决策时间网页加载应用渲染应用限速仍会拖慢任务并区分二十六倍与四十八倍不同口径。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="531" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">26 倍是“手速”，5 倍才是“干完活”</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">两种加速口径不能混用：响应闭环变快，不等于每个任务都快 26 倍。</text>
+<rect x="20" y="78" width="350" height="262" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<text x="38" y="106" font-size="12.2" fill="#1d6fa5" text-anchor="start" font-weight="700">尺子一：感知—点击闭环</text>
+<text x="38" y="153" font-size="10.8" fill="#475569" text-anchor="start" font-weight="700">旧版</text>
+<rect x="112" y="136" width="33.3" height="26" rx="7" fill="#475569" stroke="#475569"/>
+<text x="153.3" y="154" font-size="10.8" fill="#475569" text-anchor="start" font-weight="700">1×</text>
+<text x="38" y="207" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="700">默认</text>
+<rect x="112" y="190" width="150.2" height="26" rx="7" fill="#1d6fa5" stroke="#1d6fa5"/>
+<text x="270.2" y="208" font-size="10.8" fill="#1d6fa5" text-anchor="start" font-weight="700">17×</text>
+<text x="38" y="261" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="700">最快</text>
+<rect x="112" y="244" width="216.0" height="26" rx="7" fill="#18794e" stroke="#18794e"/>
+<text x="336.0" y="262" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="700">26×</text>
+<text x="38" y="314" font-size="10.5" fill="#475569" text-anchor="start">测的是：看到新信息后多久能点下去</text>
+<rect x="390" y="78" width="350" height="262" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1.2"/>
+<text x="408" y="106" font-size="12.2" fill="#c25014" text-anchor="start" font-weight="700">尺子二：整项任务耗时</text>
+<text x="408" y="153" font-size="10.8" fill="#475569" text-anchor="start" font-weight="700">旧版</text>
+<rect x="492" y="136" width="39.5" height="26" rx="7" fill="#475569" stroke="#475569"/>
+<text x="539.5" y="154" font-size="10.8" fill="#475569" text-anchor="start" font-weight="700">11 分钟</text>
+<text x="408" y="207" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="700">Skydive</text>
+<rect x="492" y="190" width="23.5" height="26" rx="7" fill="#18794e" stroke="#18794e"/>
+<text x="523.5" y="208" font-size="10.8" fill="#18794e" text-anchor="start" font-weight="700">2 分钟</text>
+<text x="408" y="261" font-size="10.8" fill="#c25014" text-anchor="start" font-weight="700">人类中位</text>
+<rect x="492" y="244" width="190.0" height="26" rx="7" fill="#c25014" stroke="#c25014"/>
+<text x="690.0" y="262" font-size="10.8" fill="#c25014" text-anchor="start" font-weight="700">96 分钟</text>
+<text x="408" y="314" font-size="10.5" fill="#475569" text-anchor="start">OSWorld 2.1：成功率相近，耗时 11 → 2 分钟</text>
+<rect x="20" y="362" width="720" height="148" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="38" y="390" font-size="11.8" fill="#0f172a" text-anchor="start" font-weight="700">为什么两条曲线不一样？</text>
+<text x="38" y="418" font-size="10.8" fill="#1e293b" text-anchor="start">任务时间 ≈ 模型决策时间 + 应用响应时间 + 等待与校验时间。Skydive 压缩的是第一段。</text>
+<text x="38" y="446" font-size="10.8" fill="#1e293b" text-anchor="start">OpenAI 明说：网页加载慢、应用渲染慢、某些应用限操作速度，都会拖住 Skydive。</text>
+<text x="38" y="474" font-size="10.5" fill="#475569" text-anchor="start">所以“比人快 48 倍”是把 96 分钟人类中位与 2 分钟机器耗时相比；它不是官方 26 倍口径。</text>
+</svg>
