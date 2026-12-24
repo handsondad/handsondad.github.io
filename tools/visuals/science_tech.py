@@ -24698,6 +24698,109 @@ def _register_light_electricity_energy():
 _register_light_electricity_energy()
 
 
+@register(
+    "electric-propagation",
+    "电传播原理：电源电荷、电场磁场、信号传播与负载能量",
+    "science_tech",
+)
+def build_electric_propagation():
+    els = header(
+        "合上开关后，电能沿导线外的电磁场传播",
+        "不要把电子当成能量快递员：导线提供边界，电子提供局部电荷与电流，电场和磁场携带能量。",
+    )
+    els += [
+        card(20, 62, 720, 260),
+        txt(40, 84, "① 建立电场", 13, INK, weight="700"),
+        txt(40, 106, "电源使火线和零线维持电势差；附近立刻出现纵向电场 E", 11.5, BODY),
+    ]
+    y_wire = 150
+    els += [
+        f'<line x1="80" y1="{y_wire}" x2="680" y2="{y_wire}" stroke="{BLUE}" stroke-width="7"/>',
+        f'<line x1="80" y1="{y_wire+54}" x2="680" y2="{y_wire+54}" stroke="{SLATE}" stroke-width="7"/>',
+        pill(76, 118, "火线 +", fg=BLUE, bg=BLUE_SOFT, w=82, h=23, size=11.5),
+        pill(76, 214, "零线 −", fg=SLATE, bg=SLATE_SOFT, w=82, h=23, size=11.5),
+        txt(206, 144, "电流回路形成磁场 B", 11.5, GREEN, weight="700"),
+        txt(410, 144, "E 与 B 叉乘给出坡印廷矢量 S", 11.5, ORANGE, weight="700"),
+    ]
+    for x in range(180, 650, 78):
+        els += [
+            f'<line x1="{x}" y1="{y_wire+12}" x2="{x}" y2="{y_wire+42}" stroke="{ORANGE}" stroke-width="2" stroke-dasharray="4 3"/>',
+            txt(x, y_wire + 30, "↓", 13, ORANGE, "middle", "700"),
+        ]
+    els += [
+        card(568, 188, 112, 80, fill=ORANGE_SOFT, stroke=ORANGE),
+        txt(624, 212, "负载", 13, INK, "middle", "700"),
+        txt(624, 238, "电阻把场能", 11.5, BODY, "middle"),
+        txt(624, 254, "变成热与光", 11.5, BODY, "middle"),
+        txt(380, 300, "能量主流在导线外部：E × B", 12, ORANGE, "middle", "700"),
+    ]
+    els += [
+        txt(40, 342, "② 开关只改变边界条件；开关附近电荷重新分布，电磁扰动沿回路向外传播。", 11.5, BODY),
+        txt(40, 365, "③ 负载收到能量并维持电流；电子只在导线内缓慢漂移，交流时还会原地往返。", 11.5, BODY),
+    ]
+    propagation = figure(
+        388,
+        "合上开关后电能如何到达负载",
+        "示意火线、零线、纵向电场、环绕磁场、坡印廷能流及负载能量转换，强调能量传播发生在导线周围空间。",
+        els,
+    )
+    write_svg("electric-propagation", "electric-energy-propagation.svg", propagation)
+
+    els = header(
+        "三种速度不能混为一谈",
+        "金属里的随机热速率、定向漂移速度、信号传播速度分别回答三个不同问题。",
+    )
+    els.append(card(20, 62, 720, 278))
+    rows = [
+        (96, BLUE, BLUE_SOFT, "电子热运动", "~1.5 × 10^6 m/s", "电子四处乱撞；通常没有净定向位移"),
+        (160, GREEN, GREEN_SOFT, "电子漂移速度", "~10^-4 m/s", "直流下缓慢定向；交流下通常原地微振"),
+        (224, ORANGE, ORANGE_SOFT, "信号传播速度", "约 c/√ε_eff", "电磁扰动沿回路传播；室内约 1.5–2.5 × 10^8 m/s"),
+        (288, PURPLE, PURPLE_SOFT, "负载响应时间", "路径往返与负载有关", "短线可在纳秒级建立稳态；长线先有瞬态、反射和驻波"),
+    ]
+    for y, fg, bg, name, value, detail in rows:
+        els.append(card(44, y - 46, 672, 50, rx=8, fill=bg, stroke=fg))
+        els.append(txt(62, y - 24, name, 12.5, INK, weight="700"))
+        els.append(txt(224, y - 24, value, 12, fg, weight="700"))
+        els.append(txt(420, y - 24, detail, 10.8, BODY))
+    els.append(txt(380, 310, "E 与 B 建立之后，能量才可沿回路流向负载。", 12, INK, "middle", "700"))
+    times = figure(
+        330,
+        "电子热运动、漂移、信号传播与负载响应的速度尺度",
+        "对比金属电子随机热运动、定向漂移、电磁信号传播和负载响应，避免把四种速度混淆。",
+        els,
+    )
+    write_svg("electric-propagation", "electric-three-speeds.svg", times)
+
+    els = header(
+        "所谓“超光速”有几种：先判定它传不传能量或信息",
+        "介质中的带电粒子、膨胀空间、几何光斑和波的相位，不能与携带信号的粒子速度混为一谈。",
+    )
+    els.append(card(20, 62, 720, 260))
+    rows = [
+        (20, "切伦科夫辐射", "介质光速 c/n；电子可跑得比它快", "蓝锥形光是真实辐射，但电子仍低于真空光速 c"),
+        (180, "宇宙膨胀", "星系间距离的增加可大于 c 的速率积累", "不是星系局部穿越空间，不能传回超光速信息"),
+        (340, "激光光斑", "ωr 可构造出大于 c 的几何线速度", "光斑上的点不是同一实体；无法逐点携带信息"),
+        (500, "相速度与群速度", "v_p 可超过 c，但前沿和信号受群速度约束", "理想色散关系常见到 v_p v_g=c²；只看波峰会误判"),
+    ]
+    for x, name, detail, caveat in rows:
+        w = 170
+        els.append(card(x + 20, 82, w, 218, rx=8, fill=CARD_BG, stroke=BORDER))
+        els.append(txt(x + 105, 110, name, 12.5, INK, "middle", "700"))
+        for i, line in enumerate(detail[:16].split("；")):
+            els.append(txt(x + 105, 138 + i * 30, line, 10.8, ORANGE if i == 0 else BODY, "middle"))
+        els.append(txt(x + 105, 198, caveat[:17], 10.5, MUTED, "middle"))
+        els.append(txt(x + 105, 216, caveat[17:34], 10.5, MUTED, "middle"))
+        els.append(txt(x + 105, 234, caveat[34:], 10.5, MUTED, "middle"))
+    els.append(txt(380, 348, "物理警戒线：只有携带能量或信息的前沿才受因果速度限制。", 12, INK, "middle", "700"))
+    superluminal = figure(
+        370,
+        "四类常见超光速现象的机制与边界",
+        "切伦科夫辐射、宇宙膨胀、激光几何光斑、相速度与群速度四栏分别说明可超过真空光速的量，以及为什么它们不等于超光速信息或物质。",
+        els,
+    )
+    write_svg("electric-propagation", "superluminal-speeds.svg", superluminal)
+
+
 def _register_petroleum_everyday_products():
     """5 original diagrams for the petroleum-to-everyday-products processing post."""
     SUBDIR = "petroleum-everyday-products"
@@ -30114,6 +30217,92 @@ def _register_winter_snow_no_thunder():
 
 
 _register_winter_snow_no_thunder()
+
+
+@register(
+    "neutrino-penetration",
+    "中微子穿透与 IceCube：弱相互作用截面、μ 子切伦科夫锥和方向重建",
+    "science_tech",
+)
+def build_neutrino_penetration():
+    els = header(
+        "中微子为什么能穿过地球，却偶尔留下一个大得离谱的探测信号",
+        "先看三件事：相互作用太弱、靶物质太大、留下的次级 μ 子才是最好的线索。",
+    )
+    els += [
+        card(20, 62, 720, 260),
+        pill(40, 82, "地球不是透明的玻璃，而是几乎透明的弱相互作用靶", fg=BLUE, bg=BLUE_SOFT, w=455, h=23, size=11.5),
+        f'<circle cx="380" cy="190" r="108" fill="#eef2ff" stroke="{PURPLE}" stroke-width="2"/>',
+        f'<line x1="48" y1="190" x2="712" y2="190" stroke="{ORANGE}" stroke-width="3" stroke-dasharray="8 6"/>',
+        f'<circle cx="72" cy="190" r="6" fill="{ORANGE}"/>',
+        txt(86, 178, "νμ 入射", 12.5, ORANGE, weight="700"),
+        txt(355, 190, "地球", 13, PURPLE, "middle", weight="700"),
+        f'<circle cx="488" cy="190" r="7" fill="{GREEN}"/>',
+        txt(502, 178, "几乎不变", 12.5, GREEN, weight="700"),
+        txt(380, 292, "大多数中微子只穿过去；极少数在南极冰内或附近发生带电流相互作用。", 12, BODY, "middle"),
+    ]
+    penetration = figure(
+        315,
+        "中微子穿过地球与罕见相互作用示意",
+        "中微子从左侧穿过地球体积，绝大多数不发生相互作用，仅极少数碰到原子核或电子产生次级带电粒子。",
+        els,
+    )
+    write_svg("neutrino-icecube", "neutrino-earth-passage.svg", penetration)
+
+    els = header(
+        "一次真正的带电流相互作用：中微子把信息交给一个 μ 子",
+        "νμ + N → μ− + X：中微子消失，原子核碎裂，生成的 μ 子继续前进并发光。",
+    )
+    els += [
+        card(20, 62, 720, 264),
+        pill(40, 82, "带电流相互作用不是镜面反弹，而是弱相互作用交换 W 玻色子", fg=PURPLE, bg=PURPLE_SOFT, w=590, h=23, size=11.5),
+        f'<line x1="72" y1="190" x2="470" y2="190" stroke="{ORANGE}" stroke-width="3" stroke-dasharray="8 5"/>',
+        txt(70, 178, "νμ", 13, ORANGE, weight="700"),
+        f'<circle cx="390" cy="190" r="56" fill="#f1f5f9" stroke="{SLATE}" stroke-width="2"/>',
+        txt(390, 190, "N", 14, SLATE, "middle", weight="700"),
+        f'<circle cx="390" cy="190" r="5" fill="{PURPLE}"/>',
+        f'<line x1="390" y1="190" x2="636" y2="128" stroke="{BLUE}" stroke-width="5"/>',
+        txt(648, 122, "μ−", 13, BLUE, weight="700"),
+        f'<line x1="390" y1="190" x2="610" y2="228" stroke="{MUTED}" stroke-width="2" stroke-dasharray="5 4"/>',
+        txt(620, 238, "碎裂 X", 11.5, MUTED, weight="700"),
+        txt(380, 292, "μ 子的能量损失、电离与切伦科夫光沿轨迹留下可重建的几何与时间线索。", 12, BODY, "middle"),
+    ]
+    interaction = figure(
+        324,
+        "μ 中微子带电流相互作用生成 μ 子",
+        "入射μ中微子与原子核发生带电流弱相互作用，生成 μ− 与碎裂物，μ−继续形成可探测的切伦科夫光轨迹。",
+        els,
+    )
+    write_svg("neutrino-icecube", "neutrino-muon-charged-current.svg", interaction)
+
+    els = header(
+        "IceCube 不是拍中微子的相机，而是读取冰中的“光模式”",
+        "86 根绳、5160 个数字光学模块，把光到达时间拼成切伦科夫锥与粒子径迹。",
+    )
+    els += [
+        card(20, 62, 720, 278),
+        pill(40, 82, "南极冰中的清晰介质成为天然切伦科夫探测器", fg=BLUE, bg=BLUE_SOFT, w=420, h=23, size=11.5),
+    ]
+    for i in range(9):
+        x = 170 + i * 50
+        els.append(f'<line x1="{x}" y1="120" x2="{x}" y2="300" stroke="{SLATE}" stroke-width="2"/>')
+        for y in range(140, 282, 28):
+            els.append(f'<circle cx="{x}" cy="{y}" r="5" fill="{BLUE_SOFT}" stroke="{BLUE}" stroke-width="1.2"/>')
+    cx, cy = 146, 294
+    els.append(f'<line x1="{cx}" y1="{cy}" x2="610" y2="118" stroke="{ORANGE}" stroke-width="4" stroke-dasharray="8 5"/>')
+    els.append(txt(608, 106, "μ 子径迹", 12.5, ORANGE, "middle", weight="700"))
+    for x, y, hit in [(390, 214, True), (440, 196, True), (490, 178, True), (540, 158, False)]:
+        els.append(f'<circle cx="{x}" cy="{y}" r="{9 if hit else 5}" fill="{GREEN if hit else BLUE_SOFT}" stroke="{GREEN if hit else BLUE}" stroke-width="2"/>')
+        if hit:
+            els.append(txt(x, y - 12, "t, p.e.", 10.5, GREEN, "middle", weight="700"))
+    els.append(txt(380, 322, "把到达时间与光强联立：拟合锥轴位置、角度和能量。", 12, BODY, "middle"))
+    detector = figure(
+        344,
+        "IceCube 数字光学模块的光模式重建示意",
+        "多根绳上的光学模块记录切伦科夫光的到达时间与光强，计算机拟合 μ 子径迹方向。",
+        els,
+    )
+    write_svg("neutrino-icecube", "icecube-cherenkov-reconstruction.svg", detector)
 
 
 def _register_alchemy_and_gold():

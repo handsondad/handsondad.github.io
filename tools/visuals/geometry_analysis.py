@@ -4207,6 +4207,113 @@ def _projective_and_eudoxus_suite():
     }
 
 
+@register("honeycomb", "蜂巢六边形猜想：等面积网格周长、Lloyd松弛与公式核验", "geometry_analysis")
+def build_honeycomb():
+    def polygon(cx, cy, radius, sides, rotation=-math.pi / 2, fill=BLUE_SOFT, stroke=BLUE):
+        pts = []
+        for i in range(sides):
+            angle = rotation + i * 2 * math.pi / sides
+            pts.append((cx + radius * math.cos(angle), cy + radius * math.sin(angle)))
+        d = "M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in pts) + " Z"
+        return f'<path d="{d}" fill="{fill}" stroke="{stroke}" stroke-width="2"/>'
+
+    # Equal-area comparison: A = 1.
+    els = header(
+        "同面积铺满平面：边界越短，保存蜂蜜所用的蜂蜡越少",
+        "面积统一为 1；正三角形、正方形、正六边形只比较周长。",
+    )
+    cards = [
+        (20, "正三角形", ORANGE, ORANGE_SOFT, "边长 1.519", "周长 4.559", 3),
+        (264, "正方形", SLATE, SLATE_SOFT, "边长 1.000", "周长 4.000", 4),
+        (508, "正六边形", GREEN, GREEN_SOFT, "边长 0.620", "周长 3.722", 6),
+    ]
+    for x, title, fg, bg, size_text, per_text, sides in cards:
+        els.append(card(x, 62, 232, 270))
+        els.append(txt(x + 116, 88, title, 13.5, INK, "middle", "700"))
+        cy = 174
+        radius = 74 if sides == 3 else (78 if sides == 4 else 82)
+        els.append(polygon(x + 116, cy, radius, sides, fill=bg, stroke=fg))
+        els.append(txt(x + 116, 282, size_text, 12, MUTED, "middle"))
+        els.append(pill(x + 116 - 58, 300, per_text, fg=fg, bg=bg, w=116, h=23, size=11.5))
+    els.append(txt(380, 350, "三者面积均为 1：同面积下，正六边形周长最短。", 12, BODY, "middle", "700"))
+    comparison = figure(
+        370,
+        "正三角形、正方形与正六边形的等面积周长比较",
+        "面积均为1时，正三角形周长约4.559、正方形周长4、正六边形周长约3.722。",
+        els,
+    )
+    write_svg("honeycomb", "equal-area-tile-perimeter.svg", comparison)
+
+    # Lloyd relaxation stages: deliberately schematic cells and a regular hexagonal terminal state.
+    els = header(
+        "劳埃德松弛：随机点集先变成沃罗诺伊区域，再向质心移动",
+        "上方是区域边界，下方的点是下一轮的几何质心；重复两步直到点、区域质心趋于一致。",
+    )
+    stages = [
+        (20, "① 随机种子", "不规则区域", "random"),
+        (220, "② 画沃罗诺伊边界", "边界变直", "voronoi"),
+        (420, "③ 移到各自质心", "大小趋于均匀", "centroid"),
+        (620, "④ 质心终态", "近似正六边形", "hex"),
+    ]
+    random_points = [(64, 140), (88, 118), (112, 154), (52, 174), (100, 190), (72, 215)]
+    for x, title, detail, stage in stages:
+        w = 120
+        els.append(card(x, 62, w, 250))
+        els.append(txt(x + w / 2, 84, title, 11.8, INK, "middle", "700"))
+        cx = x + w / 2
+        cy = 174
+        if stage == "random":
+            for px, py in random_points:
+                px -= 20
+                els.append(f'<polygon points="{cx-45},{cy-38} {cx+35},{cy-50} {cx+48},{cy+30} {cx-32},{cy+48}" fill="{ORANGE_SOFT}" stroke="{ORANGE}" stroke-width="1"/>')
+                els.append(f'<circle cx="{px}" cy="{py}" r="3" fill="{ORANGE}"/>')
+        elif stage == "voronoi":
+            for dx, dy, radius in [(-25,-25,32),(25,-25,32),(-25,25,32),(25,25,32),(0,0,28)]:
+                els.append(polygon(cx + dx, cy + dy, radius, 6, fill=BLUE_SOFT, stroke=BLUE))
+        elif stage == "centroid":
+            for dx, dy in [(-30,-28),(30,-28),(-30,28),(30,28),(0,0)]:
+                els.append(polygon(cx + dx, cy + dy, 27, 6, fill=GREEN_SOFT, stroke=GREEN))
+        else:
+            radius = 23
+            for row, dxs in enumerate(((-30,), (-15,15), (-30,30), (-15,15))):
+                dy = (row - 1.5) * 38
+                for dx in dxs:
+                    els.append(polygon(cx + dx, cy + dy, radius, 6, fill=GREEN_SOFT, stroke=GREEN))
+            els.append(txt(cx, cy + 112, "约 12 °", 10.5, MUTED, "middle"))
+        els.append(txt(x + w / 2, 292, detail, 11.2, MUTED, "middle"))
+    els.append(txt(380, 328, "沃罗诺伊划分 → 质心；质心移动 → 重新划分。", 12, BODY, "middle", "700"))
+    lloyd = figure(
+        348,
+        "劳埃德算法从随机点集松弛为规则蜂窝状区域",
+        "四个示意阶段展示随机点、沃罗诺伊边界、质心移动和近似正六边形终态；仅示意演化，不代表严格收敛证明。",
+        els,
+    )
+    write_svg("honeycomb", "lloyd-relaxation.svg", lloyd)
+
+    els = header(
+        "内切圆半径 r 与正六边形的两组度量",
+        "边长记为 a；从六个中心角为 60° 的等腰三角形即可核对。",
+    )
+    els.append(card(20, 62, 720, 230))
+    cx, cy = 160, 184
+    els.append(polygon(cx, cy, 82, 6, fill=GREEN_SOFT, stroke=GREEN))
+    els.append(f'<circle cx="{cx}" cy="{cy}" r="71" fill="none" stroke="{ORANGE}" stroke-width="2" stroke-dasharray="5 4"/>')
+    els.append(f'<line x1="{cx}" y1="{cy}" x2="{cx}" y2="{cy-71}" stroke="{BLUE}" stroke-width="2" marker-end="url(#arr-blue)"/>')
+    els.append(txt(cx + 8, cy - 38, "r", 13, BLUE, weight="700"))
+    els.append(txt(cx, cy + 112, "内切圆半径 r", 12, MUTED, "middle"))
+    els.append(txt(320, 105, "边长与内切圆半径", 13.5, INK, weight="700"))
+    els.append(txt(320, 132, "r = (√3 / 2)a；所以 a = 2r / √3", 13, BODY))
+    els.append(txt(320, 168, "面积：A = 6 × (1/2)ar = 2√3 r²", 13, GREEN, weight="700"))
+    els.append(txt(320, 202, "周长：P = 6a = 4√3 r", 13, GREEN, weight="700"))
+    els.append(txt(320, 236, "代回 a：A = 3√3a²/2，P = 6a", 12, MUTED))
+    formulas = figure(
+        312,
+        "正六边形内切圆半径与面积周长公式",
+        "正六边形由六个等边三角形组成；内切圆半径 r 等于边长乘根号三除以二。",
+        els,
+    )
+    write_svg("honeycomb", "hexagon-r-formulas.svg", formulas)
+
 @register("pascal-hexagon", "帕斯卡神秘六边形：梅涅劳斯与圆幂证明、帕普斯退化与布利安桑对偶", "geometry_analysis")
 def build_pascal_hexagon():
     suite = _projective_and_eudoxus_suite()

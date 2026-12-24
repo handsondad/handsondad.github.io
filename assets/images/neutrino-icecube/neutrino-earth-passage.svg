@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="315" viewBox="0 0 760 315" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">中微子穿过地球与罕见相互作用示意</title>
+<desc id="desc">中微子从左侧穿过地球体积，绝大多数不发生相互作用，仅极少数碰到原子核或电子产生次级带电粒子。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="314" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">中微子为什么能穿过地球，却偶尔留下一个大得离谱的探测信号</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">先看三件事：相互作用太弱、靶物质太大、留下的次级 μ 子才是最好的线索。</text>
+<rect x="20" y="62" width="720" height="260" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="40.0" y="82.0" width="455" height="23" rx="11.5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1" stroke-opacity="0.35"/>
+<text x="267.5" y="97.6" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="600">地球不是透明的玻璃，而是几乎透明的弱相互作用靶</text>
+<circle cx="380" cy="190" r="108" fill="#eef2ff" stroke="#6d28d9" stroke-width="2"/>
+<line x1="48" y1="190" x2="712" y2="190" stroke="#c25014" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="72" cy="190" r="6" fill="#c25014"/>
+<text x="86" y="178" font-size="12.5" fill="#c25014" text-anchor="start" font-weight="700">νμ 入射</text>
+<text x="355" y="190" font-size="13" fill="#6d28d9" text-anchor="middle" font-weight="700">地球</text>
+<circle cx="488" cy="190" r="7" fill="#18794e"/>
+<text x="502" y="178" font-size="12.5" fill="#18794e" text-anchor="start" font-weight="700">几乎不变</text>
+<text x="380" y="292" font-size="12" fill="#1e293b" text-anchor="middle">大多数中微子只穿过去；极少数在南极冰内或附近发生带电流相互作用。</text>
+</svg>

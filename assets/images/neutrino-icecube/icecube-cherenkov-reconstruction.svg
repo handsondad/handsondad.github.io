@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="344" viewBox="0 0 760 344" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">IceCube 数字光学模块的光模式重建示意</title>
+<desc id="desc">多根绳上的光学模块记录切伦科夫光的到达时间与光强，计算机拟合 μ 子径迹方向。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="343" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">IceCube 不是拍中微子的相机，而是读取冰中的“光模式”</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">86 根绳、5160 个数字光学模块，把光到达时间拼成切伦科夫锥与粒子径迹。</text>
+<rect x="20" y="62" width="720" height="278" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="40.0" y="82.0" width="420" height="23" rx="11.5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1" stroke-opacity="0.35"/>
+<text x="250.0" y="97.6" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="600">南极冰中的清晰介质成为天然切伦科夫探测器</text>
+<line x1="170" y1="120" x2="170" y2="300" stroke="#475569" stroke-width="2"/>
+<circle cx="170" cy="140" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="170" cy="168" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="170" cy="196" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="170" cy="224" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="170" cy="252" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="170" cy="280" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<line x1="220" y1="120" x2="220" y2="300" stroke="#475569" stroke-width="2"/>
+<circle cx="220" cy="140" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="220" cy="168" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="220" cy="196" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="220" cy="224" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="220" cy="252" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="220" cy="280" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<line x1="270" y1="120" x2="270" y2="300" stroke="#475569" stroke-width="2"/>
+<circle cx="270" cy="140" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="270" cy="168" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="270" cy="196" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="270" cy="224" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="270" cy="252" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="270" cy="280" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<line x1="320" y1="120" x2="320" y2="300" stroke="#475569" stroke-width="2"/>
+<circle cx="320" cy="140" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="320" cy="168" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="320" cy="196" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="320" cy="224" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="320" cy="252" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="320" cy="280" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<line x1="370" y1="120" x2="370" y2="300" stroke="#475569" stroke-width="2"/>
+<circle cx="370" cy="140" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="370" cy="168" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="370" cy="196" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="370" cy="224" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="370" cy="252" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="370" cy="280" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<line x1="420" y1="120" x2="420" y2="300" stroke="#475569" stroke-width="2"/>
+<circle cx="420" cy="140" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="420" cy="168" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="420" cy="196" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="420" cy="224" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="420" cy="252" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="420" cy="280" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<line x1="470" y1="120" x2="470" y2="300" stroke="#475569" stroke-width="2"/>
+<circle cx="470" cy="140" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="470" cy="168" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="470" cy="196" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="470" cy="224" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="470" cy="252" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="470" cy="280" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<line x1="520" y1="120" x2="520" y2="300" stroke="#475569" stroke-width="2"/>
+<circle cx="520" cy="140" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="520" cy="168" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="520" cy="196" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="520" cy="224" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="520" cy="252" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="520" cy="280" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<line x1="570" y1="120" x2="570" y2="300" stroke="#475569" stroke-width="2"/>
+<circle cx="570" cy="140" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="570" cy="168" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="570" cy="196" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="570" cy="224" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="570" cy="252" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="570" cy="280" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1.2"/>
+<line x1="146" y1="294" x2="610" y2="118" stroke="#c25014" stroke-width="4" stroke-dasharray="8 5"/>
+<text x="608" y="106" font-size="12.5" fill="#c25014" text-anchor="middle" font-weight="700">μ 子径迹</text>
+<circle cx="390" cy="214" r="9" fill="#18794e" stroke="#18794e" stroke-width="2"/>
+<text x="390" y="202" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">t, p.e.</text>
+<circle cx="440" cy="196" r="9" fill="#18794e" stroke="#18794e" stroke-width="2"/>
+<text x="440" y="184" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">t, p.e.</text>
+<circle cx="490" cy="178" r="9" fill="#18794e" stroke="#18794e" stroke-width="2"/>
+<text x="490" y="166" font-size="10.5" fill="#18794e" text-anchor="middle" font-weight="700">t, p.e.</text>
+<circle cx="540" cy="158" r="5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="2"/>
+<text x="380" y="322" font-size="12" fill="#1e293b" text-anchor="middle">把到达时间与光强联立：拟合锥轴位置、角度和能量。</text>
+</svg>

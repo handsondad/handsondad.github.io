@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="324" viewBox="0 0 760 324" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">μ 中微子带电流相互作用生成 μ 子</title>
+<desc id="desc">入射μ中微子与原子核发生带电流弱相互作用，生成 μ− 与碎裂物，μ−继续形成可探测的切伦科夫光轨迹。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="323" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">一次真正的带电流相互作用：中微子把信息交给一个 μ 子</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">νμ + N → μ− + X：中微子消失，原子核碎裂，生成的 μ 子继续前进并发光。</text>
+<rect x="20" y="62" width="720" height="264" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="40.0" y="82.0" width="590" height="23" rx="11.5" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1" stroke-opacity="0.35"/>
+<text x="335.0" y="97.6" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="600">带电流相互作用不是镜面反弹，而是弱相互作用交换 W 玻色子</text>
+<line x1="72" y1="190" x2="470" y2="190" stroke="#c25014" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="70" y="178" font-size="13" fill="#c25014" text-anchor="start" font-weight="700">νμ</text>
+<circle cx="390" cy="190" r="56" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="390" y="190" font-size="14" fill="#475569" text-anchor="middle" font-weight="700">N</text>
+<circle cx="390" cy="190" r="5" fill="#6d28d9"/>
+<line x1="390" y1="190" x2="636" y2="128" stroke="#1d6fa5" stroke-width="5"/>
+<text x="648" y="122" font-size="13" fill="#1d6fa5" text-anchor="start" font-weight="700">μ−</text>
+<line x1="390" y1="190" x2="610" y2="228" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="620" y="238" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="700">碎裂 X</text>
+<text x="380" y="292" font-size="12" fill="#1e293b" text-anchor="middle">μ 子的能量损失、电离与切伦科夫光沿轨迹留下可重建的几何与时间线索。</text>
+</svg>

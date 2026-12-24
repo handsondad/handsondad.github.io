@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="370" viewBox="0 0 760 370" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">四类常见超光速现象的机制与边界</title>
+<desc id="desc">切伦科夫辐射、宇宙膨胀、激光几何光斑、相速度与群速度四栏分别说明可超过真空光速的量，以及为什么它们不等于超光速信息或物质。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="369" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">所谓“超光速”有几种：先判定它传不传能量或信息</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">介质中的带电粒子、膨胀空间、几何光斑和波的相位，不能与携带信号的粒子速度混为一谈。</text>
+<rect x="20" y="62" width="720" height="260" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="40" y="82" width="170" height="218" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="125" y="110" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700">切伦科夫辐射</text>
+<text x="125" y="138" font-size="10.8" fill="#c25014" text-anchor="middle">介质光速 c/n</text>
+<text x="125" y="168" font-size="10.8" fill="#1e293b" text-anchor="middle">电子可跑得比它</text>
+<text x="125" y="198" font-size="10.5" fill="#64748b" text-anchor="middle">蓝锥形光是真实辐射，但电子仍低于真</text>
+<text x="125" y="216" font-size="10.5" fill="#64748b" text-anchor="middle">空光速 c</text>
+<text x="125" y="234" font-size="10.5" fill="#64748b" text-anchor="middle"></text>
+<rect x="200" y="82" width="170" height="218" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="285" y="110" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700">宇宙膨胀</text>
+<text x="285" y="138" font-size="10.8" fill="#c25014" text-anchor="middle">星系间距离的增加可大于 c 的速</text>
+<text x="285" y="198" font-size="10.5" fill="#64748b" text-anchor="middle">不是星系局部穿越空间，不能传回超光</text>
+<text x="285" y="216" font-size="10.5" fill="#64748b" text-anchor="middle">速信息</text>
+<text x="285" y="234" font-size="10.5" fill="#64748b" text-anchor="middle"></text>
+<rect x="360" y="82" width="170" height="218" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="445" y="110" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700">激光光斑</text>
+<text x="445" y="138" font-size="10.8" fill="#c25014" text-anchor="middle">ωr 可构造出大于 c 的几何线</text>
+<text x="445" y="198" font-size="10.5" fill="#64748b" text-anchor="middle">光斑上的点不是同一实体；无法逐点携</text>
+<text x="445" y="216" font-size="10.5" fill="#64748b" text-anchor="middle">带信息</text>
+<text x="445" y="234" font-size="10.5" fill="#64748b" text-anchor="middle"></text>
+<rect x="520" y="82" width="170" height="218" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="605" y="110" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700">相速度与群速度</text>
+<text x="605" y="138" font-size="10.8" fill="#c25014" text-anchor="middle">v_p 可超过 c，但前沿和信号</text>
+<text x="605" y="198" font-size="10.5" fill="#64748b" text-anchor="middle">理想色散关系常见到 v_p v_g</text>
+<text x="605" y="216" font-size="10.5" fill="#64748b" text-anchor="middle">=c²；只看波峰会误判</text>
+<text x="605" y="234" font-size="10.5" fill="#64748b" text-anchor="middle"></text>
+<text x="380" y="348" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">物理警戒线：只有携带能量或信息的前沿才受因果速度限制。</text>
+</svg>

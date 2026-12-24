@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="388" viewBox="0 0 760 388" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">合上开关后电能如何到达负载</title>
+<desc id="desc">示意火线、零线、纵向电场、环绕磁场、坡印廷能流及负载能量转换，强调能量传播发生在导线周围空间。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="387" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">合上开关后，电能沿导线外的电磁场传播</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">不要把电子当成能量快递员：导线提供边界，电子提供局部电荷与电流，电场和磁场携带能量。</text>
+<rect x="20" y="62" width="720" height="260" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="84" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">① 建立电场</text>
+<text x="40" y="106" font-size="11.5" fill="#1e293b" text-anchor="start">电源使火线和零线维持电势差；附近立刻出现纵向电场 E</text>
+<line x1="80" y1="150" x2="680" y2="150" stroke="#1d6fa5" stroke-width="7"/>
+<line x1="80" y1="204" x2="680" y2="204" stroke="#475569" stroke-width="7"/>
+<rect x="76.0" y="118.0" width="82" height="23" rx="11.5" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1" stroke-opacity="0.35"/>
+<text x="117.0" y="133.6" font-size="11.5" fill="#1d6fa5" text-anchor="middle" font-weight="600">火线 +</text>
+<rect x="76.0" y="214.0" width="82" height="23" rx="11.5" fill="#f1f5f9" stroke="#475569" stroke-width="1" stroke-opacity="0.35"/>
+<text x="117.0" y="229.6" font-size="11.5" fill="#475569" text-anchor="middle" font-weight="600">零线 −</text>
+<text x="206" y="144" font-size="11.5" fill="#18794e" text-anchor="start" font-weight="700">电流回路形成磁场 B</text>
+<text x="410" y="144" font-size="11.5" fill="#c25014" text-anchor="start" font-weight="700">E 与 B 叉乘给出坡印廷矢量 S</text>
+<line x1="180" y1="162" x2="180" y2="192" stroke="#c25014" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="180" y="180" font-size="13" fill="#c25014" text-anchor="middle" font-weight="700">↓</text>
+<line x1="258" y1="162" x2="258" y2="192" stroke="#c25014" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="258" y="180" font-size="13" fill="#c25014" text-anchor="middle" font-weight="700">↓</text>
+<line x1="336" y1="162" x2="336" y2="192" stroke="#c25014" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="336" y="180" font-size="13" fill="#c25014" text-anchor="middle" font-weight="700">↓</text>
+<line x1="414" y1="162" x2="414" y2="192" stroke="#c25014" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="414" y="180" font-size="13" fill="#c25014" text-anchor="middle" font-weight="700">↓</text>
+<line x1="492" y1="162" x2="492" y2="192" stroke="#c25014" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="492" y="180" font-size="13" fill="#c25014" text-anchor="middle" font-weight="700">↓</text>
+<line x1="570" y1="162" x2="570" y2="192" stroke="#c25014" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="570" y="180" font-size="13" fill="#c25014" text-anchor="middle" font-weight="700">↓</text>
+<line x1="648" y1="162" x2="648" y2="192" stroke="#c25014" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="648" y="180" font-size="13" fill="#c25014" text-anchor="middle" font-weight="700">↓</text>
+<rect x="568" y="188" width="112" height="80" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="624" y="212" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700">负载</text>
+<text x="624" y="238" font-size="11.5" fill="#1e293b" text-anchor="middle">电阻把场能</text>
+<text x="624" y="254" font-size="11.5" fill="#1e293b" text-anchor="middle">变成热与光</text>
+<text x="380" y="300" font-size="12" fill="#c25014" text-anchor="middle" font-weight="700">能量主流在导线外部：E × B</text>
+<text x="40" y="342" font-size="11.5" fill="#1e293b" text-anchor="start">② 开关只改变边界条件；开关附近电荷重新分布，电磁扰动沿回路向外传播。</text>
+<text x="40" y="365" font-size="11.5" fill="#1e293b" text-anchor="start">③ 负载收到能量并维持电流；电子只在导线内缓慢漂移，交流时还会原地往返。</text>
+</svg>

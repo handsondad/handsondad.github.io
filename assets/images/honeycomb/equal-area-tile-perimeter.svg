@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="370" viewBox="0 0 760 370" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">正三角形、正方形与正六边形的等面积周长比较</title>
+<desc id="desc">面积均为1时，正三角形周长约4.559、正方形周长4、正六边形周长约3.722。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="369" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">同面积铺满平面：边界越短，保存蜂蜜所用的蜂蜡越少</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">面积统一为 1；正三角形、正方形、正六边形只比较周长。</text>
+<rect x="20" y="62" width="232" height="270" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="136" y="88" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700">正三角形</text>
+<path d="M136.0,100.0 L200.1,211.0 L71.9,211.0 Z" fill="#fef1e8" stroke="#c25014" stroke-width="2"/>
+<text x="136" y="282" font-size="12" fill="#64748b" text-anchor="middle">边长 1.519</text>
+<rect x="78.0" y="300.0" width="116" height="23" rx="11.5" fill="#fef1e8" stroke="#c25014" stroke-width="1" stroke-opacity="0.35"/>
+<text x="136.0" y="315.6" font-size="11.5" fill="#c25014" text-anchor="middle" font-weight="600">周长 4.559</text>
+<rect x="264" y="62" width="232" height="270" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="380" y="88" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700">正方形</text>
+<path d="M380.0,96.0 L458.0,174.0 L380.0,252.0 L302.0,174.0 Z" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="380" y="282" font-size="12" fill="#64748b" text-anchor="middle">边长 1.000</text>
+<rect x="322.0" y="300.0" width="116" height="23" rx="11.5" fill="#f1f5f9" stroke="#475569" stroke-width="1" stroke-opacity="0.35"/>
+<text x="380.0" y="315.6" font-size="11.5" fill="#475569" text-anchor="middle" font-weight="600">周长 4.000</text>
+<rect x="508" y="62" width="232" height="270" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="624" y="88" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700">正六边形</text>
+<path d="M624.0,92.0 L695.0,133.0 L695.0,215.0 L624.0,256.0 L553.0,215.0 L553.0,133.0 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="2"/>
+<text x="624" y="282" font-size="12" fill="#64748b" text-anchor="middle">边长 0.620</text>
+<rect x="566.0" y="300.0" width="116" height="23" rx="11.5" fill="#e7f6ee" stroke="#18794e" stroke-width="1" stroke-opacity="0.35"/>
+<text x="624.0" y="315.6" font-size="11.5" fill="#18794e" text-anchor="middle" font-weight="600">周长 3.722</text>
+<text x="380" y="350" font-size="12" fill="#1e293b" text-anchor="middle" font-weight="700">三者面积均为 1：同面积下，正六边形周长最短。</text>
+</svg>

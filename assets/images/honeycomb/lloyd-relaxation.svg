@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="348" viewBox="0 0 760 348" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">劳埃德算法从随机点集松弛为规则蜂窝状区域</title>
+<desc id="desc">四个示意阶段展示随机点、沃罗诺伊边界、质心移动和近似正六边形终态；仅示意演化，不代表严格收敛证明。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="347" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">劳埃德松弛：随机点集先变成沃罗诺伊区域，再向质心移动</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">上方是区域边界，下方的点是下一轮的几何质心；重复两步直到点、区域质心趋于一致。</text>
+<rect x="20" y="62" width="120" height="250" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="80.0" y="84" font-size="11.8" fill="#0f172a" text-anchor="middle" font-weight="700">① 随机种子</text>
+<polygon points="35.0,136 115.0,124 128.0,204 48.0,222" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<circle cx="44" cy="140" r="3" fill="#c25014"/>
+<polygon points="35.0,136 115.0,124 128.0,204 48.0,222" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<circle cx="68" cy="118" r="3" fill="#c25014"/>
+<polygon points="35.0,136 115.0,124 128.0,204 48.0,222" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<circle cx="92" cy="154" r="3" fill="#c25014"/>
+<polygon points="35.0,136 115.0,124 128.0,204 48.0,222" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<circle cx="32" cy="174" r="3" fill="#c25014"/>
+<polygon points="35.0,136 115.0,124 128.0,204 48.0,222" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<circle cx="80" cy="190" r="3" fill="#c25014"/>
+<polygon points="35.0,136 115.0,124 128.0,204 48.0,222" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<circle cx="52" cy="215" r="3" fill="#c25014"/>
+<text x="80.0" y="292" font-size="11.2" fill="#64748b" text-anchor="middle">不规则区域</text>
+<rect x="220" y="62" width="120" height="250" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="280.0" y="84" font-size="11.8" fill="#0f172a" text-anchor="middle" font-weight="700">② 画沃罗诺伊边界</text>
+<path d="M255.0,117.0 L282.7,133.0 L282.7,165.0 L255.0,181.0 L227.3,165.0 L227.3,133.0 Z" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="2"/>
+<path d="M305.0,117.0 L332.7,133.0 L332.7,165.0 L305.0,181.0 L277.3,165.0 L277.3,133.0 Z" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="2"/>
+<path d="M255.0,167.0 L282.7,183.0 L282.7,215.0 L255.0,231.0 L227.3,215.0 L227.3,183.0 Z" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="2"/>
+<path d="M305.0,167.0 L332.7,183.0 L332.7,215.0 L305.0,231.0 L277.3,215.0 L277.3,183.0 Z" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="2"/>
+<path d="M280.0,146.0 L304.2,160.0 L304.2,188.0 L280.0,202.0 L255.8,188.0 L255.8,160.0 Z" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="2"/>
+<text x="280.0" y="292" font-size="11.2" fill="#64748b" text-anchor="middle">边界变直</text>
+<rect x="420" y="62" width="120" height="250" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="480.0" y="84" font-size="11.8" fill="#0f172a" text-anchor="middle" font-weight="700">③ 移到各自质心</text>
+<path d="M450.0,119.0 L473.4,132.5 L473.4,159.5 L450.0,173.0 L426.6,159.5 L426.6,132.5 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="2"/>
+<path d="M510.0,119.0 L533.4,132.5 L533.4,159.5 L510.0,173.0 L486.6,159.5 L486.6,132.5 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="2"/>
+<path d="M450.0,175.0 L473.4,188.5 L473.4,215.5 L450.0,229.0 L426.6,215.5 L426.6,188.5 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="2"/>
+<path d="M510.0,175.0 L533.4,188.5 L533.4,215.5 L510.0,229.0 L486.6,215.5 L486.6,188.5 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="2"/>
+<path d="M480.0,147.0 L503.4,160.5 L503.4,187.5 L480.0,201.0 L456.6,187.5 L456.6,160.5 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="2"/>
+<text x="480.0" y="292" font-size="11.2" fill="#64748b" text-anchor="middle">大小趋于均匀</text>
+<rect x="620" y="62" width="120" height="250" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="680.0" y="84" font-size="11.8" fill="#0f172a" text-anchor="middle" font-weight="700">④ 质心终态</text>
+<path d="M650.0,94.0 L669.9,105.5 L669.9,128.5 L650.0,140.0 L630.1,128.5 L630.1,105.5 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="2"/>
+<path d="M665.0,132.0 L684.9,143.5 L684.9,166.5 L665.0,178.0 L645.1,166.5 L645.1,143.5 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="2"/>
+<path d="M695.0,132.0 L714.9,143.5 L714.9,166.5 L695.0,178.0 L675.1,166.5 L675.1,143.5 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="2"/>
+<path d="M650.0,170.0 L669.9,181.5 L669.9,204.5 L650.0,216.0 L630.1,204.5 L630.1,181.5 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="2"/>
+<path d="M710.0,170.0 L729.9,181.5 L729.9,204.5 L710.0,216.0 L690.1,204.5 L690.1,181.5 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="2"/>
+<path d="M665.0,208.0 L684.9,219.5 L684.9,242.5 L665.0,254.0 L645.1,242.5 L645.1,219.5 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="2"/>
+<path d="M695.0,208.0 L714.9,219.5 L714.9,242.5 L695.0,254.0 L675.1,242.5 L675.1,219.5 Z" fill="#e7f6ee" stroke="#18794e" stroke-width="2"/>
+<text x="680.0" y="286" font-size="10.5" fill="#64748b" text-anchor="middle">约 12 °</text>
+<text x="680.0" y="292" font-size="11.2" fill="#64748b" text-anchor="middle">近似正六边形</text>
+<text x="380" y="328" font-size="12" fill="#1e293b" text-anchor="middle" font-weight="700">沃罗诺伊划分 → 质心；质心移动 → 重新划分。</text>
+</svg>

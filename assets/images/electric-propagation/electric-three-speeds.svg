@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">电子热运动、漂移、信号传播与负载响应的速度尺度</title>
+<desc id="desc">对比金属电子随机热运动、定向漂移、电磁信号传播和负载响应，避免把四种速度混淆。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="329" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">三种速度不能混为一谈</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">金属里的随机热速率、定向漂移速度、信号传播速度分别回答三个不同问题。</text>
+<rect x="20" y="62" width="720" height="278" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="44" y="50" width="672" height="50" rx="8" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="62" y="72" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="700">电子热运动</text>
+<text x="224" y="72" font-size="12" fill="#1d6fa5" text-anchor="start" font-weight="700">~1.5 × 10^6 m/s</text>
+<text x="420" y="72" font-size="10.8" fill="#1e293b" text-anchor="start">电子四处乱撞；通常没有净定向位移</text>
+<rect x="44" y="114" width="672" height="50" rx="8" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="62" y="136" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="700">电子漂移速度</text>
+<text x="224" y="136" font-size="12" fill="#18794e" text-anchor="start" font-weight="700">~10^-4 m/s</text>
+<text x="420" y="136" font-size="10.8" fill="#1e293b" text-anchor="start">直流下缓慢定向；交流下通常原地微振</text>
+<rect x="44" y="178" width="672" height="50" rx="8" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="62" y="200" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="700">信号传播速度</text>
+<text x="224" y="200" font-size="12" fill="#c25014" text-anchor="start" font-weight="700">约 c/√ε_eff</text>
+<text x="420" y="200" font-size="10.8" fill="#1e293b" text-anchor="start">电磁扰动沿回路传播；室内约 1.5–2.5 × 10^8 m/s</text>
+<rect x="44" y="242" width="672" height="50" rx="8" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1"/>
+<text x="62" y="264" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="700">负载响应时间</text>
+<text x="224" y="264" font-size="12" fill="#6d28d9" text-anchor="start" font-weight="700">路径往返与负载有关</text>
+<text x="420" y="264" font-size="10.8" fill="#1e293b" text-anchor="start">短线可在纳秒级建立稳态；长线先有瞬态、反射和驻波</text>
+<text x="380" y="310" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">E 与 B 建立之后，能量才可沿回路流向负载。</text>
+</svg>
