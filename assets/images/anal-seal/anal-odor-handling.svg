@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="444" viewBox="0 0 760 444" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">肠道臭味分子的代谢处理路线图</title>
+<desc id="desc">三张并列卡片分别说明硫化氢在结肠上皮氧化吲哚三甲胺经肝脏代谢后随尿液排出氢气甲烷本身通常无味底部说明鱼腥味综合征中三甲胺代谢异常可经汗液呼吸外泄。</desc>
+<defs>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#1d6fa5"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#c25014"/>
+  </marker>
+  <marker id="arr-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#18794e"/>
+  </marker>
+  <marker id="arr-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <path d="M0,0.6 L6.5,3.5 L0,6.4 Z" fill="#64748b"/>
+  </marker>
+</defs>
+<style>
+  text {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+  .mono {
+    font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  }
+  .halo {
+    paint-order: stroke;
+    stroke: #ffffff;
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+  }
+</style>
+<rect x="0.5" y="0.5" width="759" height="443" rx="12" fill="#fbfcfd" stroke="#e2e8f0" stroke-width="1"/>
+<text x="24" y="28" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">臭味为什么没有从肚皮一路渗出来：出口和代谢都在关卡</text>
+<text x="24" y="48" font-size="12.5" fill="#64748b" text-anchor="start">肠道气体先被肠壁处理，漏到血液的少量代谢物再交给肝脏与尿液。</text>
+<rect x="24" y="72" width="712" height="330" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="44" y="104" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">三条主要处理路线</text>
+<rect x="44" y="138" width="198" height="204" rx="10" fill="#e7f6ee" stroke="#18794e" stroke-width="1"/>
+<text x="143" y="172" font-size="12.5" fill="#18794e" text-anchor="middle" font-weight="700">硫化氢</text>
+<circle cx="143" cy="224" r="34" fill="#ffffff" stroke="#18794e" stroke-width="2"/>
+<text x="143" y="230" font-size="11.5" fill="#18794e" text-anchor="middle">代谢</text>
+<text x="143" y="284" font-size="10.5" fill="#0f172a" text-anchor="middle">结肠上皮氧化消耗</text>
+<text x="143" y="312" font-size="10.5" fill="#64748b" text-anchor="middle">可减低有味硫化物</text>
+<rect x="286" y="138" width="198" height="204" rx="10" fill="#eaf4fb" stroke="#1d6fa5" stroke-width="1"/>
+<text x="385" y="172" font-size="12.5" fill="#1d6fa5" text-anchor="middle" font-weight="700">吲哚 / 三甲胺</text>
+<circle cx="385" cy="224" r="34" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+<text x="385" y="230" font-size="11.5" fill="#1d6fa5" text-anchor="middle">代谢</text>
+<text x="385" y="284" font-size="10.5" fill="#0f172a" text-anchor="middle">进入血液 → 肝脏代谢</text>
+<text x="385" y="312" font-size="10.5" fill="#64748b" text-anchor="middle">改成尿液可排泄的无味产物</text>
+<rect x="528" y="138" width="198" height="204" rx="10" fill="#fef1e8" stroke="#c25014" stroke-width="1"/>
+<text x="627" y="172" font-size="12.5" fill="#c25014" text-anchor="middle" font-weight="700">氢气 / 甲烷</text>
+<circle cx="627" cy="224" r="34" fill="#ffffff" stroke="#c25014" stroke-width="2"/>
+<text x="627" y="230" font-size="11.5" fill="#c25014" text-anchor="middle">代谢</text>
+<text x="627" y="284" font-size="10.5" fill="#0f172a" text-anchor="middle">随呼气或肛门排出</text>
+<text x="627" y="312" font-size="10.5" fill="#64748b" text-anchor="middle">这些气体本身通常无明显气味</text>
+<rect x="44" y="356" width="682" height="76" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="62" y="382" font-size="12" fill="#0f172a" text-anchor="start" font-weight="700">例外：鱼腥味综合征</text>
+<text x="62" y="408" font-size="11.5" fill="#475569" text-anchor="start">天生缺乏分解三甲胺的代谢能力时，鱼腥味可能经汗液和呼吸外泄。</text>
+</svg>
